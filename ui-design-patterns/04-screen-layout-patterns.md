@@ -7,7 +7,7 @@ different screens while adapting to varying content, tasks, and device sizes.
 
 ## 1. Visual Framework
 
-**Rationale or Context:** A multi-page application needs a consistent visual structure so users can recognize that
+**Context:** A multi-page application needs a consistent visual structure so users can recognize that
 different screens belong to the same system. A shared framework establishes familiar locations for global elements such
 as the header, navigation, page title, content area, and footer, while allowing the main content to change according to
 the user's task.
@@ -128,7 +128,7 @@ different parts of the same product and need to maintain a consistent interface.
 
 ## 2. Center Stage
 
-**Rationale or Context:** An interface often has one primary activity or information area that deserves most of the
+**Context:** An interface often has one primary activity or information area that deserves most of the
 available screen space. Center Stage gives this area visual and spatial priority, arranging tools, controls, and
 secondary information around it rather than allowing them to compete with the main task. The primary area does not have
 to occupy the geometric center of the screen.
@@ -237,7 +237,7 @@ one primary piece of content should dominate the screen.
 
 ## 3. Grid of Equals
 
-**Rationale or Context:** When multiple items have similar importance, presenting them in a consistent grid communicates
+**Context:** When multiple items have similar importance, presenting them in a consistent grid communicates
 that they belong to the same category and deserve comparable attention. Each item follows the same internal structure,
 allowing users to scan, browse, and compare items without being distracted by arbitrary differences in layout.
 
@@ -361,7 +361,7 @@ use a comparison table instead of relying only on a grid.
 
 ## 4. Titled Sections
 
-**Rationale or Context:** Long pages often contain several groups of related information that users need to scan rather
+**Context:** Long pages often contain several groups of related information that users need to scan rather
 than read from beginning to end. Titled Sections divide the page into meaningful content areas, each identified by a
 clear heading that acts as a visual landmark.
 
@@ -440,7 +440,7 @@ specific topic quickly rather than read the entire page sequentially.
 
 ## 5. Liquid Layout
 
-**Rationale or Context:** Users access applications through different screen sizes and may resize their browser windows
+**Context:** Users access applications through different screen sizes and may resize their browser windows
 or work with multiple windows simultaneously. Liquid Layout allows the dimensions of content areas to change
 continuously with the available space while preserving the overall organization of the interface.
 
@@ -540,7 +540,7 @@ techniques and breakpoints.
 
 ## 6. Accordion
 
-**Rationale or Context:** An Accordion presents related groups of content as vertically stacked sections whose headings
+**Context:** An Accordion presents related groups of content as vertically stacked sections whose headings
 remain visible while their contents can be expanded or collapsed. It applies Progressive Disclosure by allowing users to
 reveal only the information they currently need, without navigating to another page.
 
@@ -663,7 +663,7 @@ those situations.
 
 ## 7. Module Tabs
 
-**Rationale or Context:** Module Tabs allow several related content panels to occupy the same screen area, with only one
+**Context:** Module Tabs allow several related content panels to occupy the same screen area, with only one
 panel visible at a time. The tab labels remain available so users can switch between different aspects of the same
 object or task without leaving the current context. Unlike global navigation tabs, Module Tabs switch content within the
 same page or component.
@@ -793,7 +793,7 @@ of related panels that users typically inspect one at a time.
 
 ## 8. Responsive Disclosure
 
-**Rationale or Context:** Responsive Disclosure applies Progressive Disclosure by revealing additional interface
+**Context:** Responsive Disclosure applies Progressive Disclosure by revealing additional interface
 elements when they become relevant to the user's choices. The interface starts with a simpler set of controls and
 dynamically expands as the user provides information. In this context, responsive means responding to user actions, not
 necessarily adapting to screen size.
@@ -887,7 +887,7 @@ displayed close to the control that triggered it.
 
 ## 9. Responsive Enabling
 
-**Rationale or Context:** Responsive Enabling keeps controls visible while changing whether they can be used according
+**Context:** Responsive Enabling keeps controls visible while changing whether they can be used according
 to the current state of the application. Unlike Responsive Disclosure, which reveals additional interface elements, this
 pattern preserves the position and visibility of existing controls while enabling them only when their prerequisites are
 satisfied.
@@ -1003,7 +1003,7 @@ they are allowed to perform them.
 
 ## 10. Collapsible Panels
 
-**Rationale or Context:** Collapsible Panels allow users to control how much screen space supporting interface areas
+**Context:** Collapsible Panels allow users to control how much screen space supporting interface areas
 occupy. A panel can be expanded when its contents are needed or collapsed to give more space to the primary work area.
 Unlike an Accordion, collapsible panels do not have to be arranged in a single vertical stack and can appear in
 sidebars, tool areas, or other parts of a workspace.
@@ -1119,7 +1119,7 @@ organizes sections as one vertical component.
 
 ## 11. Right/Left Alignment
 
-**Rationale or Context:** Forms and settings interfaces often contain labels paired with input controls. Right/Left
+**Context:** Forms and settings interfaces often contain labels paired with input controls. Right/Left
 Alignment positions labels in one column with their text aligned toward the controls, while the controls themselves are
 aligned to the left in an adjacent column. This reduces the visual distance between each label and its corresponding
 input.
@@ -1226,7 +1226,7 @@ narrow screens or long labels, left-aligned labels above the controls are genera
 
 ## 12. Movable Panels
 
-**Rationale or Context:** Different users and tasks may require different arrangements of tools and supporting
+**Context:** Different users and tasks may require different arrangements of tools and supporting
 information. Movable Panels allow users to customize their workspace by repositioning panels, docking them in designated
 areas, grouping them into tabs, or detaching them into separate windows.
 
@@ -1391,7 +1391,7 @@ extended periods, where users benefit from arranging tools around their individu
 
 ## 13. Diagonal Balance
 
-**Rationale or Context:** Diagonal Balance uses the natural visual movement of the eyes across a screen to establish a
+**Context:** Diagonal Balance uses the natural visual movement of the eyes across a screen to establish a
 relationship between important elements. In interfaces following a left-to-right, top-to-bottom reading direction, users
 often scan from the upper-left area toward the lower-right area. This tendency can be used to position the main message
 and primary action along a coherent visual path.

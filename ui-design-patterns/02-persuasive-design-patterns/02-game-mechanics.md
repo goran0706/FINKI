@@ -9,7 +9,7 @@ artificial incentives.
 
 ### Appropriate Challenge
 
-**Rationale or Context:** People are more likely to remain engaged when an activity presents a challenge that matches
+**Context:** People are more likely to remain engaged when an activity presents a challenge that matches
 their current abilities. Tasks that are too easy can become boring, while tasks that are too difficult can cause
 frustration and disengagement.
 
@@ -84,7 +84,7 @@ where difficulty can be adapted to individual progress.
 
 ### Storytelling
 
-**Rationale or Context:** Stories provide context, meaning, and continuity to activities. People can become more engaged
+**Context:** Stories provide context, meaning, and continuity to activities. People can become more engaged
 when tasks are connected through a narrative that gives them a reason to participate and a sense of progression.
 
 **Problem:** A sequence of disconnected tasks may feel repetitive or meaningless, making it difficult for users to
@@ -156,7 +156,7 @@ where a narrative can make progression more meaningful.
 
 ### Intentional Gaps
 
-**Rationale or Context:** Leaving some information or functionality undisclosed can create anticipation and encourage
+**Context:** Leaving some information or functionality undisclosed can create anticipation and encourage
 exploration. An intentional gap gives users a reason to continue interacting because they expect to discover something
 that is not yet available or fully explained.
 
@@ -226,7 +226,7 @@ discovering additional information is part of the intended interaction.
 
 ### Investment Loops
 
-**Rationale or Context:** When users invest time, effort, information, or resources in a system, they create value that
+**Context:** When users invest time, effort, information, or resources in a system, they create value that
 can make returning to that system more meaningful. Their investment can also improve the experience, create accumulated
 progress, or unlock additional opportunities.
 
@@ -312,7 +312,7 @@ accumulated user contributions improve the experience.
 
 ### Periodic Events
 
-**Rationale or Context:** Events that occur at regular or predictable intervals can create recurring opportunities for
+**Context:** Events that occur at regular or predictable intervals can create recurring opportunities for
 participation. Their scheduled nature gives users something to anticipate and can establish a habit of returning to an
 application or service.
 
@@ -392,7 +392,7 @@ recurring activities or scheduled content.
 
 ### Hedonic Adaptation
 
-**Rationale or Context:** People tend to become accustomed to repeated experiences, rewards, and positive changes. Over
+**Context:** People tend to become accustomed to repeated experiences, rewards, and positive changes. Over
 time, something that initially felt exciting or rewarding may become ordinary, reducing its ability to maintain
 motivation.
 
@@ -463,7 +463,7 @@ repeatedly perform similar activities.
 
 ### Levels
 
-**Rationale or Context:** Levels divide progression into distinct stages that communicate achievement and provide users
+**Context:** Levels divide progression into distinct stages that communicate achievement and provide users
 with intermediate goals. Moving to a higher level can make progress visible and create a sense of advancement.
 
 **Problem:** Users may struggle to understand how far they have progressed or what they should accomplish next when an
@@ -532,7 +532,7 @@ progress can be divided into stages.
 
 ### Self-Monitoring
 
-**Rationale or Context:** People can become more aware of their behavior and progress when they regularly observe and
+**Context:** People can become more aware of their behavior and progress when they regularly observe and
 record their own activities. Monitoring makes otherwise difficult-to-notice patterns visible and can support more
 deliberate decisions.
 
@@ -610,7 +610,7 @@ systems where users benefit from tracking their own behavior.
 
 ### Variable Rewards
 
-**Rationale or Context:** Unpredictable rewards can maintain interest because users do not know exactly what they will
+**Context:** Unpredictable rewards can maintain interest because users do not know exactly what they will
 receive from each interaction. The uncertainty surrounding the outcome can make repeated participation more stimulating
 than receiving an identical reward every time.
 
@@ -677,7 +677,7 @@ rewards is appropriate. Avoid using unpredictable rewards to encourage harmful o
 
 ### Fixed rewards
 
-**Rationale or Context:** A fixed reward provides a predictable benefit when a user completes a defined action or
+**Context:** A fixed reward provides a predictable benefit when a user completes a defined action or
 reaches a specified goal. Knowing what the reward will be can help users understand the value of participating and what
 they need to accomplish.
 
@@ -734,7 +734,7 @@ experiences where predictable incentives support participation.
 
 ### Shaping
 
-**Rationale or Context:** Shaping is a learning principle in which a desired behavior is developed through reinforcement
+**Context:** Shaping is a learning principle in which a desired behavior is developed through reinforcement
 of progressively closer approximations to the final behavior. Instead of expecting users to perform a complex task
 immediately, the system encourages gradual improvement.
 
@@ -821,7 +821,7 @@ need to learn complex actions incrementally.
 
 ### Goal-Gradient Effect
 
-**Rationale or Context:** People tend to increase their effort as they perceive themselves getting closer to a goal.
+**Context:** People tend to increase their effort as they perceive themselves getting closer to a goal.
 Visible progress can therefore strengthen motivation, particularly when users can see that only a small amount of work
 remains.
 
@@ -890,7 +890,7 @@ experiences where users work toward a defined goal.
 
 ### Privileges
 
-**Rationale or Context:** People may value access to special rights, services, or opportunities that are not available
+**Context:** People may value access to special rights, services, or opportunities that are not available
 to everyone. Privileges can communicate recognition or progression by granting users additional capabilities or
 benefits.
 
@@ -956,7 +956,7 @@ where different participation levels provide legitimate additional benefits.
 
 ### Unlock Features
 
-**Rationale or Context:** Making additional functionality available after users complete specific activities can create
+**Context:** Making additional functionality available after users complete specific activities can create
 a sense of progression and provide new reasons to explore a system. Unlocking features can also introduce complexity
 gradually rather than exposing every capability immediately.
 
@@ -1025,7 +1025,7 @@ progressive feature availability.
 
 ### Delighters
 
-**Rationale or Context:** Delighters are unexpected positive elements that create a pleasant surprise and improve the
+**Context:** Delighters are unexpected positive elements that create a pleasant surprise and improve the
 perceived quality of an experience. They go beyond basic functional expectations and can make an interaction more
 memorable.
 
@@ -1087,7 +1087,7 @@ small positive surprise can improve the experience.
 
 ### Achievements
 
-**Rationale or Context:** Achievements provide explicit recognition when users accomplish defined goals or demonstrate
+**Context:** Achievements provide explicit recognition when users accomplish defined goals or demonstrate
 particular skills. They make accomplishments visible and can encourage users to explore additional objectives.
 
 **Problem:** Users may complete meaningful activities without recognizing their progress or receiving any indication
@@ -1164,7 +1164,7 @@ users can reach recognizable milestones.
 
 ### Praise
 
-**Rationale or Context:** Positive recognition can reinforce desirable behavior and make users feel that their effort or
+**Context:** Positive recognition can reinforce desirable behavior and make users feel that their effort or
 accomplishment has been acknowledged. Praise can provide immediate emotional feedback following a successful action.
 
 **Problem:** Users may receive little indication that their effort was successful, particularly in activities involving
@@ -1224,7 +1224,7 @@ positive reinforcement can support learning or continued participation.
 
 ### Appointment Dynamic
 
-**Rationale or Context:** The Appointment Dynamic encourages users to return at a specific time to participate in an
+**Context:** The Appointment Dynamic encourages users to return at a specific time to participate in an
 event, receive an outcome, or access an opportunity. Establishing an expected future interaction can create anticipation
 and support recurring engagement.
 
@@ -1290,7 +1290,7 @@ participation depends on a specific time.
 
 ### Prolonged Play
 
-**Rationale or Context:** Some game mechanics encourage users to continue participating beyond their initial intention.
+**Context:** Some game mechanics encourage users to continue participating beyond their initial intention.
 Continuous progression, successive challenges, and additional opportunities can make an experience feel difficult to
 leave.
 

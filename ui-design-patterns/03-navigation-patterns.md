@@ -163,7 +163,7 @@ visibility, simplicity, consistency, and flexibility while minimizing unnecessar
 
 ## 1. Clear Entry Points
 
-**Rationale or Context:** Clear Entry Points provide a small number of clearly defined and visually prominent paths to
+**Context:** Clear Entry Points provide a small number of clearly defined and visually prominent paths to
 the primary tasks users want to perform. They establish an obvious starting point and help users understand what they
 can do without having to explore the entire application.
 
@@ -235,7 +235,7 @@ beginners or occasional users. For example, a public transportation application 
 
 ## 2. Navigation Tabs
 
-**Rationale or Context:** Navigation Tabs divide related sections or modules into separate panels while displaying only
+**Context:** Navigation Tabs divide related sections or modules into separate panels while displaying only
 one panel at a time. The tab labels remain visible, allowing users to understand the available sections and switch
 between them without navigating to a different page.
 
@@ -358,7 +358,7 @@ for Overview, Materials, Assignments, and Grades.
 
 ## 3. Breadcrumbs
 
-**Rationale or Context:** Breadcrumbs display the hierarchical path from a starting point to the current page. Each
+**Context:** Breadcrumbs display the hierarchical path from a starting point to the current page. Each
 preceding level provides a link to a higher-level location, while the final item identifies the current page. They act
 as a compact orientation aid within hierarchical information structures.
 
@@ -430,7 +430,7 @@ the application through external links and need to understand where the current 
 
 ## 4. Escape Hatch
 
-**Rationale or Context:** Escape Hatch provides a consistent and recognizable way for users to leave a restricted
+**Context:** Escape Hatch provides a consistent and recognizable way for users to leave a restricted
 navigation context and return to a familiar location. It is particularly important in interfaces where normal navigation
 options are limited or temporarily unavailable.
 
@@ -517,7 +517,7 @@ information.
 
 ## 5. Modal Panel
 
-**Rationale or Context:** A Modal Panel is a temporary interface displayed above the current content that requires users
+**Context:** A Modal Panel is a temporary interface displayed above the current content that requires users
 to complete or dismiss a specific interaction before returning to the underlying application. It focuses attention on a
 short, self-contained task while preserving the context from which it was opened.
 
@@ -624,7 +624,7 @@ users should be able to consult while continuing to interact with the underlying
 
 ## 6. Deep Links
 
-**Rationale or Context:** Deep Links provide direct access to specific pages, resources, or states within an application
+**Context:** Deep Links provide direct access to specific pages, resources, or states within an application
 rather than requiring users to begin at its home page and navigate through intermediate sections. They connect users
 directly to the information or functionality relevant to their current task.
 
@@ -705,7 +705,7 @@ that assignment directly rather than sending users to the course home page and r
 
 ## 7. Navigation Menus
 
-**Rationale or Context:** Navigation Menus organize links into primary sections and subordinate levels, allowing users
+**Context:** Navigation Menus organize links into primary sections and subordinate levels, allowing users
 to move directly to different areas of an application. Horizontal and vertical dropdown menus, including accordion
 menus, provide different ways to expose navigation options while managing limited screen space.
 
@@ -858,7 +858,7 @@ municipal website can provide an "Services" menu containing "Certificates", "Per
 
 ## 8. Sequence Map
 
-**Rationale or Context:** A Sequence Map displays the ordered steps of a multi-stage process and indicates the user's
+**Context:** A Sequence Map displays the ordered steps of a multi-stage process and indicates the user's
 current position and progress. It provides a visible representation of the workflow, helping users understand what has
 already been completed and what remains.
 
@@ -1000,7 +1000,7 @@ application can display five stages: Personal Information, Academic Information,
 
 ## 9. Fat Menus
 
-**Rationale or Context:** Fat Menus, also known as Mega Menus or Mega Drop-Downs, are expanded dropdown menus that
+**Context:** Fat Menus, also known as Mega Menus or Mega Drop-Downs, are expanded dropdown menus that
 display many related navigation links simultaneously, usually organized into multiple columns and logical groups. They
 provide a broader overview of available destinations than conventional dropdown menus.
 
@@ -1127,7 +1127,7 @@ providing access to all categories.
 
 ## 10. Sitemap Footer
 
-**Rationale or Context:** Sitemap Footer places a structured overview of important website sections and destinations in
+**Context:** Sitemap Footer places a structured overview of important website sections and destinations in
 the footer of each page. It provides an alternative navigation location for users who reach the bottom of a page and
 need direct access to other parts of the website.
 
@@ -1222,7 +1222,7 @@ links to relevant pages.
 
 ## 11. Sign-In Tools
 
-**Rationale or Context:** Sign-In Tools group access to the user's account and personal functions in a consistent and
+**Context:** Sign-In Tools group access to the user's account and personal functions in a consistent and
 recognizable location. They provide a stable entry point for authentication, profile management, personal settings,
 notifications, and other account-related operations.
 
@@ -1352,7 +1352,7 @@ changing the primary navigation structure.
 
 ## 12. Command Palette
 
-**Rationale or Context:** A Command Palette provides a centralized, searchable interface through which users can
+**Context:** A Command Palette provides a centralized, searchable interface through which users can
 discover and execute application commands. It offers direct access to actions without requiring users to navigate
 through menus, toolbars, or multiple screens.
 
@@ -1483,7 +1483,7 @@ complex business software. For example, a code editor can provide commands such 
 
 ## 13. Progressive Disclosure in Menus
 
-**Rationale or Context:** Progressive Disclosure in Menus reveals navigation options gradually, presenting the most
+**Context:** Progressive Disclosure in Menus reveals navigation options gradually, presenting the most
 relevant choices first and exposing additional levels only when users request them. It reduces the amount of information
 displayed at once while preserving access to less frequently used destinations.
 
@@ -1587,7 +1587,7 @@ additional options revealed when a section is expanded.
 
 ## 14. Shortcut Dropdown
 
-**Rationale or Context:** Shortcut Dropdown provides a compact menu of frequently used destinations or actions that
+**Context:** Shortcut Dropdown provides a compact menu of frequently used destinations or actions that
 users can access directly from a nearby control. It reduces the need to navigate through the full application hierarchy
 when a small set of common options is sufficient.
 
@@ -1697,7 +1697,7 @@ documents, allowing users to switch between them without opening the full file b
 
 ## 15. Animated Transition
 
-**Rationale or Context:** Animated Transition uses a short visual animation to communicate the relationship between two
+**Context:** Animated Transition uses a short visual animation to communicate the relationship between two
 interface states. It makes changes in content, position, or hierarchy easier to follow by showing how one view
 transforms into another rather than presenting an abrupt replacement.
 
@@ -1808,7 +1808,7 @@ navigates back.
 
 ## 16. Annotated Scrollbars
 
-**Rationale or Context:** Annotated Scrollbars extend the conventional scrollbar by using it as a compact overview of
+**Context:** Annotated Scrollbars extend the conventional scrollbar by using it as a compact overview of
 the document or content being navigated. Visual markers indicate the relative positions of important elements, allowing
 users to identify relevant sections without repeatedly scrolling through the entire content.
 
@@ -1929,7 +1929,7 @@ errors, warnings, and search matches along the scrollbar, giving users an overvi
 
 ## 17. Back to Top
 
-**Rationale or Context:** Back to Top provides a direct way to return to the beginning of a long page with a single
+**Context:** Back to Top provides a direct way to return to the beginning of a long page with a single
 interaction. It restores access to the page heading, primary navigation, search controls, or other elements located near
 the top.
 
@@ -2008,7 +2008,7 @@ dozens of articles can provide a floating button that returns users to the docum
 
 ## 18. Menu Page
 
-**Rationale or Context:** Menu Page presents a dedicated page containing a structured collection of links to the main
+**Context:** Menu Page presents a dedicated page containing a structured collection of links to the main
 sections or functions of a website or application. It acts as a table of contents, allowing users to see the available
 destinations in one place instead of navigating through nested menus.
 
@@ -2092,7 +2092,7 @@ Services, Research, and Administration.
 
 ## 19. Pyramid
 
-**Rationale or Context:** Pyramid is a navigation structure that combines a central overview or starting point with a
+**Context:** Pyramid is a navigation structure that combines a central overview or starting point with a
 sequence of related items connected through Previous and Next controls. It allows users to move through content in a
 predefined order while retaining access to the broader collection through a central location or overview.
 

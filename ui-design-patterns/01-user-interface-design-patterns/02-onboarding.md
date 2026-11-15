@@ -9,7 +9,7 @@ reduces unnecessary friction, and helps users understand how to accomplish their
 
 ### 1. Account Registration
 
-**Rationale or Context:** Account registration allows new users to create an identity within an application. It
+**Context:** Account registration allows new users to create an identity within an application. It
 establishes the information and credentials required to access personalized features and retain user-specific data.
 
 **Problem:** Users cannot access account-dependent functionality without first establishing an account. A complicated
@@ -55,7 +55,7 @@ storage.*
 
 ### 2. Social Login
 
-**Rationale or Context:** Social Login allows users to authenticate through an existing account provided by an external
+**Context:** Social Login allows users to authenticate through an existing account provided by an external
 identity provider. It reduces the need to create and manage another set of credentials.
 
 **Problem:** Users may abandon registration when they are required to create another password or complete a lengthy
@@ -101,7 +101,7 @@ callback handling, and server-side token validation. A button alone does not aut
 
 ### 3. Magic Login Link
 
-**Rationale or Context:** A Magic Login Link allows users to authenticate through a temporary link sent to their
+**Context:** A Magic Login Link allows users to authenticate through a temporary link sent to their
 registered email address. It removes the need to enter a password during the login process.
 
 **Problem:** Users may forget passwords or find traditional authentication inconvenient, particularly when they access
@@ -152,7 +152,7 @@ authenticated session.*
 
 ### 4. Deferred Verification
 
-**Rationale or Context:** Deferred Verification allows users to begin using an application before completing certain
+**Context:** Deferred Verification allows users to begin using an application before completing certain
 verification requirements. Verification is postponed until it becomes necessary for a particular operation or level of
 access.
 
@@ -203,7 +203,7 @@ verification when legal, security, or operational requirements demand it before 
 
 ### 5. Lazy Registration
 
-**Rationale or Context:** Lazy Registration postpones account creation until users have experienced some of the
+**Context:** Lazy Registration postpones account creation until users have experienced some of the
 application's functionality or reach an action that requires persistent identity.
 
 **Problem:** Asking users to register before they understand the application's value can introduce friction and
@@ -256,7 +256,7 @@ such as content platforms, tools, and services with optional persistence.
 
 ### 6. Guest Access
 
-**Rationale or Context:** Guest Access allows users to access selected application features without creating an account
+**Context:** Guest Access allows users to access selected application features without creating an account
 or authenticating. It reduces the commitment required to begin using a service.
 
 **Problem:** Mandatory authentication can prevent users from exploring an application or completing tasks that do not
@@ -308,7 +308,7 @@ sensitive operations and protect guest data according to the application's secur
 
 ### 7. Onboarding Carousel
 
-**Rationale or Context:** An onboarding carousel introduces users to an application's main features through a sequence
+**Context:** An onboarding carousel introduces users to an application's main features through a sequence
 of informational slides. It presents a small amount of information at a time and allows users to navigate through the
 introduction.
 
@@ -393,7 +393,7 @@ application.
 
 ### 8. Welcome Screen
 
-**Rationale or Context:** A Welcome Screen is the initial screen presented to users when they enter an application or
+**Context:** A Welcome Screen is the initial screen presented to users when they enter an application or
 begin a new session. It introduces the application and provides a clear starting point.
 
 **Problem:** Users may not know where to begin or what the application expects them to do after their first access.
@@ -438,7 +438,7 @@ experience. Keep the message concise and make the next action clear.
 
 ### 9. Personalization Form
 
-**Rationale or Context:** A Personalization Form collects information about users' preferences, interests, or goals to
+**Context:** A Personalization Form collects information about users' preferences, interests, or goals to
 adapt the application experience to their needs.
 
 **Problem:** A generic application experience may not be relevant to every user. Without preference information, the
@@ -500,7 +500,7 @@ preferences. Keep questions relevant and allow users to update their choices lat
 
 ### 10. Smart Prefill
 
-**Rationale or Context:** Smart Prefill automatically populates input fields using information already available to the
+**Context:** Smart Prefill automatically populates input fields using information already available to the
 application. It reduces repetitive data entry and helps users complete forms more quickly.
 
 **Problem:** Users may need to enter information that the application already knows or can reliably retrieve from an
@@ -544,7 +544,7 @@ if they were confirmed.
 
 ### 11. Connected Accounts
 
-**Rationale or Context:** Connected Accounts allows users to link external services or accounts to an application. This
+**Context:** Connected Accounts allows users to link external services or accounts to an application. This
 enables information exchange and access to capabilities provided by those services.
 
 **Problem:** Users may need to work with information stored in external platforms, but switching between applications or
@@ -592,7 +592,7 @@ integration, and token revocation handling.*
 
 ### 12. Data Import
 
-**Rationale or Context:** Data Import allows users to transfer existing information from files or external sources into
+**Context:** Data Import allows users to transfer existing information from files or external sources into
 an application. It reduces the effort required to populate a new system manually.
 
 **Problem:** Users may already have relevant data stored in spreadsheets, documents, or other applications. Re-entering
@@ -646,7 +646,7 @@ formats, validation errors, and the consequences of importing data.
 
 ### 13. Role-based Invite
 
-**Rationale or Context:** Role-based Invite allows users to invite other people into an application while assigning them
+**Context:** Role-based Invite allows users to invite other people into an application while assigning them
 an initial role. This simplifies collaboration and ensures that invited users receive an appropriate level of access.
 
 **Problem:** Inviting users without defining their responsibilities or access level can create additional administrative
@@ -699,7 +699,7 @@ platforms. Enforce role permissions on the server rather than relying on interfa
 
 ### 14. Permission Priming
 
-**Rationale or Context:** Permission Priming introduces users to permissions that an application may need before
+**Context:** Permission Priming introduces users to permissions that an application may need before
 requesting access to protected resources. It explains why a permission is required and prepares users for the
 authorization prompt.
 
@@ -758,7 +758,7 @@ or notifications. Request permissions contextually and only when they are needed
 
 ### 15. Playthrough
 
-**Rationale or Context:** A Playthrough allows users to experience an application's functionality through an interactive
+**Context:** A Playthrough allows users to experience an application's functionality through an interactive
 demonstration or simulated environment. It helps them understand how the application works by performing actions rather
 than only reading instructions.
 
@@ -806,7 +806,7 @@ effective than reading instructions. Clearly distinguish simulated actions from 
 
 ### 16. Guided Tour
 
-**Rationale or Context:** A Guided Tour introduces users to important interface areas through a sequence of
+**Context:** A Guided Tour introduces users to important interface areas through a sequence of
 explanations. It directs attention to relevant controls and describes their purpose.
 
 **Problem:** New users may overlook important features or struggle to understand how different parts of an interface are
@@ -874,7 +874,7 @@ tours short and avoid forcing users to repeat them unnecessarily.
 
 ### 17. Walkthrough
 
-**Rationale or Context:** A Walkthrough guides users through a specific task by presenting the actions required to
+**Context:** A Walkthrough guides users through a specific task by presenting the actions required to
 complete it. It focuses on accomplishing an objective rather than introducing the entire application.
 
 **Problem:** Users may understand the general interface but still be uncertain about how to complete a particular
@@ -937,7 +937,7 @@ infrequently. Keep each step focused on a specific action and provide a clear co
 
 ### 18. Coachmarks
 
-**Rationale or Context:** Coachmarks are small contextual messages that highlight interface elements and explain how
+**Context:** Coachmarks are small contextual messages that highlight interface elements and explain how
 users can interact with them. They provide guidance directly within the interface.
 
 **Problem:** Users may overlook important controls or fail to understand their purpose when those controls are presented
@@ -976,7 +976,7 @@ existing interface. Avoid displaying too many coachmarks simultaneously.
 
 ### 19. Hotspot
 
-**Rationale or Context:** A Hotspot is an interactive marker placed over an interface or visual element to indicate that
+**Context:** A Hotspot is an interactive marker placed over an interface or visual element to indicate that
 additional information or functionality is available at that location.
 
 **Problem:** Important details may not fit directly into a screen or visual representation. Displaying all explanations
@@ -1018,7 +1018,7 @@ information is associated with specific locations.
 
 ### 20. Inline Hints
 
-**Rationale or Context:** Inline Hints provide short instructions or suggestions directly within the interface, close to
+**Context:** Inline Hints provide short instructions or suggestions directly within the interface, close to
 the element or action they describe.
 
 **Problem:** Users may need small pieces of guidance while interacting with an application, but opening separate
@@ -1061,7 +1061,7 @@ improvements. Keep hints brief and distinguish them from error messages or manda
 
 ### 21. Onboarding Checklist
 
-**Rationale or Context:** An Onboarding Checklist presents the important actions users should complete when starting to
+**Context:** An Onboarding Checklist presents the important actions users should complete when starting to
 use an application. It makes onboarding tasks visible and communicates progress toward becoming fully set up.
 
 **Problem:** New users may not know which actions are necessary to configure an application or reach its most useful
@@ -1111,7 +1111,7 @@ strict sequence.
 
 ### 22. Feature Spotlight
 
-**Rationale or Context:** Feature Spotlight draws attention to a specific application feature, often by highlighting it
+**Context:** Feature Spotlight draws attention to a specific application feature, often by highlighting it
 and presenting a short explanation. It helps users discover functionality that may otherwise remain unnoticed.
 
 **Problem:** Users may be unaware of useful features, especially when those features are introduced after they have
@@ -1161,7 +1161,7 @@ important functionality. Avoid repeatedly interrupting users with promotions for
 
 ### 23. Blank Slate
 
-**Rationale or Context:** A Blank Slate is an initial interface state displayed when there is no content or data to
+**Context:** A Blank Slate is an initial interface state displayed when there is no content or data to
 show. Instead of presenting an empty area, it explains the current state and helps users understand what they can do
 next.
 
@@ -1204,7 +1204,7 @@ created or imported data. Make the suggested action relevant to the user's immed
 
 ### 24. Template Gallery
 
-**Rationale or Context:** A Template Gallery presents predefined structures or starting points that users can select
+**Context:** A Template Gallery presents predefined structures or starting points that users can select
 instead of creating content from scratch. Templates demonstrate available possibilities and accelerate common tasks.
 
 **Problem:** Starting with an empty workspace can require unnecessary effort, particularly when users are unfamiliar
@@ -1253,7 +1253,7 @@ contains.
 
 ### 25. Suggested Action
 
-**Rationale or Context:** Suggested Action recommends a relevant next step based on the user's current state, activity,
+**Context:** Suggested Action recommends a relevant next step based on the user's current state, activity,
 or goals. It helps users progress without requiring them to determine every possible action independently.
 
 **Problem:** Users may understand the application but still be uncertain about what to do next or which action would
@@ -1292,7 +1292,7 @@ control.
 
 ### 26. Success State
 
-**Rationale or Context:** A Success State communicates that an action or process has been completed successfully. It
+**Context:** A Success State communicates that an action or process has been completed successfully. It
 provides confirmation and helps users understand the result of their interaction.
 
 **Problem:** Without clear confirmation, users may be uncertain whether an operation succeeded, whether their input was
@@ -1335,7 +1335,7 @@ meaningful operations. Do not display success feedback before the operation has 
 
 ### 27. Streak Counter
 
-**Rationale or Context:** A Streak Counter displays the number of consecutive days or sessions in which a user has
+**Context:** A Streak Counter displays the number of consecutive days or sessions in which a user has
 completed a defined activity. It makes repeated engagement visible and can encourage users to maintain a routine.
 
 **Problem:** Users may have difficulty recognizing their consistency or maintaining motivation when progress is not
@@ -1387,7 +1387,7 @@ consecutive-day rules, time zones, and persistence on the server.*
 
 ### 28. Reminder Scheduler
 
-**Rationale or Context:** A Reminder Scheduler allows users to configure reminders for future activities or events. It
+**Context:** A Reminder Scheduler allows users to configure reminders for future activities or events. It
 helps users remember tasks that require attention at a later time.
 
 **Problem:** Users may forget to return to an application or complete an activity at the intended time, particularly
@@ -1446,7 +1446,7 @@ jobs or an appropriate notification service.*
 
 ### 29. Suggested Prompts
 
-**Rationale or Context:** Suggested Prompts provide users with example instructions or questions that they can submit to
+**Context:** Suggested Prompts provide users with example instructions or questions that they can submit to
 an artificial intelligence feature. They demonstrate possible interactions and help users understand what the system can
 do.
 
@@ -1496,7 +1496,7 @@ prompts.
 
 ### 30. Refinement Controls
 
-**Rationale or Context:** Refinement Controls allow users to modify or improve AI-generated output through additional
+**Context:** Refinement Controls allow users to modify or improve AI-generated output through additional
 instructions or predefined adjustments. They provide a structured way to iterate on a result without starting the
 interaction from scratch.
 
@@ -1557,7 +1557,7 @@ and displaying its response.*
 
 ### 31. Source Citations
 
-**Rationale or Context:** Source Citations identify the sources of information used by an AI-generated response. They
+**Context:** Source Citations identify the sources of information used by an AI-generated response. They
 help users inspect supporting material and understand where factual claims originated.
 
 **Problem:** AI-generated responses may contain inaccurate or unsupported information. Without access to relevant
@@ -1613,7 +1613,7 @@ system rather than being generated as decorative references.
 
 ### 32. Feature Gate
 
-**Rationale or Context:** A Feature Gate restricts access to a particular capability based on the user's subscription,
+**Context:** A Feature Gate restricts access to a particular capability based on the user's subscription,
 permissions, account status, or other eligibility criteria. It can communicate that a feature exists but is not
 currently available to the user.
 
@@ -1657,7 +1657,7 @@ controlled feature availability. Enforce restrictions on the server as well as i
 
 ### 33. Paywall
 
-**Rationale or Context:** A Paywall restricts access to content or functionality until the user completes a payment or
+**Context:** A Paywall restricts access to content or functionality until the user completes a payment or
 obtains an eligible subscription. It communicates the commercial conditions associated with accessing the protected
 resource.
 
@@ -1709,7 +1709,7 @@ clicked.*
 
 ### 34. Usage Meter
 
-**Rationale or Context:** A Usage Meter displays how much of a limited resource or allowance a user has consumed. It
+**Context:** A Usage Meter displays how much of a limited resource or allowance a user has consumed. It
 helps users understand their current consumption and how much remains available.
 
 **Problem:** Users may not know how close they are to a usage limit, which can lead to unexpected restrictions or
@@ -1755,7 +1755,7 @@ Ensure that the displayed values reflect authoritative usage data.
 
 ### 35. Trial Countdown
 
-**Rationale or Context:** A Trial Countdown displays the time remaining in a temporary trial period. It helps users
+**Context:** A Trial Countdown displays the time remaining in a temporary trial period. It helps users
 understand when the trial expires and when subscription or access conditions may change.
 
 **Problem:** Users may be unaware of the duration of their trial or when access to trial features will end.
@@ -1813,7 +1813,7 @@ browser countdown is informational and must not control access.*
 
 ### 36. Cancellation Flow
 
-**Rationale or Context:** A Cancellation Flow guides users through the process of ending a subscription, service, or
+**Context:** A Cancellation Flow guides users through the process of ending a subscription, service, or
 account relationship. It communicates the consequences of cancellation and provides a clear way to complete the request.
 
 **Problem:** Users may struggle to find cancellation controls or understand what happens after they cancel. Unclear

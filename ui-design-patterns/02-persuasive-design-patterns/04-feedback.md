@@ -8,7 +8,7 @@ action.
 
 ### Kairos
 
-**Rationale or Context:** Kairos is the concept of the right or opportune moment for an action. People are more
+**Context:** Kairos is the concept of the right or opportune moment for an action. People are more
 receptive to information, offers, and suggestions during particular situations of change or recurring behavioral
 patterns. The same message can have a different effect depending on when it is delivered, so identifying relevant
 moments is more effective than communicating indiscriminately.
@@ -99,7 +99,7 @@ decision. Do not use when the timing of the message has no meaningful effect on 
 
 ### Feedback Loops
 
-**Rationale or Context:** A feedback loop occurs when information about the result of an action is returned to the user
+**Context:** A feedback loop occurs when information about the result of an action is returned to the user
 and influences subsequent behavior. Users can adjust their actions when they understand how their behavior affects a
 system or contributes to a larger goal. Feedback loops can be positive, amplifying changes, or negative, counteracting
 changes and stabilizing a system.
@@ -218,7 +218,7 @@ reinforcing and stabilizing effects to avoid uncontrolled feedback.
 
 ### Tailoring
 
-**Rationale or Context:** Tailoring adapts information and experiences to individual users. Information that reflects a
+**Context:** Tailoring adapts information and experiences to individual users. Information that reflects a
 person's needs, interests, personality, goals, or usage context can be more relevant and persuasive than generic
 information. Recognizing returning users and responding to their circumstances can also improve the perceived
 credibility of a system.
@@ -320,7 +320,7 @@ personalization that does not improve relevance or that makes unsupported assump
 
 ### Trigger
 
-**Rationale or Context:** A trigger is a prompt or cue that reminds and motivates a person to perform an action. A
+**Context:** A trigger is a prompt or cue that reminds and motivates a person to perform an action. A
 behavior is more likely to occur when motivation, ability, and a prompt converge at the same moment. Triggers can be
 external, such as notifications and reminders, or internal, when a familiar situation or activity prompts a particular
 behavior.
@@ -415,7 +415,7 @@ before deciding when and how to present a prompt.
 
 ### Simulation
 
-**Rationale or Context:** Simulation allows users to explore how different inputs and actions affect an outcome. By
+**Context:** Simulation allows users to explore how different inputs and actions affect an outcome. By
 representing cause-and-effect relationships in an interactive environment, a system gives users an opportunity to
 experiment and observe results without immediately experiencing real-world consequences. Simulations can also help users
 rehearse behaviors and understand situations that would otherwise be difficult, costly, or intimidating to experience
@@ -527,7 +527,7 @@ real-world outcomes.
 
 ### Fresh Start Effect
 
-**Rationale or Context:** The Fresh Start Effect describes the increased motivation people can experience at the
+**Context:** The Fresh Start Effect describes the increased motivation people can experience at the
 beginning of a new time period. Temporal landmarks, such as the start of a week, month, or year, can create a
 psychological separation between past behavior and future goals. This separation encourages people to think about their
 longer-term aspirations and treat a new period as an opportunity to make a change.

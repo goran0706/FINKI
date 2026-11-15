@@ -9,7 +9,7 @@ reduce the mental effort required to complete tasks.
 
 ### Tunnelling
 
-**Rationale or Context:** When people focus on a particular task or objective, their attention can become concentrated
+**Context:** When people focus on a particular task or objective, their attention can become concentrated
 on the information directly related to it. This focused attention, sometimes described as attentional tunnelling, can
 make unrelated information less noticeable.
 
@@ -101,7 +101,7 @@ where users need to concentrate on a specific activity.
 
 ### Reduction
 
-**Rationale or Context:** Reducing the amount of information and the number of simultaneous choices can make an
+**Context:** Reducing the amount of information and the number of simultaneous choices can make an
 interface easier to understand. People have limited attentional and cognitive resources, so unnecessary visual and
 informational complexity can interfere with their ability to identify relevant information.
 
@@ -176,7 +176,7 @@ where reducing complexity improves comprehension.
 
 ### Isolation Effect
 
-**Rationale or Context:** An element that visually differs from surrounding elements is more likely to attract attention
+**Context:** An element that visually differs from surrounding elements is more likely to attract attention
 and be remembered. This principle is associated with the Von Restorff effect, which describes how distinctive items can
 stand out among otherwise similar items.
 
@@ -248,7 +248,7 @@ information that users need to identify quickly.
 
 ### Picture Superiority Effect
 
-**Rationale or Context:** People often remember visual information more effectively than equivalent information
+**Context:** People often remember visual information more effectively than equivalent information
 presented only as text. Images can provide recognizable representations of objects, concepts, and relationships, making
 information easier to interpret and recall.
 
@@ -319,7 +319,7 @@ visual recognition helps users understand or remember information.
 
 ### Zeigarnik Effect
 
-**Rationale or Context:** The Zeigarnik effect describes the tendency to remember interrupted or unfinished tasks more
+**Context:** The Zeigarnik effect describes the tendency to remember interrupted or unfinished tasks more
 readily than completed tasks. An incomplete activity can remain cognitively active, creating a sense that something
 still needs to be resolved.
 
@@ -436,7 +436,7 @@ experiences where users may leave tasks unfinished and return later.
 
 ### Chunking
 
-**Rationale or Context:** Chunking is the process of organizing individual pieces of information into meaningful groups.
+**Context:** Chunking is the process of organizing individual pieces of information into meaningful groups.
 People can process and remember information more effectively when related elements are presented as structured units
 rather than as a long sequence of unrelated details.
 
@@ -503,7 +503,7 @@ that present multiple related pieces of information.
 
 ### Anchoring
 
-**Rationale or Context:** Anchoring describes the tendency to rely heavily on an initial piece of information when
+**Context:** Anchoring describes the tendency to rely heavily on an initial piece of information when
 making subsequent judgments. The first value, estimate, or reference point encountered can influence how people evaluate
 later information, even when that initial reference is arbitrary or not especially relevant.
 
@@ -563,7 +563,7 @@ users evaluate values relative to a reference point.
 
 ### Serial Positioning Effect
 
-**Rationale or Context:** The serial position effect describes how the position of information in a sequence influences
+**Context:** The serial position effect describes how the position of information in a sequence influences
 how well it is remembered. People tend to recall items at the beginning and end of a sequence more readily than items in
 the middle. These tendencies are commonly associated with the primacy and recency effects.
 
@@ -619,7 +619,7 @@ interfaces where the order of information matters.
 
 ### Recognition over Recall
 
-**Rationale or Context:** Recognition is generally easier than recalling information from memory without external cues.
+**Context:** Recognition is generally easier than recalling information from memory without external cues.
 Interfaces that display available choices, previously used information, or recognizable controls reduce the amount of
 information users must remember independently.
 
@@ -681,7 +681,7 @@ visible options can reduce reliance on memory.
 
 ### Pattern Recognition
 
-**Rationale or Context:** People naturally identify recurring structures, similarities, and relationships in
+**Context:** People naturally identify recurring structures, similarities, and relationships in
 information. Recognizing familiar patterns allows users to interpret new information more quickly by connecting it to
 previously encountered structures.
 
@@ -757,7 +757,7 @@ repeatedly interpret similar information.
 
 ### Sequencing
 
-**Rationale or Context:** The order in which information and actions are presented influences how easily people can
+**Context:** The order in which information and actions are presented influences how easily people can
 understand and complete a process. Presenting steps in a logical sequence helps users build understanding progressively
 and reduces uncertainty about what should happen next.
 
@@ -846,7 +846,7 @@ dependent steps.
 
 ### Conceptual Metaphor
 
-**Rationale or Context:** A conceptual metaphor uses a familiar concept or real-world experience to help users
+**Context:** A conceptual metaphor uses a familiar concept or real-world experience to help users
 understand an unfamiliar digital system. By connecting abstract functionality to something people already understand, an
 interface can make complex interactions easier to interpret.
 

@@ -7,7 +7,7 @@ patterns for shopping and encouraging users to introduce other people to a produ
 
 ### Coupon
 
-**Rationale or Context:** Coupons provide users with discounts or other promotional benefits when purchasing products or
+**Context:** Coupons provide users with discounts or other promotional benefits when purchasing products or
 services. They can encourage purchases, reward existing customers, and support promotional campaigns.
 
 **Problem:** Users may be eligible for a discount but have no convenient way to apply it during checkout. Alternatively,
@@ -148,7 +148,7 @@ discount before the user confirms the purchase.
 
 ### Pricing table
 
-**Rationale or Context:** When users need to choose between different products, subscriptions, or service plans, they
+**Context:** When users need to choose between different products, subscriptions, or service plans, they
 must understand what each option includes and how much it costs. A pricing table presents these alternatives together so
 users can compare them without navigating between separate pages.
 
@@ -276,7 +276,7 @@ conditions, and distinguish included features from optional paid additions.
 
 ### Product page
 
-**Rationale or Context:** Users need sufficient information about a product before deciding whether to purchase it. A
+**Context:** Users need sufficient information about a product before deciding whether to purchase it. A
 product page brings together the information, images, pricing, and purchasing options required to evaluate a specific
 item.
 
@@ -398,7 +398,7 @@ availability and pricing, and ensure that product variations are clearly selecta
 
 ### Shopping Cart
 
-**Rationale or Context:** Users purchasing multiple products need a place to review and manage their selections before
+**Context:** Users purchasing multiple products need a place to review and manage their selections before
 completing an order. A shopping cart provides a temporary collection of selected items and allows users to modify their
 purchase.
 
@@ -565,7 +565,7 @@ contents appropriately when users navigate away or return later.
 
 ### Tip A Friend
 
-**Rationale or Context:** Users who find a product or service valuable may be willing to recommend it to other people. A
+**Context:** Users who find a product or service valuable may be willing to recommend it to other people. A
 referral mechanism makes it easier to share that recommendation and can help an application reach new users through
 existing users' social connections.
 

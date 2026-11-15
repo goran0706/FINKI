@@ -9,7 +9,7 @@ place.
 
 ### 1. Drag and Drop
 
-**Rationale or Context:** Drag and drop allows users to manipulate interface elements directly by moving them from one
+**Context:** Drag and drop allows users to manipulate interface elements directly by moving them from one
 location to another. It is useful when the relationship between the source and destination is visually apparent and
 direct manipulation is more intuitive than using conventional controls.
 
@@ -76,7 +76,7 @@ Provide an alternative interaction for users who cannot or prefer not to use a m
 
 ### 2. Structured Format
 
-**Rationale or Context:** Some information follows a predictable structure, such as dates, telephone numbers, postal
+**Context:** Some information follows a predictable structure, such as dates, telephone numbers, postal
 codes, or identification numbers. Presenting input fields according to that structure helps users understand the
 expected format.
 
@@ -137,7 +137,7 @@ segmentation when users can enter the information more easily in a single field.
 
 ### 3. Keyboard Shortcuts
 
-**Rationale or Context:** Keyboard shortcuts allow users to perform frequent actions without navigating through menus or
+**Context:** Keyboard shortcuts allow users to perform frequent actions without navigating through menus or
 using a mouse. They can make interfaces more efficient for users who regularly perform the same operations.
 
 **Problem:** Requiring users to navigate through interface controls for every action can interrupt their workflow,
@@ -189,7 +189,7 @@ frequently repeat the same actions. Ensure that shortcuts do not interfere with 
 
 ### 4. Rule Builder
 
-**Rationale or Context:** A rule builder allows users to construct conditions through interface controls instead of
+**Context:** A rule builder allows users to construct conditions through interface controls instead of
 writing expressions or queries manually. It makes complex filtering and configuration tasks accessible to users who may
 not understand the underlying syntax.
 
@@ -252,7 +252,7 @@ other applications that require user-defined conditions.
 
 ### 5. Captcha
 
-**Rationale or Context:** CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart) is used
+**Context:** CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart) is used
 to distinguish human users from automated programs. It introduces a verification step before allowing certain actions.
 
 **Problem:** Automated bots can abuse forms, create fake accounts, submit spam, or repeatedly access services.
@@ -299,7 +299,7 @@ CAPTCHA verification must be performed on the server using a trusted CAPTCHA pro
 
 ### 6. Inplace Editor
 
-**Rationale or Context:** An inplace editor allows users to modify content directly where it is displayed instead of
+**Context:** An inplace editor allows users to modify content directly where it is displayed instead of
 navigating to a separate editing page or form.
 
 **Problem:** Moving between display and editing screens for small changes introduces unnecessary navigation and
@@ -369,7 +369,7 @@ users may need to update frequently. Avoid it for complex forms or substantial c
 
 ### 7. Preview
 
-**Rationale or Context:** A preview allows users to see how entered information or created content will appear before
+**Context:** A preview allows users to see how entered information or created content will appear before
 submitting or publishing it.
 
 **Problem:** Users may not know how their input will be presented after submission. This uncertainty can lead to
@@ -406,7 +406,7 @@ appearance matters. Treat user-provided content safely rather than inserting unt
 
 ### 8. Autosave
 
-**Rationale or Context:** Autosave automatically preserves user input as it changes, reducing the need for users to
+**Context:** Autosave automatically preserves user input as it changes, reducing the need for users to
 remember to save their work manually.
 
 **Problem:** Users can lose their work if they forget to save, navigate away from a page, or experience an unexpected
@@ -453,7 +453,7 @@ changes, and recovery.
 
 ### 9. Password Strength Meter
 
-**Rationale or Context:** A password strength meter gives users immediate feedback about the relative strength of a
+**Context:** A password strength meter gives users immediate feedback about the relative strength of a
 password while they are creating it.
 
 **Problem:** Users may choose weak passwords without understanding the requirements or characteristics that make a
@@ -506,7 +506,7 @@ strength score as a security guarantee or replace server-side password policy en
 
 ### 10. Fill in the Blanks
 
-**Rationale or Context:** Fill in the blanks presents users with incomplete text or statements and asks them to provide
+**Context:** Fill in the blanks presents users with incomplete text or statements and asks them to provide
 the missing information. It is useful when the input must fit a specific context or sentence structure.
 
 **Problem:** Users may need to provide information in a predefined structure, but a conventional form does not always
@@ -551,7 +551,7 @@ interactions where users complete predefined statements.
 
 ### 11. WYSIWYG
 
-**Rationale or Context:** WYSIWYG (What You See Is What You Get) editors allow users to create and format content while
+**Context:** WYSIWYG (What You See Is What You Get) editors allow users to create and format content while
 viewing an approximation of its final appearance.
 
 **Problem:** Users may need to produce formatted content but lack the technical knowledge required to write markup or
@@ -597,7 +597,7 @@ demonstrations. Production editors should use a maintained rich-text editing lib
 
 ### 12. Input Feedback
 
-**Rationale or Context:** Input feedback communicates the current state of a field while users are entering information.
+**Context:** Input feedback communicates the current state of a field while users are entering information.
 It helps users understand whether their input is valid and whether additional action is required.
 
 **Problem:** Without immediate feedback, users may only discover input errors after submitting a form, making correction
@@ -643,7 +643,7 @@ Avoid displaying errors before users have had a reasonable opportunity to enter 
 
 ### 13. Calendar Picker
 
-**Rationale or Context:** A calendar picker allows users to select dates through a visual calendar instead of entering
+**Context:** A calendar picker allows users to select dates through a visual calendar instead of entering
 date values manually.
 
 **Problem:** Manually entering dates can result in formatting errors, invalid values, or uncertainty about the available
@@ -684,7 +684,7 @@ Native browser date controls are suitable when a custom calendar interface is un
 
 ### 14. Morphing Controls
 
-**Rationale or Context:** Morphing controls change their appearance or behavior in response to user interaction. A
+**Context:** Morphing controls change their appearance or behavior in response to user interaction. A
 single control can represent different states of an action without requiring a separate interface element for each
 state.
 
@@ -750,7 +750,7 @@ understandable.
 
 ### 15. Expandable Input
 
-**Rationale or Context:** An expandable input starts in a compact state and provides more space when users interact with
+**Context:** An expandable input starts in a compact state and provides more space when users interact with
 it. This allows interfaces to preserve screen space while keeping input controls accessible.
 
 **Problem:** Permanently displaying large input fields can make an interface unnecessarily crowded, particularly when
@@ -796,7 +796,7 @@ interfaces. Ensure that expansion does not obscure important content or make the
 
 ### 16. Settings
 
-**Rationale or Context:** Settings allow users to configure application behavior according to their preferences. They
+**Context:** Settings allow users to configure application behavior according to their preferences. They
 provide a dedicated place for controlling options that affect how the application works or appears.
 
 **Problem:** Users may need to adjust application behavior, but exposing every configuration option directly in the main
@@ -844,7 +844,7 @@ behavior. Provide clear descriptions and apply changes consistently.
 
 ### 17. Forgiving Format
 
-**Rationale or Context:** Forgiving format allows users to enter information without requiring them to follow an exact
+**Context:** Forgiving format allows users to enter information without requiring them to follow an exact
 formatting convention. The interface interprets or normalizes the input into the format expected by the application.
 
 **Problem:** Users may understand the information being requested but enter it using different separators, spacing, or
@@ -888,7 +888,7 @@ its meaning.
 
 ### 18. Undo
 
-**Rationale or Context:** Undo allows users to reverse an action and restore a previous state. It provides a safety
+**Context:** Undo allows users to reverse an action and restore a previous state. It provides a safety
 mechanism for operations that may otherwise be difficult or impossible to correct.
 
 **Problem:** Users can make mistakes or change their minds after performing an action. Without a way to reverse the
@@ -934,7 +934,7 @@ For complex applications, maintain an action history rather than storing only a 
 
 ### 19. Input Prompt
 
-**Rationale or Context:** An input prompt provides instructions, examples, or contextual guidance that helps users
+**Context:** An input prompt provides instructions, examples, or contextual guidance that helps users
 understand what information they should enter.
 
 **Problem:** Users may be uncertain about the expected input, particularly when a field requires a specific value or
@@ -978,7 +978,7 @@ typing.
 
 ### 20. Good Defaults
 
-**Rationale or Context:** Good defaults provide users with preselected or automatically populated values that are
+**Context:** Good defaults provide users with preselected or automatically populated values that are
 appropriate for the most common situations. They reduce the amount of information users must enter manually.
 
 **Problem:** Requiring users to configure every option or enter values that can reasonably be anticipated increases
@@ -1023,7 +1023,7 @@ relevant and safe; do not assume that a common choice is appropriate for every u
 
 ### 21. Wizard
 
-**Rationale or Context:** A wizard divides a complex task into a sequence of smaller, manageable steps. Each step
+**Context:** A wizard divides a complex task into a sequence of smaller, manageable steps. Each step
 focuses on a limited set of information or decisions, helping users complete a process progressively.
 
 **Problem:** Presenting all fields and decisions on a single screen can overwhelm users, particularly when a task
@@ -1107,7 +1107,7 @@ unnecessary steps and preserve entered information when users navigate backward.
 
 ### 22. Inline Help Box
 
-**Rationale or Context:** An inline help box displays contextual assistance close to the interface element or task it
+**Context:** An inline help box displays contextual assistance close to the interface element or task it
 explains. Users can access guidance without navigating to a separate help page.
 
 **Problem:** Users may need clarification while completing a task, but external documentation or general help pages can
@@ -1150,7 +1150,7 @@ controls that need additional explanation. Keep the content relevant to the imme
 
 ### 23. Steps Left
 
-**Rationale or Context:** Steps Left communicates how many steps remain before a process is complete. It helps users
+**Context:** Steps Left communicates how many steps remain before a process is complete. It helps users
 understand the expected effort and their progress through a multi-stage task.
 
 **Problem:** When users cannot determine how much work remains, they may become uncertain about the duration or
@@ -1208,7 +1208,7 @@ accurate and avoid presenting misleading progress information.
 
 ### 24. Completeness Meter
 
-**Rationale or Context:** A completeness meter communicates how much of a task, profile, or form has been completed. It
+**Context:** A completeness meter communicates how much of a task, profile, or form has been completed. It
 provides a visible indication of progress and helps users identify remaining information.
 
 **Problem:** Users may not know which parts of a form or profile are incomplete, especially when information is
@@ -1259,7 +1259,7 @@ requirements.
 
 ### 25. Pay To Promote
 
-**Rationale or Context:** Pay To Promote allows users or content owners to pay for increased visibility or placement
+**Context:** Pay To Promote allows users or content owners to pay for increased visibility or placement
 within a platform. It introduces a paid promotion mechanism alongside ordinary content discovery and ranking.
 
 **Problem:** Users may want to increase the visibility of their content, products, or submissions beyond what organic
@@ -1314,7 +1314,7 @@ processing requires a payment provider, server-side validation, and secure handl
 
 ### 26. Rate Content
 
-**Rationale or Context:** Rate Content allows users to evaluate content, products, services, or other contributions
+**Context:** Rate Content allows users to evaluate content, products, services, or other contributions
 using a predefined rating scale. Ratings provide feedback and can help other users assess the quality or relevance of an
 item.
 
@@ -1364,7 +1364,7 @@ persist ratings, enforce its voting rules, and calculate aggregate results on th
 
 ### 27. Vote To Promote
 
-**Rationale or Context:** Vote To Promote allows community members to influence the visibility or ranking of content
+**Context:** Vote To Promote allows community members to influence the visibility or ranking of content
 through voting. Contributions that receive sufficient support can be given greater prominence.
 
 **Problem:** Platforms may need a way for communities to collectively determine which submissions deserve more
@@ -1410,7 +1410,7 @@ storage, user eligibility checks, duplicate-vote prevention, and appropriate abu
 
 ### 28. Wiki
 
-**Rationale or Context:** A wiki allows users to collaboratively create, edit, and maintain shared content. Information
+**Context:** A wiki allows users to collaboratively create, edit, and maintain shared content. Information
 can be updated by multiple contributors rather than being controlled exclusively by a single author.
 
 **Problem:** Shared knowledge can become outdated or fragmented when users cannot easily contribute corrections,
@@ -1461,7 +1461,7 @@ requires server-side storage, authentication, revision history, and mechanisms f
 
 ### 29. Flagging & Reporting
 
-**Rationale or Context:** Flagging and Reporting allows users to identify content or behavior that may violate platform
+**Context:** Flagging and Reporting allows users to identify content or behavior that may violate platform
 rules or community standards. It provides a mechanism for users to bring potentially harmful or inappropriate material
 to the attention of moderators.
 

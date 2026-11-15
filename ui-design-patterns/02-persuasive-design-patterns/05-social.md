@@ -8,7 +8,7 @@ the way people perceive themselves and others.
 
 ### Authority Bias
 
-**Rationale or Context:** Authority Bias describes the tendency to attribute greater credibility and accuracy to people
+**Context:** Authority Bias describes the tendency to attribute greater credibility and accuracy to people
 perceived as authorities. People often rely on recognized expertise, professional titles, credentials, or other symbols
 of authority when evaluating information, particularly in unfamiliar or complex situations. This can simplify
 decision-making, but it can also lead people to accept inaccurate claims without sufficient scrutiny.
@@ -87,7 +87,7 @@ not fabricate authority, exaggerate qualifications, or use irrelevant titles and
 
 ### Liking
 
-**Rationale or Context:** The Liking principle describes the tendency to be more receptive to people and organizations
+**Context:** The Liking principle describes the tendency to be more receptive to people and organizations
 we like. Similarity, familiarity, positive interactions, compliments, cooperation, and attractive presentation can all
 contribute to liking. People are often more willing to trust recommendations or accept requests from individuals with
 whom they feel a positive connection.
@@ -186,7 +186,7 @@ users feel monitored.
 
 ### Retaliation
 
-**Rationale or Context:** Retaliation, also described as revenge or negative reciprocity, reflects the tendency to
+**Context:** Retaliation, also described as revenge or negative reciprocity, reflects the tendency to
 respond to another person's actions in kind. In social interactions, people may feel motivated to return a negative
 action or restore a perceived balance. In digital environments, this mechanism can also be used in playful competition,
 where one user's action creates an opportunity for another user to respond.
@@ -265,7 +265,7 @@ harassment, hostility, personal attacks, or destructive cycles of retaliation.
 
 ### Role Playing
 
-**Rationale or Context:** Role Playing uses the psychological effects of adopting a particular identity, responsibility,
+**Context:** Role Playing uses the psychological effects of adopting a particular identity, responsibility,
 or point of view. When people assume a role, they may begin to think and behave in ways that are consistent with its
 expectations. A role can also provide a framework for understanding responsibilities, practicing unfamiliar behaviors,
 and exploring different perspectives.
@@ -360,7 +360,7 @@ expectations.
 
 ### Self-Expression
 
-**Rationale or Context:** Self-Expression describes the human motivation to communicate personality, opinions, feelings,
+**Context:** Self-Expression describes the human motivation to communicate personality, opinions, feelings,
 interests, and affiliations. People use digital products not only to complete tasks but also to present aspects of their
 identity to others. Customization, user-generated content, comments, reactions, and personal profiles provide
 opportunities for this expression.
@@ -464,7 +464,7 @@ users to disclose personal information or making unnecessary self-expression a r
 
 ### Reciprocation
 
-**Rationale or Context:** Reciprocation describes the social expectation that people should return favors, gifts, or
+**Context:** Reciprocation describes the social expectation that people should return favors, gifts, or
 helpful actions they have received. When someone provides value, the recipient may feel motivated or socially obligated
 to respond in kind. In digital products, this can occur when a platform provides useful resources, assistance, or
 benefits before asking users to contribute or participate.
@@ -553,7 +553,7 @@ returning a favor.
 
 ### Social Proof
 
-**Rationale or Context:** Social Proof describes the tendency to use other people's behavior as evidence of what is
+**Context:** Social Proof describes the tendency to use other people's behavior as evidence of what is
 appropriate or desirable, particularly in unfamiliar situations. When users are uncertain, they may look at the choices,
 opinions, or actions of people similar to themselves to help determine what to do. Social Proof can reduce uncertainty
 and make unfamiliar decisions easier.
@@ -625,7 +625,7 @@ Do not fabricate reviews, inflate usage statistics, or imply that popularity gua
 
 ### Cognitive Dissonance
 
-**Rationale or Context:** Cognitive Dissonance is the psychological discomfort that occurs when a person's beliefs,
+**Context:** Cognitive Dissonance is the psychological discomfort that occurs when a person's beliefs,
 values, attitudes, or actions conflict with one another. People are often motivated to reduce this inconsistency by
 changing their behavior, adjusting their beliefs, or finding explanations that reconcile the conflict. Making a
 discrepancy visible can encourage reflection and behavioral change.
@@ -732,7 +732,7 @@ in situations involving vulnerable users or sensitive personal circumstances.
 
 ### Positive Mimicry
 
-**Rationale or Context:** Positive Mimicry, also known as mirroring or the Chameleon Effect, describes the tendency to
+**Context:** Positive Mimicry, also known as mirroring or the Chameleon Effect, describes the tendency to
 unconsciously imitate the behavior, expressions, or communication styles of others. Observing and adopting behaviors
 from peers can help people learn unfamiliar actions, establish rapport, and develop a sense of similarity. In digital
 products, visible examples of constructive behavior can make those behaviors easier to understand and adopt.
@@ -811,7 +811,7 @@ needs.
 
 ### Commitment & Consistency
 
-**Rationale or Context:** Commitment & Consistency describes the tendency to act in ways that align with previous
+**Context:** Commitment & Consistency describes the tendency to act in ways that align with previous
 statements, decisions, and commitments. People generally prefer to appear consistent with their expressed beliefs and
 actions. Once someone makes a voluntary commitment, they may become more motivated to follow through with related
 behavior.
@@ -897,7 +897,7 @@ commitments or making it unnecessarily difficult to change or withdraw them.
 
 ### Reputation
 
-**Rationale or Context:** Reputation is the collective perception of a person's or organization's reliability,
+**Context:** Reputation is the collective perception of a person's or organization's reliability,
 expertise, behavior, and contributions. People often adjust their actions based on how they believe others perceive
 them. In digital communities, reputation can be influenced by reviews, ratings, contribution history, endorsements, and
 other visible indicators of trustworthiness.
@@ -982,7 +982,7 @@ participating.
 
 ### Halo Effect
 
-**Rationale or Context:** The Halo Effect is a cognitive bias in which an overall impression of a person, product, or
+**Context:** The Halo Effect is a cognitive bias in which an overall impression of a person, product, or
 organization influences judgments about its individual characteristics. A positive impression in one area can lead
 people to assume that other qualities are also positive, even when those qualities have not been independently
 evaluated. First impressions and visual presentation can therefore influence perceptions of usability, reliability, and
@@ -1071,7 +1071,7 @@ interaction. Treat positive impressions as a complement to substantive quality, 
 
 ### Nostalgia Effect
 
-**Rationale or Context:** The Nostalgia Effect describes the emotional response associated with remembering meaningful
+**Context:** The Nostalgia Effect describes the emotional response associated with remembering meaningful
 experiences from the past. Nostalgic memories can strengthen feelings of identity, belonging, and social connection.
 They can also influence present decisions by emphasizing positive memories and emotional associations with previous
 experiences.
@@ -1142,7 +1142,7 @@ feeds. Avoid exploiting sensitive memories or assuming that all users associate 
 
 ### Competition
 
-**Rationale or Context:** Competition uses the human motivation to compare performance and achieve outcomes that others
+**Context:** Competition uses the human motivation to compare performance and achieve outcomes that others
 cannot simultaneously attain. When people share an environment with common objectives, competition can encourage effort,
 engagement, and self-improvement. The competitive element itself can be motivating, even without additional rewards.
 
@@ -1249,7 +1249,7 @@ unfair comparisons, or systems that discourage beginners and users with differen
 
 ### Autonomy
 
-**Rationale or Context:** Autonomy describes the desire to feel in control of one's actions and decisions. People
+**Context:** Autonomy describes the desire to feel in control of one's actions and decisions. People
 generally respond more positively to experiences that allow them to choose how to proceed, customize their environment,
 and influence outcomes. A sense of autonomy can improve satisfaction and reduce the feeling of being trapped in a
 process.
@@ -1347,7 +1347,7 @@ forced workflows that prevent users from making informed choices.
 
 ### Status
 
-**Rationale or Context:** Status describes a person's perceived position or standing within a group. People often care
+**Context:** Status describes a person's perceived position or standing within a group. People often care
 about how their actions affect the way others see them, and they may be motivated to maintain or improve their position.
 Visible recognition, achievements, roles, and contribution levels can communicate status and provide behavioral
 reference points within a community.
@@ -1446,7 +1446,7 @@ status mechanisms that create unhealthy hierarchies, encourage manipulation, or 
 
 ### Noble Edge Effect
 
-**Rationale or Context:** The Noble Edge Effect describes the tendency to perceive products and organizations more
+**Context:** The Noble Edge Effect describes the tendency to perceive products and organizations more
 positively when they are associated with genuine socially responsible behavior. A company's ethical, charitable, or
 environmentally responsible activities can influence how people evaluate its products and services. This effect can be
 particularly relevant when users have limited information about the quality of an offering.

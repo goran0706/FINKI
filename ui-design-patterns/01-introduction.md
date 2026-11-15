@@ -157,25 +157,7 @@ evaluate user interfaces:
    explain how to resolve them.
 10. **Help and Documentation:** Relevant assistance should be easy to find, understand, and use.
 
-## 12. User Interface Controls
-
-**User Interface Controls** are reusable, self-contained interactive elements that provide specific functionality
-through which users enter information, make selections, trigger actions, or manipulate data. They encapsulate their own
-appearance and interaction behaviour, allowing them to be reused across different screens and applications while
-maintaining consistency and reducing duplicated design and development effort. Common examples include:
-
-- **Button:** Triggers an action when activated.
-- **Text Field:** Accepts text input.
-- **Checkbox:** Allows independent selection of one or more options.
-- **Radio Button:** Allows selection of one option from a mutually exclusive group.
-- **Dropdown:** Presents a list of options from which users can select.
-- **Slider:** Allows users to select a value within a defined range.
-- **Toggle:** Switches a setting between two states, typically on and off.
-
-Controls can also be combined to create more complex, reusable interface components, such as forms, menus, and data
-tables.
-
-## 13. Affordances and Signifiers
+## 12. Affordances and Signifiers
 
 **Affordance** is the relationship between an object and a user that determines what actions are possible through their
 interaction. A **Signifier** is a perceivable cue that communicates where an action can be performed and how to perform
@@ -183,7 +165,7 @@ it. For example, a button affords activation through clicking or tapping, while 
 signify that it is interactive and indicate its purpose. The distinction is that affordances describe possible actions,
 whereas signifiers communicate those possibilities to users.
 
-## 14. Information Architecture (IA)
+## 13. Information Architecture (IA)
 
 **Information Architecture (IA)** is the practice of structuring and organizing information so that users can find,
 understand, and navigate it effectively. It defines how information is grouped, classified, labeled, and connected
@@ -196,7 +178,7 @@ within a system. Its main elements include:
 - **Navigation Structures:** Defining how users move between sections and access information.
 - **Search and Retrieval Systems:** Helping users locate specific information.
 
-## 15. Responsive Design
+## 14. Responsive Design
 
 **Responsive Design** is an approach to interface design in which layouts and content automatically adapt to the
 available viewport size and characteristics of the device. It uses flexible layouts and scalable elements rather than
@@ -214,7 +196,7 @@ techniques include:
 Responsive design aims to maintain readable content, usable controls, and functional layouts across different screen
 sizes.
 
-## 16. Adaptive Design
+## 15. Adaptive Design
 
 **Adaptive Design** is an approach to interface design in which a system uses a set of predefined layouts or interface
 configurations and selects the most appropriate one according to device or viewport characteristics. Unlike responsive
@@ -222,25 +204,25 @@ design, which relies on fluid layouts that continuously adjust to available spac
 predefined layout variants at specified conditions. Both approaches aim to provide an appropriate user experience across
 different devices and screen sizes.
 
-## 17. Web Applications
+## 16. Web Applications
 
 **Web Applications** are software applications accessed through web browsers and built using web technologies such as
 HTML, CSS, and JavaScript. They typically communicate with remote servers to retrieve data and provide application
 functionality without requiring traditional installation.
 
-## 18. Native Applications
+## 17. Native Applications
 
 **Native Applications** are applications developed specifically for a particular operating system using its supported
 programming languages, development frameworks, and application programming interfaces (APIs). They can directly use
 platform capabilities such as hardware, sensors, storage, and system services.
 
-## 19. Progressive Web Applications (PWAs)
+## 18. Progressive Web Applications (PWAs)
 
 **Progressive Web Applications (PWAs)** are web applications enhanced with technologies that provide an application-like
 experience. Depending on platform support and implementation, they can offer installation, offline functionality,
 background processing, and integration with device capabilities.
 
-## 20. Cross-Platform Applications
+## 19. Cross-Platform Applications
 
 **Cross-Platform Applications** are applications developed using technologies that allow the same or substantially
 shared codebase to run on multiple operating systems or platforms. They reduce the need to develop and maintain
@@ -252,7 +234,7 @@ required. Examples of cross-platform development frameworks include:
 - **Flutter:** Enables development of applications for multiple platforms using the Dart programming language and its
   own rendering engine.
 
-## 21. Common User Interface Design Problems
+## 20. Common User Interface Design Problems
 
 **Clutter and Excessive Complexity** occur when an interface presents too many elements, controls, or competing pieces
 of information, making it difficult for users to identify relevant content and complete tasks.
@@ -266,15 +248,25 @@ confusion, incorrect assumptions, or unintended actions.
 **Technology-Centred Design** is an approach in which design decisions are primarily driven by technical capabilities or
 implementation constraints rather than by users' needs, goals, and context of use.
 
-## 22. Progressive Disclosure
+## 21. User Interface Controls
 
-**Progressive Disclosure** is an interaction design principle in which secondary, advanced, or less frequently used
-information and functionality are revealed gradually, based on user actions or needs, rather than presented all at once.
-It reduces initial interface complexity and cognitive load by prioritizing essential information and actions while
-keeping additional functionality accessible when needed. Common implementations include expandable sections, collapsible
-menus, tooltips, and advanced settings.
+**User Interface Controls** are reusable, self-contained interactive elements that provide specific functionality
+through which users enter information, make selections, trigger actions, or manipulate data. They encapsulate their own
+appearance and interaction behaviour, allowing them to be reused across different screens and applications while
+maintaining consistency and reducing duplicated design and development effort. Common examples include:
 
-## 23. Design Pattern
+- **Button:** Triggers an action when activated.
+- **Text Field:** Accepts text input.
+- **Checkbox:** Allows independent selection of one or more options.
+- **Radio Button:** Allows selection of one option from a mutually exclusive group.
+- **Dropdown:** Presents a list of options from which users can select.
+- **Slider:** Allows users to select a value within a defined range.
+- **Toggle:** Switches a setting between two states, typically on and off.
+
+Controls can also be combined to create more complex, reusable interface components, such as forms, menus, and data
+tables.
+
+## 22. Design Pattern
 
 **A Design Pattern** is a reusable description of a proven solution to a recurring design problem within a specific
 context. It identifies the problem, explains the circumstances in which it occurs, and describes the essential structure
@@ -282,7 +274,7 @@ of a solution that can be adapted to different situations without requiring iden
 design, patterns document recurring solutions to problems involving navigation, search, content organization, data
 entry, and interaction.
 
-## 24. Design Pattern, Guideline, and Component
+## 23. Design Pattern, Guideline, and Component
 
 **Design Guidelines**, **Design Patterns**, and **Components** are related concepts, but they serve different purposes
 in interface design. A guideline provides recommendations for making design decisions, a pattern describes a reusable
@@ -305,7 +297,7 @@ For example:
 A pattern describes the problem, context, and underlying solution, while a component provides a concrete implementation
 that can be reused across an application.
 
-## 25. Anti-Pattern and Dark Pattern
+## 24. Anti-Pattern and Dark Pattern
 
 **An Anti-Pattern** is a commonly used but ineffective approach to a recurring problem that may initially appear
 appropriate but leads to negative consequences when applied. It describes practices that should generally be avoided
@@ -319,14 +311,14 @@ unwanted services.
 Dark patterns are a specific category of manipulative design practices, whereas anti-patterns cover a broader range of
 ineffective or harmful approaches to design and development. Not every anti-pattern is intentional or deceptive.
 
-## 26. Pattern Catalog
+## 25. Pattern Catalog
 
 **A Pattern Catalog** is an organized collection of documented design patterns grouped or indexed according to their
 names, categories, functionality, or areas of application. It provides a structured way to browse, find, and reference
 individual patterns. Unlike a pattern language, a catalog does not necessarily define relationships, dependencies, or
 rules for combining patterns.
 
-## 27. Pattern Language
+## 26. Pattern Language
 
 **A Pattern Language** is an organized system of related design patterns in which individual patterns reference,
 complement, and build upon one another to provide a coherent vocabulary for solving recurring problems across different
@@ -335,7 +327,7 @@ and urban planning before being adopted in software engineering and human–comp
 catalog, a pattern language defines meaningful relationships between patterns, explains how they influence one another,
 and describes how they can be combined to form coherent solutions.
 
-## 28. Pattern Language Markup Language (PLML)
+## 27. Pattern Language Markup Language (PLML)
 
 **Pattern Language Markup Language (PLML)** is an Extensible Markup Language (XML)-based format developed to provide a
 structured and consistent way to describe, document, and exchange human–computer interaction design patterns. PLML was
@@ -353,7 +345,7 @@ introduced through work associated with **Sally Fincher** and the 2003 Conferenc
 
 PLML is a format for documenting and exchanging patterns; it is not itself a pattern catalog or pattern language.
 
-## 29. User Interface Design Patterns (UI Patterns)
+## 28. User Interface Design Patterns (UI Patterns)
 
 **User Interface Design Patterns** are reusable solutions to recurring problems involving the structure, organization,
 presentation, and interaction of user interfaces. They provide established approaches to common design challenges and
@@ -409,7 +401,7 @@ Examples include:
 A single interface design pattern can involve layout, interaction, and visual design simultaneously. These categories
 describe different aspects of interface design rather than mutually exclusive classifications.
 
-## 30. User Experience Patterns (UX Patterns)
+## 29. User Experience Patterns (UX Patterns)
 
 **User Experience Patterns (UX Patterns)** are reusable approaches to recurring problems in how users navigate systems,
 discover information, interact with products, and accomplish their goals. They address the structure, organization, and
@@ -462,7 +454,7 @@ Examples include:
 These categories are not mutually exclusive. A single UX pattern can involve navigation, search, content organization,
 interaction, and visual design elements simultaneously.
 
-## 31. Benefits of Design Patterns
+## 30. Benefits of Design Patterns
 
 **Design Patterns** provide reusable, established solutions to recurring design problems, improving consistency and
 efficiency throughout the design and development process. Their main benefits include:
@@ -481,14 +473,14 @@ efficiency throughout the design and development process. Their main benefits in
 Design patterns do not guarantee good design. Their suitability must always be evaluated against the intended users,
 their goals and tasks, system requirements, and the context of use.
 
-## 32. User Categories
+## 31. User Categories
 
 Users can be classified according to their experience, frequency of system use, familiarity with technology, and ability
 to perform tasks independently. A common classification distinguishes three groups: **Mainstream Users**, **Occasional
 Users**, and **Expert Users**. Each group has different needs and expectations, which influence how interfaces and
 system functionality should be designed.
 
-### 32.1. Mainstream Users (Regular Users)
+### 31.1. Mainstream Users (Regular Users)
 
 **Mainstream Users** are people who use applications regularly for common tasks but do not necessarily have advanced
 technical knowledge or specialized expertise. They typically learn essential functionality quickly and become
@@ -509,7 +501,7 @@ Applications designed for mainstream users typically feature:
 - **Balanced Functionality:** Provide commonly needed features without overwhelming users.
 - **Discoverable Features:** Make additional functionality accessible when users need it.
 
-### 32.2. Occasional Users
+### 31.2. Occasional Users
 
 **Occasional Users** interact with an application infrequently, often performing a limited set of specific tasks.
 Because they do not use the system regularly, they may forget interaction procedures and require additional guidance
@@ -530,7 +522,7 @@ Applications designed for occasional users typically feature:
 - **Guidance and Instructions:** Provide clear explanations and step-by-step assistance.
 - **Wizards:** Guide users through multi-step tasks and unfamiliar procedures.
 
-### 32.3. Expert Users
+### 31.3. Expert Users
 
 **Expert Users** are experienced users with extensive knowledge of a particular application, technology, or domain. They
 understand advanced functionality and can perform complex tasks efficiently without requiring continuous guidance or
@@ -549,7 +541,3 @@ Applications designed for expert users typically feature:
 - **Minimal Guidance:** Assume users already understand the application and its functionality.
 - **Efficiency-Oriented Design:** Prioritize productivity and efficient task execution over ease of initial learning.
 - **Advanced Controls:** Provide shortcuts, automation, and direct access to frequently used operations.
-
-## Resources
-
-https://ui-patterns.com/

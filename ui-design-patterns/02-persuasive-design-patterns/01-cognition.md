@@ -8,7 +8,7 @@ misleading users or obstructing informed choices.
 
 ### Status-Quo Bias
 
-**Rationale or Context:** People tend to prefer the existing state of affairs because changing it requires effort,
+**Context:** People tend to prefer the existing state of affairs because changing it requires effort,
 introduces uncertainty, and creates the possibility of losing something familiar. When several alternatives are
 available, users may accept the default option rather than evaluate every alternative.
 
@@ -95,7 +95,7 @@ may prefer to retain their existing settings.
 
 ### Optimism Bias
 
-**Rationale or Context:** People tend to overestimate the likelihood of positive outcomes and underestimate the
+**Context:** People tend to overestimate the likelihood of positive outcomes and underestimate the
 likelihood of negative ones. This tendency can influence how users evaluate risks, estimate completion times, and make
 commitments.
 
@@ -142,7 +142,7 @@ or other situations where users must evaluate uncertain future events.
 
 ### Framing
 
-**Rationale or Context:** People can evaluate the same information differently depending on how it is presented.
+**Context:** People can evaluate the same information differently depending on how it is presented.
 Describing an outcome in terms of gains or losses can influence the perceived attractiveness of an option, even when the
 underlying facts remain unchanged.
 
@@ -197,7 +197,7 @@ between alternatives.
 
 ### IKEA effect
 
-**Rationale or Context:** People tend to place greater value on products or results they have helped create. The effort
+**Context:** People tend to place greater value on products or results they have helped create. The effort
 invested in assembling, configuring, or personalizing something can increase its perceived value and the user's sense of
 ownership.
 
@@ -271,7 +271,7 @@ where users can create something that reflects their preferences.
 
 ### Decoy Effect
 
-**Rationale or Context:** When choosing between alternatives, people may change their preference after a third, less
+**Context:** When choosing between alternatives, people may change their preference after a third, less
 attractive option is introduced. This third option, known as the decoy, makes one of the original alternatives appear
 more valuable by comparison.
 
@@ -356,7 +356,7 @@ deliberately misleading alternatives.
 
 ### Loss Aversion
 
-**Rationale or Context:** People generally experience the negative impact of losing something more strongly than the
+**Context:** People generally experience the negative impact of losing something more strongly than the
 positive impact of gaining something of equivalent value. This asymmetry influences risk assessment and decision-making.
 
 **Problem:** Users may be more motivated to avoid losing an existing benefit than to pursue an equivalent new benefit. A
@@ -420,7 +420,7 @@ involving the loss of accumulated progress or access.
 
 ### Sunk Cost Effect
 
-**Rationale or Context:** People may continue investing time, money, or effort in an activity because they have already
+**Context:** People may continue investing time, money, or effort in an activity because they have already
 invested resources in it. These past investments cannot be recovered, but they can influence decisions about whether to
 continue.
 
@@ -484,7 +484,7 @@ processes involving accumulated effort.
 
 ### Endowment Effect
 
-**Rationale or Context:** People tend to value something more highly once they perceive it as their own. Ownership can
+**Context:** People tend to value something more highly once they perceive it as their own. Ownership can
 increase the perceived value of an object, account, feature, or other possession beyond what the same item might be
 worth to someone who does not own it.
 
@@ -548,7 +548,7 @@ users accumulate or own digital items.
 
 ### Negativity bias
 
-**Rationale or Context:** Negative information and experiences often have a stronger psychological impact than equally
+**Context:** Negative information and experiences often have a stronger psychological impact than equally
 significant positive information. People may pay more attention to problems, criticism, risks, and failures than to
 positive outcomes.
 
@@ -604,7 +604,7 @@ about user activity.
 
 ### Illusion of control
 
-**Rationale or Context:** People may believe they have more influence over an outcome than they actually do,
+**Context:** People may believe they have more influence over an outcome than they actually do,
 particularly when they can interact with a system or make choices during an uncertain process.
 
 **Problem:** Users may misunderstand the extent to which their actions affect an outcome, especially when an interface
@@ -655,7 +655,7 @@ experiences involving uncertain outcomes.
 
 ### Set Completion
 
-**Rationale or Context:** People are often motivated to complete collections, sequences, and sets of related items. An
+**Context:** People are often motivated to complete collections, sequences, and sets of related items. An
 incomplete collection can create a desire to acquire the missing elements and reach a visible state of completion.
 
 **Problem:** Users may lack motivation to continue collecting or completing related activities when their progress is
@@ -725,7 +725,7 @@ experiences involving a finite set of items or tasks.
 
 ### Present Bias
 
-**Rationale or Context:** People tend to give greater weight to immediate rewards and costs than to outcomes that will
+**Context:** People tend to give greater weight to immediate rewards and costs than to outcomes that will
 occur in the future. A smaller benefit available now may therefore appear more attractive than a larger benefit that
 requires waiting.
 
@@ -785,7 +785,7 @@ experiences where users work toward delayed outcomes.
 
 ### Delay Discounting
 
-**Rationale or Context:** People tend to perceive rewards as less valuable when they are delayed. The longer someone
+**Context:** People tend to perceive rewards as less valuable when they are delayed. The longer someone
 must wait to receive a benefit, the less attractive that benefit may appear compared with an immediate alternative.
 
 **Problem:** Users may abandon long-term goals or choose smaller immediate rewards because delayed benefits feel less
@@ -850,7 +850,7 @@ involving delayed benefits.
 
 ### Need for Closure
 
-**Rationale or Context:** People often prefer clear, definite answers and completed outcomes over uncertainty or
+**Context:** People often prefer clear, definite answers and completed outcomes over uncertainty or
 ambiguity. An unresolved question or incomplete process can create psychological discomfort and motivate users to seek
 closure.
 
@@ -901,7 +901,7 @@ users need confirmation of an outcome.
 
 ### Curiosity
 
-**Rationale or Context:** People are motivated to seek information when they perceive a gap between what they know and
+**Context:** People are motivated to seek information when they perceive a gap between what they know and
 what they want to know. An intriguing question, incomplete explanation, or unexpected detail can encourage further
 exploration.
 
@@ -963,7 +963,7 @@ where exploration is a valuable part of the interaction.
 
 ### Priming Effect
 
-**Rationale or Context:** Exposure to a stimulus can influence how people interpret or respond to a subsequent stimulus,
+**Context:** Exposure to a stimulus can influence how people interpret or respond to a subsequent stimulus,
 often without conscious awareness. Words, images, concepts, and contextual cues can activate associations that affect
 later judgments.
 
@@ -1033,7 +1033,7 @@ help users understand a later action.
 
 ### Value Attribution
 
-**Rationale or Context:** People often infer the value of something from signals associated with it, such as price,
+**Context:** People often infer the value of something from signals associated with it, such as price,
 presentation, reputation, or perceived exclusivity. These signals can influence judgments even when users have limited
 information about the actual quality of an offering.
 
@@ -1092,7 +1092,7 @@ users must evaluate unfamiliar offerings.
 
 ### Peak-end rule
 
-**Rationale or Context:** People often evaluate an experience disproportionately based on its most intense moment and
+**Context:** People often evaluate an experience disproportionately based on its most intense moment and
 how it ends, rather than considering every moment equally. The final interaction can therefore have a significant
 influence on the overall memory of an experience.
 
@@ -1157,7 +1157,7 @@ a clear conclusion.
 
 ### Cashless Effect
 
-**Rationale or Context:** Paying without physical cash can reduce the immediate psychological awareness of spending.
+**Context:** Paying without physical cash can reduce the immediate psychological awareness of spending.
 When money is represented by a card, digital balance, or one-click transaction, the separation between making a purchase
 and experiencing the cost may become less noticeable.
 
@@ -1221,7 +1221,7 @@ cashless payments.
 
 ### Temptation Bundling
 
-**Rationale or Context:** People may be more willing to complete an activity they consider difficult or unpleasant when
+**Context:** People may be more willing to complete an activity they consider difficult or unpleasant when
 it is paired with an activity they enjoy. Combining an immediate source of enjoyment with a task can make the task more
 appealing.
 
@@ -1290,7 +1290,7 @@ motivation to complete repetitive or demanding activities.
 
 ### Inaction Inertia Effect
 
-**Rationale or Context:** People may continue with an existing course of action simply because they failed to act when
+**Context:** People may continue with an existing course of action simply because they failed to act when
 an earlier opportunity was available. Missing an opportunity can make a later opportunity seem less attractive, even
 when it offers similar value.
 
@@ -1343,7 +1343,7 @@ where users may miss an initial opportunity.
 
 ### Choice Closure
 
-**Rationale or Context:** Making a decision can create a desire to stop considering alternatives and move forward. Once
+**Context:** Making a decision can create a desire to stop considering alternatives and move forward. Once
 users have selected an option, they may prefer to treat the decision as settled rather than repeatedly reconsidering it.
 
 **Problem:** Users may experience decision fatigue or uncertainty when interfaces repeatedly present choices that have
@@ -1409,7 +1409,7 @@ make a sequence of decisions.
 
 ### Limited Choice
 
-**Rationale or Context:** A large number of alternatives can increase the effort required to compare options and make a
+**Context:** A large number of alternatives can increase the effort required to compare options and make a
 decision. Reducing the number of choices presented at one time can make a decision easier, particularly when users are
 unfamiliar with the available alternatives.
 
@@ -1473,7 +1473,7 @@ where users must choose from many alternatives.
 
 ### Scarcity
 
-**Rationale or Context:** People may assign greater value to something when they believe its availability is limited. A
+**Context:** People may assign greater value to something when they believe its availability is limited. A
 product, opportunity, or resource can appear more desirable when it is difficult to obtain or available in small
 quantities.
 
@@ -1545,7 +1545,7 @@ available quantity is genuinely constrained.
 
 ### Limited duration
 
-**Rationale or Context:** An opportunity that is available only for a limited period can appear more valuable because
+**Context:** An opportunity that is available only for a limited period can appear more valuable because
 users know that access will end. A time constraint can encourage users to make a decision rather than postpone it
 indefinitely.
 

@@ -9,7 +9,7 @@ while keeping important destinations accessible.
 
 ### 1. Navigation Tabs
 
-**Rationale or Context:** Navigation Tabs provide a flat navigation structure in which the main sections of a website or
+**Context:** Navigation Tabs provide a flat navigation structure in which the main sections of a website or
 application are represented as horizontally arranged tabs. The selected tab indicates the user's current location.
 
 **Problem:** Users need to move between a limited number of related sections while maintaining a clear understanding of
@@ -72,7 +72,7 @@ sections that require a deeper hierarchy.
 
 ### 2. Module Tabs
 
-**Rationale or Context:** Module Tabs divide a single content area into several related sections. Unlike navigation tabs
+**Context:** Module Tabs divide a single content area into several related sections. Unlike navigation tabs
 that commonly represent website-level destinations, module tabs organize different views of the same module or
 functional area.
 
@@ -124,7 +124,7 @@ refresh.
 
 ### 3. Breadcrumbs
 
-**Rationale or Context:** Breadcrumbs display the hierarchical path from a higher-level location to the user's current
+**Context:** Breadcrumbs display the hierarchical path from a higher-level location to the user's current
 page. They provide contextual navigation and make the relationship between the current page and its parent sections
 visible.
 
@@ -171,7 +171,7 @@ architecture is flat or the user's location is already obvious.
 
 ### 4. Fat Footer
 
-**Rationale or Context:** A Fat Footer is an expanded footer containing multiple groups of navigation links, often
+**Context:** A Fat Footer is an expanded footer containing multiple groups of navigation links, often
 organized by category. It provides access to important destinations and supporting information from the bottom of a
 page.
 
@@ -233,7 +233,7 @@ without a clear organizational purpose.
 
 ### 5. Modal
 
-**Rationale or Context:** A Modal is a dialog or interface element displayed above the current page. It temporarily
+**Context:** A Modal is a dialog or interface element displayed above the current page. It temporarily
 interrupts interaction with the underlying content and directs the user's attention toward a specific task or decision.
 
 **Problem:** Certain interactions require focused attention or additional information, but navigating to a separate page
@@ -309,7 +309,7 @@ accessibility and support closing with the Escape key when appropriate.
 
 ### 6. Notifications
 
-**Rationale or Context:** Notifications communicate relevant events, updates, or messages to users. They provide
+**Context:** Notifications communicate relevant events, updates, or messages to users. They provide
 information about changes in the application or events that may require the user's attention.
 
 **Problem:** Users may not notice important events when information is presented only within the current page or when
@@ -352,7 +352,7 @@ updates. Keep messages concise, avoid unnecessary interruptions, and provide acc
 
 ### 7. Shortcut Dropdown
 
-**Rationale or Context:** A Shortcut Dropdown provides quick access to a small collection of related destinations or
+**Context:** A Shortcut Dropdown provides quick access to a small collection of related destinations or
 actions through a compact control. It allows users to reach secondary options without permanently displaying every
 available item.
 
@@ -405,7 +405,7 @@ compact interface element. Avoid placing essential navigation exclusively in an 
 
 ### 8. Home Link
 
-**Rationale or Context:** A Home Link provides a consistent navigation path to the main landing page or starting point
+**Context:** A Home Link provides a consistent navigation path to the main landing page or starting point
 of an application or website. It gives users a predictable way to return to the top-level destination.
 
 **Problem:** Users navigating through multiple sections may need a reliable way to return to the main page without
@@ -453,7 +453,7 @@ location and behavior consistent throughout the interface.
 
 ### 9. Vertical Dropdown Menu
 
-**Rationale or Context:** A Vertical Dropdown Menu displays secondary navigation options beneath a parent item. It
+**Context:** A Vertical Dropdown Menu displays secondary navigation options beneath a parent item. It
 allows a website to expose deeper navigation levels without permanently occupying space with every available
 destination.
 
@@ -503,7 +503,7 @@ because it can be difficult to use on touch devices.
 
 ### 10. Accordion Menu
 
-**Rationale or Context:** An Accordion Menu organizes navigation into expandable sections. Each section reveals its
+**Context:** An Accordion Menu organizes navigation into expandable sections. Each section reveals its
 child links when activated, allowing users to browse a hierarchy without displaying every option simultaneously.
 
 **Problem:** A navigation structure may contain multiple sections with several subsections, making a permanently
@@ -559,7 +559,7 @@ need to compare or access many sections simultaneously.
 
 ### 11. Horizontal Dropdown Menu
 
-**Rationale or Context:** A Horizontal Dropdown Menu reveals submenu options beside a parent navigation item, extending
+**Context:** A Horizontal Dropdown Menu reveals submenu options beside a parent navigation item, extending
 the navigation structure horizontally. It allows users to access deeper levels of a hierarchy while keeping the primary
 navigation compact.
 
@@ -618,7 +618,7 @@ than relying only on hover.
 
 ### 12. Adaptable View
 
-**Rationale or Context:** An Adaptable View allows users to change how information is presented without changing the
+**Context:** An Adaptable View allows users to change how information is presented without changing the
 underlying data. Different views can emphasize different aspects of the same content.
 
 **Problem:** Users may have different preferences or tasks that require different ways of examining the same
@@ -678,7 +678,7 @@ when switching.
 
 ### 13. Article List
 
-**Rationale or Context:** An Article List presents multiple articles or content items in a structured, scannable format.
+**Context:** An Article List presents multiple articles or content items in a structured, scannable format.
 Each entry provides enough information for users to identify its subject and decide whether to open it.
 
 **Problem:** Users need to browse a collection of articles, but presenting complete articles simultaneously would make
@@ -726,7 +726,7 @@ large.
 
 ### 14. Tagging
 
-**Rationale or Context:** Tagging associates content with descriptive labels that represent its subjects,
+**Context:** Tagging associates content with descriptive labels that represent its subjects,
 characteristics, or categories. Tags provide an additional way to organize and discover related information.
 
 **Problem:** Content may belong to multiple subjects or concepts, making a single hierarchical category insufficient for
@@ -774,7 +774,7 @@ can belong to multiple topics. Keep tag names consistent and avoid creating exce
 
 ### 15. Pagination
 
-**Rationale or Context:** Pagination divides a large collection of content into separate pages. It allows users to
+**Context:** Pagination divides a large collection of content into separate pages. It allows users to
 navigate through manageable groups of results instead of loading or displaying the entire collection at once.
 
 **Problem:** Displaying a very large collection simultaneously can make browsing difficult and increase rendering or
@@ -850,7 +850,7 @@ continuous browsing is more appropriate.
 
 ### 16. Categorization
 
-**Rationale or Context:** Categorization organizes content into predefined groups based on shared characteristics. It
+**Context:** Categorization organizes content into predefined groups based on shared characteristics. It
 provides a structured way to browse information and understand relationships between related items.
 
 **Problem:** A large collection of unrelated or unorganized content can make it difficult for users to locate relevant
@@ -904,7 +904,7 @@ unnecessary fragmentation.
 
 ### 17. Cards
 
-**Rationale or Context:** Cards group related information and actions into self-contained visual units. They allow users
+**Context:** Cards group related information and actions into self-contained visual units. They allow users
 to scan collections of content while maintaining a consistent structure for each item.
 
 **Problem:** Presenting multiple content items in an unstructured layout makes it difficult to distinguish individual
@@ -952,7 +952,7 @@ Keep card content focused and ensure that interactive areas and actions are clea
 
 ### 18. Carousel
 
-**Rationale or Context:** A Carousel displays a collection of items within a shared viewing area and allows users to
+**Context:** A Carousel displays a collection of items within a shared viewing area and allows users to
 move between them sequentially. It presents multiple items without requiring all of them to occupy the screen
 simultaneously.
 
@@ -1009,7 +1009,7 @@ accessible navigation controls.
 
 ### 19. Progressive Disclosure
 
-**Rationale or Context:** Progressive Disclosure reveals information and functionality gradually, presenting users with
+**Context:** Progressive Disclosure reveals information and functionality gradually, presenting users with
 the most relevant content first and making additional details available when needed.
 
 **Problem:** Showing every available option or detail simultaneously can overwhelm users and make important information
@@ -1070,7 +1070,7 @@ actions behind unnecessary interactions.
 
 ### 20. Continuous Scrolling
 
-**Rationale or Context:** Continuous Scrolling loads or reveals additional content as users move through a page. It
+**Context:** Continuous Scrolling loads or reveals additional content as users move through a page. It
 allows users to browse a collection without explicitly navigating between separate pages.
 
 **Problem:** Requiring users to navigate through multiple pages can interrupt browsing, particularly when they are
@@ -1131,7 +1131,7 @@ items. Provide an accessible alternative and consider performance when the colle
 
 ### 21. Tag Cloud
 
-**Rationale or Context:** A Tag Cloud displays a collection of tags, often varying their visual size or emphasis to
+**Context:** A Tag Cloud displays a collection of tags, often varying their visual size or emphasis to
 represent their relative frequency, importance, or popularity. It provides an overview of the subjects associated with a
 content collection.
 
@@ -1193,7 +1193,7 @@ relationship.
 
 ### 22. Event Calendar
 
-**Rationale or Context:** An Event Calendar presents scheduled events in a chronological calendar layout. It helps users
+**Context:** An Event Calendar presents scheduled events in a chronological calendar layout. It helps users
 understand when events occur and how they relate to other dates or activities.
 
 **Problem:** A simple list of events may not communicate their distribution over time or make it easy to identify events
@@ -1261,7 +1261,7 @@ Make dates and event details clear, support relevant time zones, and provide an 
 
 ### 23. Archive
 
-**Rationale or Context:** An Archive provides access to older or inactive content that is no longer part of the primary
+**Context:** An Archive provides access to older or inactive content that is no longer part of the primary
 active view. It preserves historical information while keeping the main interface focused on current content.
 
 **Problem:** Older items can clutter active lists and make it difficult for users to focus on current information, but
@@ -1312,7 +1312,7 @@ policies when relevant.
 
 ### 24. Thumbnail
 
-**Rationale or Context:** A Thumbnail is a reduced representation of a larger image, document, or media item. It
+**Context:** A Thumbnail is a reduced representation of a larger image, document, or media item. It
 provides a visual preview that allows users to identify content without loading or displaying the full-sized resource.
 
 **Problem:** Displaying full-sized media for every item in a collection can consume excessive screen space and increase
@@ -1361,7 +1361,7 @@ sufficient image quality for recognition and provide meaningful alternative text
 
 ### 25. Favorites
 
-**Rationale or Context:** Favorites allow users to mark selected items for quick access later. They provide a personal
+**Context:** Favorites allow users to mark selected items for quick access later. They provide a personal
 way to organize frequently used or particularly relevant content.
 
 **Problem:** Users may need to revisit specific items within a large collection, but repeatedly searching or navigating
@@ -1423,7 +1423,7 @@ state easy to change.
 
 ### 26. Pull to Refresh
 
-**Rationale or Context:** Pull to Refresh allows users to request updated content by dragging a scrollable view downward
+**Context:** Pull to Refresh allows users to request updated content by dragging a scrollable view downward
 beyond its normal starting position. It provides a gesture-based alternative to a dedicated refresh control.
 
 **Problem:** Users may want to retrieve the latest information without navigating away from the current view or

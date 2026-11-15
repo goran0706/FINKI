@@ -6,7 +6,7 @@ visible within an application.
 
 ### Activity Stream
 
-**Rationale or Context:** Users need to stay informed about relevant activities happening within a community,
+**Context:** Users need to stay informed about relevant activities happening within a community,
 organization, or network. An activity stream consolidates these events into a chronological feed, allowing users to
 follow what other people are doing without visiting individual profiles or sections.
 
@@ -138,7 +138,7 @@ pagination when the stream becomes large.
 
 ### Auto-sharing
 
-**Rationale or Context:** Users may want activities performed in one application to be shared automatically with other
+**Context:** Users may want activities performed in one application to be shared automatically with other
 services or social networks. Auto-sharing reduces the effort required to communicate updates across multiple platforms.
 
 **Problem:** Manually publishing the same activity in multiple places is repetitive and time-consuming. Users may forget
@@ -237,7 +237,7 @@ unexpected information. Integrations with external services require appropriate 
 
 ### Testimonials
 
-**Rationale or Context:** People often rely on the experiences and opinions of other users when evaluating a product,
+**Context:** People often rely on the experiences and opinions of other users when evaluating a product,
 service, or organization. Testimonials provide first-hand accounts that help potential users understand how others
 experienced an offering.
 
@@ -356,7 +356,7 @@ without appropriate consent.
 
 ### Leaderboard
 
-**Rationale or Context:** Users may be motivated by seeing how their performance compares with that of other
+**Context:** Users may be motivated by seeing how their performance compares with that of other
 participants. A leaderboard makes relative performance visible by ranking users according to a selected metric.
 
 **Problem:** In competitive or collaborative environments, users may not have a clear overview of their progress
@@ -453,7 +453,7 @@ separate rankings for different groups and time periods.
 
 ### Friend list
 
-**Rationale or Context:** Social applications often allow users to establish relationships with other participants. A
+**Context:** Social applications often allow users to establish relationships with other participants. A
 friend list provides an overview of these connections and makes it easier to find and interact with people a user knows.
 
 **Problem:** As the number of social connections grows, users may have difficulty locating specific people or
@@ -570,7 +570,7 @@ accurate and respect users' privacy settings.
 
 ### Chat
 
-**Rationale or Context:** Users often need to communicate directly with other people while using an application. Chat
+**Context:** Users often need to communicate directly with other people while using an application. Chat
 provides a real-time or near-real-time communication interface in which participants can exchange messages without
 relying on external communication channels.
 
@@ -694,7 +694,7 @@ events.
 
 ### Invite friends
 
-**Rationale or Context:** Applications that benefit from social connections or collaborative participation often need
+**Context:** Applications that benefit from social connections or collaborative participation often need
 users to bring other people into the system. An invitation mechanism makes it possible to introduce friends, colleagues,
 or other contacts to an application.
 
@@ -774,7 +774,7 @@ and make it clear whether invitations are sent immediately or require confirmati
 
 ### Friend
 
-**Rationale or Context:** Social applications need a way to represent relationships between individual users. A friend
+**Context:** Social applications need a way to represent relationships between individual users. A friend
 relationship typically indicates a mutually established connection that enables additional forms of interaction or
 access to shared information.
 
@@ -890,7 +890,7 @@ private information follows the application's authorization rules.
 
 ### Collectible Achievements
 
-**Rationale or Context:** Users may appreciate recognition for completing milestones, reaching goals, or demonstrating
+**Context:** Users may appreciate recognition for completing milestones, reaching goals, or demonstrating
 particular skills. Collectible achievements provide visible representations of these accomplishments and allow users to
 build a record of their progress.
 
@@ -1001,7 +1001,7 @@ actual user activity rather than arbitrary engagement.
 
 ### Follow
 
-**Rationale or Context:** Users may want to receive updates about people, organizations, topics, or content without
+**Context:** Users may want to receive updates about people, organizations, topics, or content without
 establishing a mutual friendship. Following provides a one-directional relationship that allows users to subscribe to
 information from selected sources.
 
@@ -1098,7 +1098,7 @@ following, and respect notification preferences.
 
 ### Reaction
 
-**Rationale or Context:** Users often want to express how they feel about content or acknowledge another person's
+**Context:** Users often want to express how they feel about content or acknowledge another person's
 contribution without writing a complete comment. Reactions provide lightweight interaction through predefined responses
 such as likes, appreciation, or other emotional expressions.
 

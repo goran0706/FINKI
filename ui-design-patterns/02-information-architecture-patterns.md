@@ -30,7 +30,7 @@ appropriate ways to browse, navigate, and search.
 
 ## 1. Feature, Search, and Browse
 
-**Rationale or Context:** Feature, Search, and Browse combines three complementary ways of accessing information:
+**Context:** Feature, Search, and Browse combines three complementary ways of accessing information:
 discovering highlighted content, searching for specific information, and browsing through categories. It is commonly
 used on home pages, content portals, and online stores where users have different intentions and levels of familiarity
 with the available content.
@@ -148,7 +148,7 @@ or discover something through the featured content.
 
 ## 2. Streams and Feeds
 
-**Rationale or Context:** Streams and Feeds present continuously updated information as a chronological or ranked
+**Context:** Streams and Feeds present continuously updated information as a chronological or ranked
 sequence of independent content items. They are common in social networks, news aggregators, email applications,
 collaboration platforms, and activity logs, where users need to keep up with information from multiple sources.
 
@@ -255,7 +255,7 @@ position.
 
 ## 3. Dashboard
 
-**Rationale or Context:** A Dashboard consolidates information from multiple sources into a single overview. It presents
+**Context:** A Dashboard consolidates information from multiple sources into a single overview. It presents
 important metrics, statuses, notifications, and activities in separate visual components, allowing users to understand
 the current state of a system without visiting multiple pages.
 
@@ -348,7 +348,7 @@ and decision-making tasks.
 
 ## 4. Wizard
 
-**Rationale or Context:** A Wizard organizes a complex task into a sequence of smaller, manageable steps. Each step
+**Context:** A Wizard organizes a complex task into a sequence of smaller, manageable steps. Each step
 focuses on a specific part of the process, helping users understand what information is required and how much work
 remains before completion.
 
@@ -484,7 +484,7 @@ their cart, delivery address, shipping method, and payment details before displa
 
 **Recommended pattern · Rank 5/16**
 
-**Rationale or Context:** Categorization organizes information into meaningful groups based on shared characteristics,
+**Context:** Categorization organizes information into meaningful groups based on shared characteristics,
 topics, purposes, or other relationships. It provides a predictable structure that helps users understand the available
 content and navigate from general categories to more specific items.
 
@@ -578,7 +578,7 @@ about and search for products.
 
 **Recommended pattern · Rank 6/16**
 
-**Rationale or Context:** Alternative Views allow the same information to be presented in different visual or structural
+**Context:** Alternative Views allow the same information to be presented in different visual or structural
 representations. Each view emphasizes different characteristics of the underlying data, allowing users to select the
 representation that best supports their current task.
 
@@ -666,7 +666,7 @@ underlying information.
 
 **Recommended pattern · Rank 7/16**
 
-**Rationale or Context:** A Media Browser provides a visual interface for navigating and managing large collections of
+**Context:** A Media Browser provides a visual interface for navigating and managing large collections of
 images, videos, and other media files. It emphasizes visual recognition through thumbnails and previews while providing
 access to metadata, filtering, grouping, and actions on individual items or collections.
 
@@ -759,7 +759,7 @@ items.
 
 **Recommended pattern · Rank 8/16**
 
-**Rationale or Context:** A Settings Editor provides a dedicated interface for viewing and modifying application
+**Context:** A Settings Editor provides a dedicated interface for viewing and modifying application
 preferences and configuration options. It organizes settings into meaningful groups so users can understand what can be
 changed and how each choice affects the application.
 
@@ -868,7 +868,7 @@ sections.
 
 **Recommended pattern · Rank 9/16**
 
-**Rationale or Context:** Tagging allows content to be associated with descriptive keywords that represent its topics,
+**Context:** Tagging allows content to be associated with descriptive keywords that represent its topics,
 characteristics, or relationships. Unlike hierarchical categories, tags can connect an item to multiple subjects without
 requiring it to belong to only one predefined location.
 
@@ -977,7 +977,7 @@ systems. For example, an article about web security might have the tags `Securit
 
 **Recommended pattern · Rank 10/16**
 
-**Rationale or Context:** Frequently Asked Questions (FAQ) organizes answers to common user questions into an accessible
+**Context:** Frequently Asked Questions (FAQ) organizes answers to common user questions into an accessible
 collection. It provides direct access to recurring information without requiring users to contact support or navigate
 through extensive documentation.
 
@@ -1059,7 +1059,7 @@ terminology.
 
 **Recommended pattern · Rank 11/16**
 
-**Rationale or Context:** Canvas Plus Palette organizes an interactive workspace around a central working area and a
+**Context:** Canvas Plus Palette organizes an interactive workspace around a central working area and a
 collection of tools or elements that users can apply directly to it. The canvas represents the primary work surface,
 while the palette provides access to available objects, tools, and operations.
 
@@ -1206,7 +1206,7 @@ the primary focus of the interface.
 
 **Additional pattern · Rank 12/16**
 
-**Rationale or Context:** Help Systems organize assistance into multiple levels so users can access the amount and type
+**Context:** Help Systems organize assistance into multiple levels so users can access the amount and type
 of guidance appropriate to their experience and current needs. Different forms of help can coexist, ranging from short
 explanations embedded in the interface to detailed documentation and interactive tutorials.
 
@@ -1304,7 +1304,7 @@ explanations for specific features, and a documentation section for more advance
 
 **Additional pattern · Rank 13/16**
 
-**Rationale or Context:** Archive provides access to older, inactive, or historical content without keeping it mixed
+**Context:** Archive provides access to older, inactive, or historical content without keeping it mixed
 with current information. It preserves content that may still be useful for reference, auditing, or historical research
 while reducing clutter in active areas of an application.
 
@@ -1398,7 +1398,7 @@ requires persistent storage and appropriate retention policies.
 
 **Additional pattern · Rank 14/16**
 
-**Rationale or Context:** Mobile Direct Access minimizes the number of interactions required to reach an application's
+**Context:** Mobile Direct Access minimizes the number of interactions required to reach an application's
 primary function. It is particularly relevant to mobile interfaces, where users often interact with limited screen
 space, short sessions, and one hand while moving between locations.
 
@@ -1510,7 +1510,7 @@ and upcoming departures while allowing users to select a stop manually if locati
 
 **Additional pattern · Rank 15/16**
 
-**Rationale or Context:** Many Workspaces allows users to organize information and activities into multiple independent
+**Context:** Many Workspaces allows users to organize information and activities into multiple independent
 working environments. Each workspace can represent a different project, team, client, context, or responsibility,
 helping users separate unrelated content and maintain a clear working structure.
 
@@ -1606,7 +1606,7 @@ production implementation must maintain workspace boundaries and enforce access 
 
 **Historical pattern · Rank 16/16**
 
-**Rationale or Context:** A Tag Cloud presents a collection of tags as a visual arrangement in which the size or
+**Context:** A Tag Cloud presents a collection of tags as a visual arrangement in which the size or
 prominence of each tag represents its relative frequency, popularity, or importance. It provides an overview of the
 topics associated with a collection of content and allows users to navigate through tags directly.
 

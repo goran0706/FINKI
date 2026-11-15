@@ -26,7 +26,7 @@ determine what to do next.
 
 ## 1. Spinners and Loading Indicators
 
-**Rationale or Context:** Spinners and loading indicators communicate that the system has received a command and is
+**Context:** Spinners and loading indicators communicate that the system has received a command and is
 currently processing it. They provide immediate feedback when an operation takes longer than users expect, reducing
 uncertainty about whether the application is responding. An indeterminate indicator communicates that work is in
 progress without specifying how much remains, while a determinate indicator communicates measurable progress through a
@@ -144,7 +144,7 @@ percentage when the system cannot calculate actual progress.
 
 ## 2. Button Groups
 
-**Rationale or Context:** Button Groups organize related commands into visually connected sets, helping users recognize
+**Context:** Button Groups organize related commands into visually connected sets, helping users recognize
 functional relationships and locate actions without examining every control individually. Grouping uses proximity,
 alignment, consistent sizing, and sometimes a shared border or background to communicate that several buttons belong
 together. The organization should reflect the user's tasks and the relationships between commands rather than simply
@@ -238,7 +238,7 @@ groups or placing unrelated actions together.
 
 ## 3. Prominent "Done" Button
 
-**Rationale or Context:** A Prominent "Done" Button makes the primary completion action immediately recognizable. The
+**Context:** A Prominent "Done" Button makes the primary completion action immediately recognizable. The
 button should communicate the actual result of activating it, such as saving changes, submitting an application,
 confirming an order, or completing a configuration. Its prominence establishes a clear visual hierarchy and helps users
 understand how to finish the current task.
@@ -331,7 +331,7 @@ an action or hide meaningful alternatives.
 
 ## 4. Multilevel Undo
 
-**Rationale or Context:** Multilevel Undo allows users to reverse several previously executed actions rather than being
+**Context:** Multilevel Undo allows users to reverse several previously executed actions rather than being
 limited to the most recent change. It supports experimentation and error recovery by preserving a sequence of operations
 that can be traversed backward. The related Redo command restores actions that have been undone, while a command-history
 interface can provide a visible representation of previous operations and allow users to return to a selected earlier
@@ -448,7 +448,7 @@ reversing changes.
 
 ## 5. Toast / Snackbar
 
-**Rationale or Context:** Toasts and snackbars are temporary feedback messages that appear in response to a user action
+**Context:** Toasts and snackbars are temporary feedback messages that appear in response to a user action
 without interrupting the current workflow. They communicate the outcome of an operation, such as a successful save, a
 completed upload, or an item being moved. A toast is generally informational and disappears automatically, while a
 snackbar may also include an action that allows users to respond to the message, such as Undo.
@@ -541,7 +541,7 @@ persistent alerts or dialogs instead when users must read or acknowledge importa
 
 ## 6. Empty State
 
-**Rationale or Context:** An Empty State is a deliberate interface presentation used when the expected content is
+**Context:** An Empty State is a deliberate interface presentation used when the expected content is
 unavailable. Instead of displaying an unexplained blank area, it communicates why there is no content and guides users
 toward an appropriate next action. Empty states may occur when an application is used for the first time, when all items
 have been removed, when a search returns no results, or when content cannot be retrieved.
@@ -617,7 +617,7 @@ instead.
 
 ## 7. Notifications
 
-**Rationale or Context:** Notifications inform users about events that require their attention or may be relevant to
+**Context:** Notifications inform users about events that require their attention or may be relevant to
 their current activity. Unlike temporary Toasts and Snackbars, notifications can remain available in a dedicated area or
 notification center until users review them. They may originate from the application itself, background processes, other
 users, or external services.
@@ -712,7 +712,7 @@ rather than turning every interaction into a persistent notification.
 
 ## 8. Autosave
 
-**Rationale or Context:** Autosave automatically preserves user changes without requiring an explicit Save command after
+**Context:** Autosave automatically preserves user changes without requiring an explicit Save command after
 every modification. It reduces the effort associated with saving and protects work against accidental navigation,
 application closure, or unexpected interruptions. A reliable autosave mechanism makes the persistence of user data part
 of the normal interaction rather than a separate task.
@@ -789,7 +789,7 @@ content, or initiate an irreversible operation.
 
 ## 9. Cancelability
 
-**Rationale or Context:** Cancelability allows users to stop an operation that has already started but has not yet
+**Context:** Cancelability allows users to stop an operation that has already started but has not yet
 completed. It gives users control over long-running processes when they no longer need the result, initiated the wrong
 operation, or discover that the process is taking too long. Canceling an operation is different from undoing a completed
 action: cancellation attempts to stop work that is still in progress, while undo reverses a change that has already been
@@ -890,7 +890,7 @@ cannot be safely interrupted, such as a transaction that has already been irreve
 
 ## 10. Keyboard Shortcuts
 
-**Rationale or Context:** Keyboard Shortcuts provide direct access to frequently used commands through key combinations,
+**Context:** Keyboard Shortcuts provide direct access to frequently used commands through key combinations,
 reducing the number of interactions required to perform common tasks. They support efficient workflows for experienced
 users while allowing beginners to continue using visible buttons and menus. A shortcut should be consistent with
 established platform conventions and should be discoverable through the interface.
@@ -959,7 +959,7 @@ Save. Shortcuts should supplement visible controls rather than become the only w
 
 ## 11. Drag and Drop
 
-**Rationale or Context:** Drag and Drop allows users to manipulate interface elements by selecting an object, moving it
+**Context:** Drag and Drop allows users to manipulate interface elements by selecting an object, moving it
 while maintaining contact with the pointer or touch input, and releasing it at a destination. It supports direct
 manipulation by making the relationship between an object and its new position visible throughout the interaction. The
 technique can simplify tasks such as rearranging items, organizing files, and moving objects between containers.
@@ -1056,7 +1056,7 @@ source and destination is spatially meaningful. Do not make essential actions av
 
 ## 12. Hover or Pop-Up Tools
 
-**Rationale or Context:** Hover or Pop-Up Tools reveal additional commands when users move the pointer over an element,
+**Context:** Hover or Pop-Up Tools reveal additional commands when users move the pointer over an element,
 select it, or open its contextual controls. They provide access to secondary actions without permanently displaying
 every available command. Because the tools appear close to the content they affect, users can understand their
 relationship to the selected object.
@@ -1147,7 +1147,7 @@ times.
 
 ## 13. Skeleton Screen
 
-**Rationale or Context:** A Skeleton Screen temporarily displays simplified representations of the content that will
+**Context:** A Skeleton Screen temporarily displays simplified representations of the content that will
 appear after data has loaded. Instead of showing a completely blank area or an isolated spinner, it communicates the
 expected structure of the interface through placeholders for images, headings, text, and other components. It also
 reserves space for incoming content, helping prevent unexpected layout shifts.
@@ -1263,7 +1263,7 @@ and disappear so quickly that it creates unnecessary visual flicker.
 
 ## 14. Preview
 
-**Rationale or Context:** Preview displays an approximate or final representation of the expected result before the user
+**Context:** Preview displays an approximate or final representation of the expected result before the user
 commits to an operation. It allows users to evaluate the consequences of their choices, adjust parameters, and compare
 alternatives without immediately applying changes. Preview is particularly valuable when the result is difficult to
 predict from configuration options or when executing the operation involves significant time, cost, or risk.
@@ -1359,7 +1359,7 @@ synchronized with the selected settings; a stale preview can create incorrect ex
 
 ## 15. Copy Box
 
-**Rationale or Context:** A Copy Box presents information in a clearly identifiable, selectable area with a convenient
+**Context:** A Copy Box presents information in a clearly identifiable, selectable area with a convenient
 command for copying its contents to the clipboard. It reduces the effort required to select and transfer text, code,
 identifiers, links, configuration values, and other reusable information. The visual container communicates that the
 displayed content is intended to be copied rather than edited as ordinary page text.
@@ -1442,7 +1442,7 @@ the actual content behind a Copy command, since users may need to inspect or sel
 
 ## 16. Smart Menu Items
 
-**Rationale or Context:** Smart Menu Items adapt their availability, presentation, or behavior to the current context.
+**Context:** Smart Menu Items adapt their availability, presentation, or behavior to the current context.
 Instead of presenting every possible command as equally relevant, the menu reflects the selected object, current
 application state, or available operations. This reduces unnecessary choices and helps users identify actions that make
 sense in the current situation.
@@ -1533,7 +1533,7 @@ text file. Avoid changing menu behavior unpredictably or making important functi
 
 ## 17. Action Panel
 
-**Rationale or Context:** An Action Panel is a dedicated area of the interface that groups commands related to the
+**Context:** An Action Panel is a dedicated area of the interface that groups commands related to the
 current task, mode, or selected objects. Unlike a conventional menu that appears only when requested, an Action Panel
 may remain visible or appear when a relevant selection is made. Its stable position gives users a predictable place to
 find the operations available in the current context.
@@ -1640,7 +1640,7 @@ to understand through descriptive text than through icons alone.
 
 ## 18. Command History
 
-**Rationale or Context:** Command History provides a visible record of commands or operations previously performed by
+**Context:** Command History provides a visible record of commands or operations previously performed by
 the user. It allows users to inspect earlier activity, understand what has happened, and sometimes repeat a previous
 command. Unlike Multilevel Undo, which focuses on reversing changes and restoring earlier states, Command History
 focuses on recording and accessing past operations. Depending on the application, the history may persist across
@@ -1739,7 +1739,7 @@ workflow efficiency.
 
 ## 19. Macros
 
-**Rationale or Context:** Macros allow users to record or compose a sequence of commands, save it under a meaningful
+**Context:** Macros allow users to record or compose a sequence of commands, save it under a meaningful
 name, and execute the entire sequence as a single operation. They automate repetitive workflows by combining smaller
 actions into a reusable procedure. A macro may be created by recording user interactions or by explicitly defining its
 commands, parameters, and execution conditions.

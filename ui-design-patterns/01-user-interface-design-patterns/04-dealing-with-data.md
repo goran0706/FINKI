@@ -7,7 +7,7 @@ information, understand structured data, explore visual content, and interact wi
 
 ### Table Filter
 
-**Rationale or Context:** Tables are useful for presenting structured information, but they become difficult to navigate
+**Context:** Tables are useful for presenting structured information, but they become difficult to navigate
 when they contain many records. Filtering allows users to narrow the displayed data according to specific criteria
 without having to inspect every row.
 
@@ -133,7 +133,7 @@ clearly indicate when no results match.
 
 ### Alternating Row Colors
 
-**Rationale or Context:** Tables containing many rows can be difficult to read because users may lose track of which
+**Context:** Tables containing many rows can be difficult to read because users may lose track of which
 values belong to the same record when moving horizontally across the table. Alternating row colors create a visual
 distinction between adjacent rows.
 
@@ -228,7 +228,7 @@ Keep the contrast subtle so that the background colors improve readability witho
 
 ### Sort By Column
 
-**Rationale or Context:** Users often need to examine records in a particular order, such as sorting employees
+**Context:** Users often need to examine records in a particular order, such as sorting employees
 alphabetically or arranging transactions by date or amount. Column sorting allows users to change the presentation order
 without modifying the underlying data.
 
@@ -360,7 +360,7 @@ displayed text representations.
 
 ### Frequently Asked Questions (FAQ)
 
-**Rationale or Context:** Users frequently need answers to common questions before they can complete a task or
+**Context:** Users frequently need answers to common questions before they can complete a task or
 understand a service. Organizing these answers into a dedicated section makes information easier to discover and reduces
 the need to contact support.
 
@@ -452,7 +452,7 @@ documentation when necessary.
 
 ### Dashboard
 
-**Rationale or Context:** Users responsible for monitoring a system or organization need a consolidated overview of
+**Context:** Users responsible for monitoring a system or organization need a consolidated overview of
 important information. A dashboard brings relevant data together so users can understand the current situation without
 navigating through multiple pages.
 
@@ -553,7 +553,7 @@ trends, and avoid presenting excessive information without a clear purpose.
 
 ### Copy Box
 
-**Rationale or Context:** Users sometimes need to reuse information displayed in an interface, such as configuration
+**Context:** Users sometimes need to reuse information displayed in an interface, such as configuration
 values, access tokens, commands, reference numbers, or generated text. A copy box makes this information easy to select
 and copy without requiring manual text selection.
 
@@ -645,7 +645,7 @@ provide a fallback when clipboard access is unavailable.
 
 ### Gallery
 
-**Rationale or Context:** Collections of images are easier to explore when they are presented together in a consistent
+**Context:** Collections of images are easier to explore when they are presented together in a consistent
 visual layout. A gallery allows users to browse multiple images while preserving space and maintaining a clear overview
 of the collection.
 
@@ -751,7 +751,7 @@ displaying large collections.
 
 ### Slideshow
 
-**Rationale or Context:** When a collection of images needs to be presented within a limited space, a slideshow allows
+**Context:** When a collection of images needs to be presented within a limited space, a slideshow allows
 users to view images sequentially rather than displaying the entire collection simultaneously.
 
 **Problem:** Displaying every image at once can consume significant screen space and distract users from the surrounding
@@ -862,7 +862,7 @@ Automatically advancing slides should be pausable.
 
 ### Image Zoom
 
-**Rationale or Context:** Some images contain details that are difficult to inspect at their default display size. Image
+**Context:** Some images contain details that are difficult to inspect at their default display size. Image
 zoom allows users to examine a larger or more detailed version without leaving the current page.
 
 **Problem:** Users cannot adequately inspect small details when images are displayed at a fixed size. This is
@@ -950,7 +950,7 @@ that the enlarged image retains sufficient resolution and that users can easily 
 
 ### Autocomplete
 
-**Rationale or Context:** Users often need to search for information using names, terms, or other values that may be
+**Context:** Users often need to search for information using names, terms, or other values that may be
 difficult to remember or spell precisely. Autocomplete assists users by suggesting possible matches while they enter a
 query.
 
@@ -1078,7 +1078,7 @@ navigation.
 
 ### Search Filters
 
-**Rationale or Context:** Search results often contain more information than users need, especially when searching large
+**Context:** Search results often contain more information than users need, especially when searching large
 collections of products, documents, records, or other entities. Filters allow users to narrow the result set according
 to relevant attributes.
 
