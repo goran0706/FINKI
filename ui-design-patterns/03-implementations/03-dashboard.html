@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .card {
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .value {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 8px 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+<h1>Dashboard</h1>
+<button id="refresh">Refresh data</button>
+
+<div class="dashboard">
+    <section class="card">
+        <h2>Active Users</h2>
+        <p class="value" id="users">1,240</p>
+    </section>
+    <section class="card">
+        <h2>Pending Tasks</h2>
+        <p class="value" id="tasks">18</p>
+    </section>
+    <section class="card">
+        <h2>Completed Tasks</h2>
+        <p class="value" id="completed">86</p>
+    </section>
+    <section class="card">
+        <h2>System Status</h2>
+        <p class="value">Operational</p>
+    </section>
+</div>
+
+<script>
+    $("#refresh").on("click", function () {
+        $("#users").text("1,258");
+        $("#tasks").text("15");
+        $("#completed").text("89");
+    });
+</script>
+</body>
+</html>

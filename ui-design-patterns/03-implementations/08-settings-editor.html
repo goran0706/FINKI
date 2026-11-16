@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Settings Editor</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 15px;
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            margin: 12px 0;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        #status {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+<h1>Application Settings</h1>
+
+<form id="settings">
+    <section>
+        <h2>Notifications</h2>
+        <label><input checked name="emailNotifications" type="checkbox"> Email notifications</label>
+        <label><input name="pushNotifications" type="checkbox"> Push notifications</label>
+    </section>
+
+    <section>
+        <h2>Appearance</h2>
+        <label>
+            Theme:
+            <select name="theme">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+            </select>
+        </label>
+    </section>
+
+    <button type="submit">Save Settings</button>
+    <button type="reset">Reset Form</button>
+</form>
+
+<p aria-live="polite" id="status"></p>
+
+<script>
+    $("#settings").on("submit", function (event) {
+        event.preventDefault();
+
+        const settings = {
+            emailNotifications: this.emailNotifications.checked,
+            pushNotifications: this.pushNotifications.checked,
+            theme: this.theme.value
+        };
+
+        // Demonstration only: production settings require persistent storage.
+        $("#status").text("Settings saved: " + JSON.stringify(settings));
+    });
+
+    $("#settings").on("reset", function () {
+        $("#status").text("Settings restored to their initial values.");
+    });
+</script>
+</body>
+</html>

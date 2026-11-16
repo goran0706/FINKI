@@ -55,7 +55,7 @@ or discover something through the featured content.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Feature, Search, and Browse</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -173,7 +173,7 @@ position.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Streams and Feeds</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -280,7 +280,7 @@ and decision-making tasks.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -372,7 +372,7 @@ their cart, delivery address, shipping method, and payment details before displa
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wizard</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -482,8 +482,6 @@ their cart, delivery address, shipping method, and payment details before displa
 
 ## 5. Categorization
 
-**Recommended pattern · Rank 5/16**
-
 **Context:** Categorization organizes information into meaningful groups based on shared characteristics,
 topics, purposes, or other relationships. It provides a predictable structure that helps users understand the available
 content and navigate from general categories to more specific items.
@@ -509,7 +507,7 @@ about and search for products.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Categorization</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -576,8 +574,6 @@ about and search for products.
 
 ## 6. Alternative Views
 
-**Recommended pattern · Rank 6/16**
-
 **Context:** Alternative Views allow the same information to be presented in different visual or structural
 representations. Each view emphasizes different characteristics of the underlying data, allowing users to select the
 representation that best supports their current task.
@@ -602,7 +598,7 @@ underlying information.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alternative Views</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -664,8 +660,6 @@ underlying information.
 
 ## 7. Media Browser
 
-**Recommended pattern · Rank 7/16**
-
 **Context:** A Media Browser provides a visual interface for navigating and managing large collections of
 images, videos, and other media files. It emphasizes visual recognition through thumbnails and previews while providing
 access to metadata, filtering, grouping, and actions on individual items or collections.
@@ -690,7 +684,7 @@ items.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Media Browser</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -757,8 +751,6 @@ items.
 
 ## 8. Settings Editor
 
-**Recommended pattern · Rank 8/16**
-
 **Context:** A Settings Editor provides a dedicated interface for viewing and modifying application
 preferences and configuration options. It organizes settings into meaningful groups so users can understand what can be
 changed and how each choice affects the application.
@@ -784,7 +776,7 @@ sections.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Settings Editor</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -866,8 +858,6 @@ sections.
 
 ## 9. Tagging
 
-**Recommended pattern · Rank 9/16**
-
 **Context:** Tagging allows content to be associated with descriptive keywords that represent its topics,
 characteristics, or relationships. Unlike hierarchical categories, tags can connect an item to multiple subjects without
 requiring it to belong to only one predefined location.
@@ -891,7 +881,7 @@ systems. For example, an article about web security might have the tags `Securit
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tagging</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -975,8 +965,6 @@ systems. For example, an article about web security might have the tags `Securit
 
 ## 10. FAQ
 
-**Recommended pattern · Rank 10/16**
-
 **Context:** Frequently Asked Questions (FAQ) organizes answers to common user questions into an accessible
 collection. It provides direct access to recurring information without requiring users to contact support or navigate
 through extensive documentation.
@@ -1000,7 +988,7 @@ terminology.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FAQ</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1009,46 +997,37 @@ terminology.
             padding: 0 20px;
         }
 
-        .question {
-            width: 100%;
-            text-align: left;
-            padding: 15px;
-            margin-top: 8px;
-            cursor: pointer;
+        #accordion {
+            margin-top: 20px;
         }
 
         .answer {
-            display: none;
-            padding: 15px;
             background: #f5f5f5;
+            padding: 15px;
         }
     </style>
 </head>
 <body>
 <h1>Frequently Asked Questions</h1>
 
-<section>
-    <button class="question" aria-expanded="false">How do I create an account?</button>
-    <div class="answer">Select Register, provide the required information, and follow the verification instructions.
-    </div>
+<section id="accordion">
+    <h3>How do I create an account?</h3>
+    <div class="answer">Select Register, provide required information, and follow the verification instructions.</div>
 
-    <button class="question" aria-expanded="false">How can I reset my password?</button>
+    <h3>How can I reset my password?</h3>
     <div class="answer">Select Forgot Password on the sign-in page and follow the instructions sent to your email.</div>
 
-    <button class="question" aria-expanded="false">Can I change my email address?</button>
+    <h3>Can I change my email address?</h3>
     <div class="answer">Yes. Open Account Settings and update your email address.</div>
 </section>
 
 <script>
-    $(".question").on("click", function () {
-        const answer = $(this).next(".answer");
-        const expanded = $(this).attr("aria-expanded") === "true";
-
-        $(".answer").not(answer).slideUp();
-        $(".question").not(this).attr("aria-expanded", "false");
-
-        answer.slideToggle();
-        $(this).attr("aria-expanded", String(!expanded));
+    $(function () {
+        $("#accordion").accordion({
+            collapsible: true,
+            active: 0,
+            heightStyle: "content"
+        });
     });
 </script>
 </body>
@@ -1056,8 +1035,6 @@ terminology.
 ```
 
 ## 11. Canvas Plus Palette
-
-**Recommended pattern · Rank 11/16**
 
 **Context:** Canvas Plus Palette organizes an interactive workspace around a central working area and a
 collection of tools or elements that users can apply directly to it. The canvas represents the primary work surface,
@@ -1083,7 +1060,7 @@ the primary focus of the interface.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Canvas Plus Palette</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1204,8 +1181,6 @@ the primary focus of the interface.
 
 ## 12. Help Systems
 
-**Additional pattern · Rank 12/16**
-
 **Context:** Help Systems organize assistance into multiple levels so users can access the amount and type
 of guidance appropriate to their experience and current needs. Different forms of help can coexist, ranging from short
 explanations embedded in the interface to detailed documentation and interactive tutorials.
@@ -1229,7 +1204,7 @@ explanations for specific features, and a documentation section for more advance
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Help Systems</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1302,8 +1277,6 @@ explanations for specific features, and a documentation section for more advance
 
 ## 13. Archive
 
-**Additional pattern · Rank 13/16**
-
 **Context:** Archive provides access to older, inactive, or historical content without keeping it mixed
 with current information. It preserves content that may still be useful for reference, auditing, or historical research
 while reducing clutter in active areas of an application.
@@ -1328,7 +1301,7 @@ requires persistent storage and appropriate retention policies.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Archive</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1396,8 +1369,6 @@ requires persistent storage and appropriate retention policies.
 
 ## 14. Mobile Direct Access
 
-**Additional pattern · Rank 14/16**
-
 **Context:** Mobile Direct Access minimizes the number of interactions required to reach an application's
 primary function. It is particularly relevant to mobile interfaces, where users often interact with limited screen
 space, short sessions, and one hand while moving between locations.
@@ -1421,7 +1392,7 @@ and upcoming departures while allowing users to select a stop manually if locati
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mobile Direct Access</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1508,8 +1479,6 @@ and upcoming departures while allowing users to select a stop manually if locati
 
 ## 15. Many Workspaces
 
-**Additional pattern · Rank 15/16**
-
 **Context:** Many Workspaces allows users to organize information and activities into multiple independent
 working environments. Each workspace can represent a different project, team, client, context, or responsibility,
 helping users separate unrelated content and maintain a clear working structure.
@@ -1535,7 +1504,7 @@ production implementation must maintain workspace boundaries and enforce access 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Many Workspaces</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1629,7 +1598,7 @@ structured filters are generally more practical for modern interfaces with large
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tag Cloud</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;

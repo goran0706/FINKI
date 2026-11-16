@@ -186,7 +186,7 @@ beginners or occasional users. For example, a public transportation application 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clear Entry Points</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -260,7 +260,7 @@ for Overview, Materials, Assignments, and Grades.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Navigation Tabs</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -382,7 +382,7 @@ the application through external links and need to understand where the current 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Breadcrumbs</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -456,7 +456,7 @@ information.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Escape Hatch</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -541,7 +541,7 @@ users should be able to consult while continuing to interact with the underlying
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Modal Panel</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -648,7 +648,7 @@ that assignment directly rather than sending users to the course home page and r
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deep Links</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -732,7 +732,7 @@ municipal website can provide an "Services" menu containing "Certificates", "Per
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Navigation Menus</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -882,7 +882,7 @@ application can display five stages: Personal Information, Academic Information,
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sequence Map</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1025,7 +1025,7 @@ providing access to all categories.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fat Menu</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1152,7 +1152,7 @@ links to relevant pages.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sitemap Footer</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1247,7 +1247,7 @@ changing the primary navigation structure.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign-In Tools</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1376,7 +1376,7 @@ complex business software. For example, a code editor can provide commands such 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Command Palette</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1508,7 +1508,7 @@ additional options revealed when a section is expanded.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Progressive Disclosure in Menus</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1611,7 +1611,7 @@ documents, allowing users to switch between them without opening the full file b
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shortcut Dropdown</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1722,7 +1722,7 @@ navigates back.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Animated Transition</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1832,7 +1832,7 @@ errors, warnings, and search matches along the scrollbar, giving users an overvi
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Annotated Scrollbar</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -1953,7 +1953,7 @@ dozens of articles can provide a floating button that returns users to the docum
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Back to Top</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -2033,7 +2033,7 @@ Services, Research, and Administration.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu Page</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -2117,7 +2117,7 @@ pyramid structure remains relevant as a navigation model.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pyramid Navigation</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         body {
             font-family: Arial, sans-serif;

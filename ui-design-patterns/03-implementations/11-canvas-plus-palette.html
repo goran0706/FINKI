@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Canvas Plus Palette</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+
+        .workspace {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            gap: 15px;
+        }
+
+        .palette, .canvas {
+            border: 1px solid #ccc;
+            padding: 15px;
+            min-height: 350px;
+        }
+
+        .tool {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+
+        .canvas {
+            position: relative;
+            background: #fafafa;
+            overflow: hidden;
+        }
+
+        .shape {
+            position: absolute;
+            padding: 15px;
+            background: #dce9f8;
+            border: 1px solid #4775a8;
+            cursor: move;
+            user-select: none;
+        }
+
+        .shape.selected {
+            outline: 2px solid #333;
+        }
+    </style>
+</head>
+<body>
+<h1>Diagram Editor</h1>
+
+<div class="workspace">
+    <aside class="palette">
+        <h2>Palette</h2>
+        <button class="tool" data-shape="Rectangle">Rectangle</button>
+        <button class="tool" data-shape="Circle">Circle</button>
+    </aside>
+
+    <main>
+        <h2>Canvas</h2>
+        <div class="canvas" id="canvas"></div>
+    </main>
+</div>
+
+<script>
+    let selected = null;
+
+    $(".tool").on("click", function () {
+        const shape = $("<div>", {
+            class: "shape",
+            text: $(this).data("shape")
+        });
+
+        shape.css({
+            left: 20 + $("#canvas .shape").length * 15 + "px",
+            top: 20 + $("#canvas .shape").length * 15 + "px"
+        });
+
+        $("#canvas").append(shape);
+    });
+
+    $("#canvas").on("click", ".shape", function (event) {
+        event.stopPropagation();
+
+        $(".shape").removeClass("selected");
+        selected = $(this).addClass("selected");
+    });
+
+    $("#canvas").on("click", function () {
+        $(".shape").removeClass("selected");
+        selected = null;
+    });
+
+    $("#canvas").on("mousedown", ".shape", function (event) {
+        const shape = $(this);
+        const startX = event.pageX;
+        const startY = event.pageY;
+        const initialLeft = parseInt(shape.css("left"), 10);
+        const initialTop = parseInt(shape.css("top"), 10);
+
+        shape.addClass("selected");
+
+        $(document).on("mousemove.canvas", function (moveEvent) {
+            shape.css({
+                left: initialLeft + moveEvent.pageX - startX,
+                top: initialTop + moveEvent.pageY - startY
+            });
+        });
+
+        $(document).one("mouseup", function () {
+            $(document).off(".canvas");
+        });
+
+        event.preventDefault();
+    });
+</script>
+</body>
+</html>

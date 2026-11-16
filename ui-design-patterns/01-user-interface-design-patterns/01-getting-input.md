@@ -28,7 +28,7 @@ Provide an alternative interaction for users who cannot or prefer not to use a m
 <head>
     <meta charset="UTF-8">
     <title>Drag and Drop</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         .item {
             padding: 10px;
@@ -94,7 +94,7 @@ segmentation when users can enter the information more easily in a single field.
 <head>
     <meta charset="UTF-8">
     <title>Structured Format</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label>Date of birth:</label>
@@ -155,7 +155,7 @@ frequently repeat the same actions. Ensure that shortcuts do not interfere with 
 <head>
     <meta charset="UTF-8">
     <title>Keyboard Shortcuts</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <input id="task" placeholder="Enter a task">
@@ -208,7 +208,7 @@ other applications that require user-defined conditions.
 <head>
     <meta charset="UTF-8">
     <title>Rule Builder</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div id="rules">
@@ -271,7 +271,7 @@ because its validation can be bypassed.
 <head>
     <meta charset="UTF-8">
     <title>Captcha Demo</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p>What is 4 + 3?</p>
@@ -317,7 +317,7 @@ users may need to update frequently. Avoid it for complex forms or substantial c
 <head>
     <meta charset="UTF-8">
     <title>Inplace Editor</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p id="name">John Smith</p>
@@ -387,7 +387,7 @@ appearance matters. Treat user-provided content safely rather than inserting unt
 <head>
     <meta charset="UTF-8">
     <title>Preview</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <textarea id="content" placeholder="Write something..."></textarea>
@@ -425,7 +425,7 @@ changes, and recovery.
 <head>
     <meta charset="UTF-8">
     <title>Autosave</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <textarea id="content" placeholder="Start writing..."></textarea>
@@ -471,7 +471,7 @@ strength score as a security guarantee or replace server-side password policy en
 <head>
     <meta charset="UTF-8">
     <title>Password Strength Meter</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <input id="password" type="password" placeholder="Enter password">
@@ -524,7 +524,7 @@ interactions where users complete predefined statements.
 <head>
     <meta charset="UTF-8">
     <title>Fill in the Blanks</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p>
@@ -570,7 +570,7 @@ rendering environment.
 <head>
     <meta charset="UTF-8">
     <title>WYSIWYG Editor</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button data-command="bold">Bold</button>
@@ -615,7 +615,7 @@ Avoid displaying errors before users have had a reasonable opportunity to enter 
 <head>
     <meta charset="UTF-8">
     <title>Input Feedback</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label for="username">Username:</label>
@@ -661,7 +661,7 @@ Native browser date controls are suitable when a custom calendar interface is un
 <head>
     <meta charset="UTF-8">
     <title>Calendar Picker</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label for="date">Select a date:</label>
@@ -704,7 +704,7 @@ understandable.
 <head>
     <meta charset="UTF-8">
     <title>Morphing Control</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button id="control">Search</button>
@@ -768,7 +768,7 @@ interfaces. Ensure that expansion does not obscure important content or make the
 <head>
     <meta charset="UTF-8">
     <title>Expandable Input</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         #search {
             width: 100px;
@@ -814,7 +814,7 @@ behavior. Provide clear descriptions and apply changes consistently.
 <head>
     <meta charset="UTF-8">
     <title>Settings</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label>
@@ -863,7 +863,7 @@ its meaning.
 <head>
     <meta charset="UTF-8">
     <title>Forgiving Format</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label for="phone">Phone number:</label>
@@ -906,7 +906,7 @@ For complex applications, maintain an action history rather than storing only a 
 <head>
     <meta charset="UTF-8">
     <title>Undo</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <input id="text" value="Original text">
@@ -953,7 +953,7 @@ typing.
 <head>
     <meta charset="UTF-8">
     <title>Input Prompt</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label for="email">Email address:</label>
@@ -996,7 +996,7 @@ relevant and safe; do not assume that a common choice is appropriate for every u
 <head>
     <meta charset="UTF-8">
     <title>Good Defaults</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label for="country">Country:</label>
@@ -1042,7 +1042,7 @@ unnecessary steps and preserve entered information when users navigate backward.
 <head>
     <meta charset="UTF-8">
     <title>Wizard</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div class="step">
@@ -1125,7 +1125,7 @@ controls that need additional explanation. Keep the content relevant to the imme
 <head>
     <meta charset="UTF-8">
     <title>Inline Help Box</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label for="password">Password:</label>
@@ -1168,7 +1168,7 @@ accurate and avoid presenting misleading progress information.
 <head>
     <meta charset="UTF-8">
     <title>Steps Left</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p id="progress"></p>
@@ -1227,7 +1227,7 @@ requirements.
 <head>
     <meta charset="UTF-8">
     <title>Completeness Meter</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <input class="required" placeholder="Name">
@@ -1278,7 +1278,7 @@ conditions of promotion.
 <head>
     <meta charset="UTF-8">
     <title>Pay To Promote</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label for="plan">Promotion duration:</label>
@@ -1333,7 +1333,7 @@ applications. Define the rating scale clearly and prevent duplicate or abusive s
 <head>
     <meta charset="UTF-8">
     <title>Rate Content</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p>Rate this content:</p>
@@ -1382,7 +1382,7 @@ Define voting rules clearly and implement protections against duplicate voting a
 <head>
     <meta charset="UTF-8">
     <title>Vote To Promote</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h3>Community suggestion</h3>
@@ -1429,7 +1429,7 @@ moderation where appropriate.
 <head>
     <meta charset="UTF-8">
     <title>Wiki</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h2>Shared Knowledge Page</h2>
@@ -1481,7 +1481,7 @@ what happens after a report is submitted.
 <head>
     <meta charset="UTF-8">
     <title>Flagging and Reporting</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p>Example community post</p>

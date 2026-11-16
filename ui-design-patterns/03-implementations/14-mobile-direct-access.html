@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Mobile Direct Access</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .main {
+            padding: 25px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        button, select {
+            padding: 12px;
+            margin: 5px 0;
+            width: 100%;
+        }
+
+        #details {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+<main class="main">
+    <h1>Nearby Bus Stops</h1>
+    <p id="location-status">Finding nearby stops...</p>
+
+    <button id="locate">Use My Location</button>
+
+    <h2>Choose a Stop Manually</h2>
+    <select id="stop">
+        <option value="">Select a stop</option>
+        <option value="Central Station">Central Station</option>
+        <option value="University">University</option>
+        <option value="City Center">City Center</option>
+    </select>
+
+    <div aria-live="polite" id="details"></div>
+</main>
+
+<script>
+    const departures = {
+        "Central Station": "Next bus: 5 minutes",
+        "University": "Next bus: 8 minutes",
+        "City Center": "Next bus: 3 minutes"
+    };
+
+    function showDepartures(stop) {
+        $("#details").text(departures[stop] || "");
+    }
+
+    $("#locate").on("click", function () {
+        if (!navigator.geolocation) {
+            $("#location-status").text("Location is unavailable. Select a stop manually.");
+            return;
+        }
+
+        $("#location-status").text("Requesting location permission...");
+
+        navigator.geolocation.getCurrentPosition(
+            () => {
+                $("#location-status").text("Nearby stops are available.");
+                $("#stop").val("Central Station").trigger("change");
+            },
+            () => {
+                $("#location-status").text("Location access unavailable. Select a stop manually.");
+            }
+        );
+    });
+
+    $("#stop").on("change", function () {
+        showDepartures($(this).val());
+    });
+
+    // The main task is immediately accessible without requiring location access.
+    $("#location-status").text("Select a nearby stop or use your location.");
+</script>
+</body>
+</html>

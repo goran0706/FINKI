@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Feature, Search, and Browse</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 20px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        .categories {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+<h1>Discover Products</h1>
+
+<section>
+    <h2>Featured</h2>
+    <p>Special offer: 20% off selected laptops.</p>
+    <button id="featured">View Offer</button>
+</section>
+
+<section>
+    <h2>Search</h2>
+    <label for="search"><input id="search" placeholder="Search products..." type="search"></label>
+    <ul id="results"></ul>
+</section>
+
+<section>
+    <h2>Browse Categories</h2>
+    <div class="categories">
+        <button data-category="Laptops">Laptops</button>
+        <button data-category="Phones">Phones</button>
+        <button data-category="Televisions">Televisions</button>
+    </div>
+    <p aria-live="polite" id="selection"></p>
+</section>
+
+<script>
+    const products = ["Laptop Pro", "Laptop Air", "Phone X", "Phone Mini", "Smart Television"];
+
+    $("#search").on("input", function () {
+        const query = $(this).val().trim().toLowerCase();
+        const matches = products.filter(product =>
+            product.toLowerCase().includes(query)
+        );
+
+        $("#results").empty();
+
+        if (query) {
+            if (matches.length) {
+                matches.forEach(product => $("<li>").text(product).appendTo("#results"));
+            } else {
+                $("<li>").text("No results found.").appendTo("#results");
+            }
+        }
+    });
+
+    $("[data-category]").on("click", function () {
+        $("#selection").text("Browsing: " + $(this).data("category"));
+    });
+
+    $("#featured").on("click", function () {
+        $("#selection").text("Featured offer selected.");
+    });
+</script>
+</body>
+</html>

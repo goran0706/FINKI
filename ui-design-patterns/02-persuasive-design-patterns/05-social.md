@@ -75,7 +75,7 @@ not fabricate authority, exaggerate qualifications, or use irrelevant titles and
     </p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#details").on("click", function () {
         $("#explanation").prop("hidden", false);
@@ -152,7 +152,7 @@ users feel monitored.
 
 <div id="results" aria-live="polite"></div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const members = [
         {name: "Alex", interests: ["design", "programming"]},
@@ -239,7 +239,7 @@ harassment, hostility, personal attacks, or destructive cycles of retaliation.
     <p id="result" aria-live="polite"></p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let playerWins = 0;
     let opponentWins = 1;
@@ -329,7 +329,7 @@ expectations.
     Select a role to begin.
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const roles = {
         developer: {
@@ -448,7 +448,7 @@ users to disclose personal information or making unnecessary self-expression a r
     </div>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#update").on("click", function () {
         const name = $("#name").val().trim() || "Anonymous";
@@ -530,7 +530,7 @@ returning a favor.
     <p id="status" aria-live="polite"></p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#download").on("click", function () {
         $("#contribution").prop("hidden", false);
@@ -613,7 +613,7 @@ Do not fabricate reviews, inflate usage statistics, or imply that popularity gua
     <small>Illustrative review data for this demonstration.</small>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#reviews").on("click", function () {
         $("#feedback").prop("hidden", false);
@@ -701,7 +701,7 @@ in situations involving vulnerable users or sensitive personal circumstances.
     <div id="reflection" hidden aria-live="polite"></div>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#compare").on("click", function () {
         const goal = Number($("#goal").val());
@@ -795,7 +795,7 @@ needs.
     <p id="hint" aria-live="polite"></p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#adopt").on("click", function () {
         $("#contribution").val(
@@ -875,7 +875,7 @@ commitments or making it unnecessarily difficult to change or withdraw them.
     <div id="commitment" hidden aria-live="polite"></div>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#commit").on("click", function () {
         const goal = $("input[name='goal']:checked").val();
@@ -961,7 +961,7 @@ participating.
     <p id="status" aria-live="polite"></p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let answers = 24;
     let endorsements = 8;
@@ -1059,7 +1059,7 @@ interaction. Treat positive impressions as a complement to substantive quality, 
     </div>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#details").on("click", function () {
         $("#features").prop("hidden", false);
@@ -1130,7 +1130,7 @@ feeds. Avoid exploiting sensitive memories or assuming that all users associate 
     <p>Achievement unlocked: First Project</p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#showMemory").on("click", function () {
         $("#memory").prop("hidden", false);
@@ -1209,7 +1209,7 @@ unfair comparisons, or systems that discourage beginners and users with differen
     <p id="status" aria-live="polite"></p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let scores = [
         {name: "Alex", points: 120},
@@ -1318,7 +1318,7 @@ forced workflows that prevent users from making informed choices.
     <button id="reset" type="button">Reset preferences</button>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const themes = {
         light: {background: "#f4f4f4", color: "#222"},
@@ -1409,7 +1409,7 @@ status mechanisms that create unhealthy hierarchies, encourage manipulation, or 
     <button id="contribute" type="button">Make a helpful contribution (+10)</button>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let points = 40;
 
@@ -1522,7 +1522,7 @@ statements, and misleading sustainability messaging.
     <small>All figures are illustrative and do not represent a real initiative.</small>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#methodology").on("click", function () {
         $("#details").prop("hidden", false);

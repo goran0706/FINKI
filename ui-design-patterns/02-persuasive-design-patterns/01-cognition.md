@@ -75,7 +75,7 @@ may prefer to retain their existing settings.
 <button id="save">Save preferences</button>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("input[name='notifications']").on("change", function () {
         $(".option").removeClass("selected");
@@ -255,7 +255,7 @@ where users can create something that reflects their preferences.
     <p>Your customized workspace.</p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#name").on("input", function () {
         $("#previewName").text($(this).val() || "My Workspace");
@@ -344,7 +344,7 @@ deliberately misleading alternatives.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $(".plan button").on("click", function () {
         $("#result").text("Selected: " + $(this).text().replace("Select ", ""));
@@ -408,7 +408,7 @@ involving the loss of accumulated progress or access.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#cancel").on("click", function () {
         $("#result").text("Cancellation confirmation would be requested next.");
@@ -465,7 +465,7 @@ processes involving accumulated effort.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("button").on("click", function () {
         const choice = $(this).data("choice");
@@ -533,7 +533,7 @@ users accumulate or own digital items.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#remove").on("click", function () {
         if (confirm("Are you sure you want to remove your badge?")) {
@@ -642,7 +642,7 @@ experiences involving uncertain outcomes.
 <button id="draw">Draw a number</button>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#draw").on("click", function () {
         const number = Math.floor(Math.random() * 6) + 1;
@@ -704,7 +704,7 @@ experiences involving a finite set of items or tasks.
 
 <p id="progress"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     function updateProgress() {
         const total = $(".item").length;
@@ -764,7 +764,7 @@ experiences where users work toward delayed outcomes.
 <p id="progress">Completed lessons: 0 of 5</p>
 <button id="complete">Complete one lesson</button>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let completed = 0;
 
@@ -838,7 +838,7 @@ involving delayed benefits.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("button").on("click", function () {
         $("#result").text("Selected reward: " + $(this).data("reward"));
@@ -888,7 +888,7 @@ users need confirmation of an outcome.
 <p id="status">Step 1 of 2: Details received. Confirmation is still required.</p>
 <button id="confirm">Confirm details</button>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#confirm").on("click", function () {
         $("#status").text("Application complete. Your details have been confirmed.");
@@ -950,7 +950,7 @@ where exploration is a valuable part of the interaction.
     ones.
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#reveal").on("click", function () {
         $("#answer").slideToggle();
@@ -1016,7 +1016,7 @@ help users understand a later action.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#continue").on("click", function () {
         $("#intro").hide();
@@ -1080,7 +1080,7 @@ users must evaluate unfamiliar offerings.
     </div>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#details").on("click", function () {
         $("#specifications").slideToggle();
@@ -1144,7 +1144,7 @@ a clear conclusion.
     <p>Your confirmation details are ready. You can review your order at any time.</p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#finish").on("click", function () {
         $("#step").hide();
@@ -1208,7 +1208,7 @@ cashless payments.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#pay").on("click", function () {
         $("#result").text("Payment confirmation would be processed securely.");
@@ -1271,7 +1271,7 @@ motivation to complete repetitive or demanding activities.
 <button id="complete">Complete study session</button>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#complete").on("click", function () {
         const rewards = {
@@ -1331,7 +1331,7 @@ where users may miss an initial opportunity.
 <button id="resume">Resume registration</button>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#resume").on("click", function () {
         $("#result").text("Your registration has been resumed.");
@@ -1388,7 +1388,7 @@ make a sequence of decisions.
     <button id="change">Change selection</button>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#selection button").on("click", function () {
         $("#selected").text($(this).data("method"));
@@ -1460,7 +1460,7 @@ where users must choose from many alternatives.
 
 <button id="showMore">Show all plans</button>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#showMore").on("click", function () {
         $("#options .option").show();
@@ -1521,7 +1521,7 @@ available quantity is genuinely constrained.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let remaining = 3;
 
@@ -1590,7 +1590,7 @@ where an opportunity has a genuine expiration time.
 <button id="register">Register</button>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let remainingSeconds = 30;
     let expired = false;

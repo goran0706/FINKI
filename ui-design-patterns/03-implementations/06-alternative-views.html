@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Alternative Views</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+            margin-right: 5px;
+        }
+
+        #items {
+            margin-top: 20px;
+        }
+
+        #items.grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+        }
+
+        .item {
+            padding: 15px;
+            border: 1px solid #ddd;
+            margin-bottom: 8px;
+        }
+
+        #items.grid .item {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+<h1>Project Files</h1>
+
+<button data-view="list">List View</button>
+<button data-view="grid">Grid View</button>
+
+<div class="list" id="items">
+    <article class="item">Project Plan.pdf</article>
+    <article class="item">Design.png</article>
+    <article class="item">Requirements.docx</article>
+    <article class="item">Presentation.pptx</article>
+</div>
+
+<script>
+    $("[data-view]").on("click", function () {
+        $("#items")
+            .removeClass("list grid")
+            .addClass($(this).data("view"));
+    });
+</script>
+</body>
+</html>

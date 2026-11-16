@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Media Browser</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            gap: 12px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 110px;
+            object-fit: cover;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        #viewer {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+
+        #preview {
+            max-width: 100%;
+            max-height: 350px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+<h1>Media Library</h1>
+
+<div class="gallery">
+    <img alt="Forest" src="https://picsum.photos/id/10/500/350">
+    <img alt="Books" src="https://picsum.photos/id/20/500/350">
+    <img alt="Mountain" src="https://picsum.photos/id/30/500/350">
+    <img alt="Beach" src="https://picsum.photos/id/40/500/350">
+</div>
+
+<section id="viewer">
+    <h2 id="title">Select an image</h2>
+    <img alt="" id="preview">
+</section>
+
+<script>
+    $(".gallery img").on("click", function () {
+        $("#preview")
+            .attr("src", $(this).attr("src"))
+            .attr("alt", $(this).attr("alt"))
+            .show();
+
+        $("#title").text($(this).attr("alt"));
+    });
+</script>
+</body>
+</html>

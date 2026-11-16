@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>FAQ</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        #accordion {
+            margin-top: 20px;
+        }
+
+        .answer {
+            background: #f5f5f5;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+<h1>Frequently Asked Questions</h1>
+
+<section id="accordion">
+    <h3>How do I create an account?</h3>
+    <div class="answer">Select Register, provide required information, and follow the verification instructions.</div>
+
+    <h3>How can I reset my password?</h3>
+    <div class="answer">Select Forgot Password on the sign-in page and follow the instructions sent to your email.</div>
+
+    <h3>Can I change my email address?</h3>
+    <div class="answer">Yes. Open Account Settings and update your email address.</div>
+</section>
+
+<script>
+    $(function () {
+        $("#accordion").accordion({
+            collapsible: true,
+            active: 0,
+            heightStyle: "content"
+        });
+    });
+</script>
+</body>
+</html>

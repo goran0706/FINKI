@@ -645,7 +645,7 @@ those situations.
     </section>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $(".accordion-trigger").on("click", function () {
         const $button = $(this);
@@ -755,7 +755,7 @@ of related panels that users typically inspect one at a time.
     <p>Customers highlight its portability and battery life.</p>
 </section>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const $tabs = $("[role='tab']");
 
@@ -868,7 +868,7 @@ displayed close to the control that triggered it.
     </div>
 </form>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#room").on("change", function () {
         const isDouble = $(this).val() === "double";
@@ -971,7 +971,7 @@ they are allowed to perform them.
     </button>
 </form>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     function updateRegistrationState() {
         const courseSelected = $("#course-selected").is(":checked");
@@ -1102,7 +1102,7 @@ organizes sections as one vertical component.
     </main>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#toggle-panel").on("click", function () {
         const $button = $(this);
@@ -1342,7 +1342,7 @@ extended periods, where users benefit from arranging tools around their individu
     </section>
 </main>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let draggedPanel = null;
 

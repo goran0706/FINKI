@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Tag Cloud</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .cloud {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 15px;
+            padding: 25px;
+            border: 1px solid #ddd;
+        }
+
+        .tag {
+            cursor: pointer;
+            color: #245b91;
+        }
+
+        .tag:hover {
+            text-decoration: underline;
+        }
+
+        #result {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+<h1>Popular Topics</h1>
+
+<div class="cloud">
+    <span class="tag" data-tag="Java" style="font-size: 32px;">Java</span>
+    <span class="tag" data-tag="Web Development" style="font-size: 25px;">Web Development</span>
+    <span class="tag" data-tag="Security" style="font-size: 21px;">Security</span>
+    <span class="tag" data-tag="Databases" style="font-size: 18px;">Databases</span>
+    <span class="tag" data-tag="Algorithms" style="font-size: 27px;">Algorithms</span>
+    <span class="tag" data-tag="Networking" style="font-size: 16px;">Networking</span>
+    <span class="tag" data-tag="Design" style="font-size: 14px;">Design</span>
+</div>
+
+<p aria-live="polite" id="result">Select a topic to explore related content.</p>
+
+<script>
+    $(".tag").on("click", function () {
+        $("#result").text("Showing content tagged: " + $(this).data("tag"));
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Wizard</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .step {
+            display: none;
+            padding: 20px 0;
+        }
+
+        .step.active {
+            display: block;
+        }
+
+        input {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        .progress {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+<h1>Account Setup</h1>
+<p class="progress" id="progress">Step 1 of 3</p>
+
+<form id="wizard">
+    <section class="step active">
+        <h2>Personal Information</h2>
+        <input name="name" placeholder="Full name" required>
+    </section>
+
+    <section class="step">
+        <h2>Contact Information</h2>
+        <input name="email" placeholder="Email address" required type="email">
+    </section>
+
+    <section class="step">
+        <h2>Review</h2>
+        <p id="review"></p>
+    </section>
+
+    <button disabled id="back" type="button">Back</button>
+    <button id="next" type="button">Next</button>
+</form>
+
+<script>
+    const steps = $(".step");
+    let currentStep = 0;
+
+    function showStep() {
+        steps.removeClass("active").eq(currentStep).addClass("active");
+
+        $("#progress").text(`Step ${currentStep + 1} of ${steps.length}`);
+        $("#back").prop("disabled", currentStep === 0);
+        $("#next").text(currentStep === steps.length - 1 ? "Finish" : "Next");
+    }
+
+    $("#next").on("click", function () {
+        const currentFields = steps.eq(currentStep).find(":input[required]");
+
+        for (const field of currentFields) {
+            if (!field.checkValidity()) {
+                field.reportValidity();
+                return;
+            }
+        }
+
+        if (currentStep < steps.length - 1) {
+            currentStep++;
+
+            if (currentStep === steps.length - 1) {
+                const name = $("#wizard [name='name']").val();
+                const email = $("#wizard [name='email']").val();
+                $("#review").text(`Name: ${name} | Email: ${email}`);
+            }
+
+            showStep();
+        } else {
+            alert("Setup completed!");
+        }
+    });
+
+    $("#back").on("click", function () {
+        if (currentStep > 0) {
+            currentStep--;
+            showStep();
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Archive</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .item {
+            padding: 12px;
+            border: 1px solid #ddd;
+            margin: 8px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        button {
+            padding: 7px 12px;
+            cursor: pointer;
+        }
+
+        section {
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+<h1>Project Records</h1>
+
+<section>
+    <h2>Active Projects</h2>
+    <div id="active">
+        <div class="item">
+            <span>Website Redesign</span>
+            <button class="archive">Archive</button>
+        </div>
+        <div class="item">
+            <span>Mobile Application</span>
+            <button class="archive">Archive</button>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Archived Projects</h2>
+    <div id="archived"></div>
+</section>
+
+<script>
+    $("#active").on("click", ".archive", function () {
+        const item = $(this).closest(".item");
+        $(this).removeClass("archive").addClass("restore").text("Restore");
+        $("#archived").append(item);
+    });
+
+    $("#archived").on("click", ".restore", function () {
+        const item = $(this).closest(".item");
+        $(this).removeClass("restore").addClass("archive").text("Archive");
+        $("#active").append(item);
+    });
+</script>
+</body>
+</html>

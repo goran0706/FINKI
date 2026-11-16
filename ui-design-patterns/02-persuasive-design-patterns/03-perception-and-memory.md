@@ -81,7 +81,7 @@ where users need to concentrate on a specific activity.
     Need assistance? Delivery information and support are available separately.
 </p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#continue").on("click", function () {
         const address = $("#address").val().trim();
@@ -159,7 +159,7 @@ where reducing complexity improves comprehension.
     </div>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#toggle").on("click", function () {
         const expanded = $("#details").is(":visible");
@@ -236,7 +236,7 @@ information that users need to identify quickly.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#publish").on("click", function () {
         $("#result").text("Document published successfully.");
@@ -377,7 +377,7 @@ experiences where users may leave tasks unfinished and return later.
     <button id="continue">Continue</button>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const steps = [
         {
@@ -669,7 +669,7 @@ visible options can reduce reliance on memory.
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#projects button").on("click", function () {
         $("#result").text("Selected project: " + $(this).data("project"));
@@ -811,7 +811,7 @@ dependent steps.
     <button id="next">Continue</button>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const steps = [
         ["Create your account", "Provide your account details."],
@@ -905,7 +905,7 @@ where familiar real-world concepts can help users understand digital functionali
 
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $(".file").on("click", function () {
         const name = $(this).data("name");

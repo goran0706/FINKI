@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Streams and Feeds</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .feed-item {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .feed-item small {
+            color: #666;
+        }
+
+        button {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        #new-posts {
+            display: none;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+<h1>Activity Feed</h1>
+
+<button id="new-posts">3 new posts available</button>
+
+<div id="feed">
+    <article class="feed-item">
+        <strong>Alice</strong>
+        <p>Published a new project update.</p>
+        <small>10:30 AM</small>
+    </article>
+    <article class="feed-item">
+        <strong>Bob</strong>
+        <p>Commented on the latest discussion.</p>
+        <small>10:15 AM</small>
+    </article>
+    <article class="feed-item">
+        <strong>Carol</strong>
+        <p>Shared a useful resource.</p>
+        <small>09:45 AM</small>
+    </article>
+</div>
+
+<script>
+    const newPosts = [
+        {author: "David", message: "Created a new discussion.", time: "10:45 AM"},
+        {author: "Emma", message: "Shared a project document.", time: "10:40 AM"},
+        {author: "Frank", message: "Updated a task.", time: "10:35 AM"}
+    ];
+
+    $("#new-posts").on("click", function () {
+        newPosts.forEach(post => {
+            const item = $("<article>", {class: "feed-item"});
+
+            $("<strong>").text(post.author).appendTo(item);
+            $("<p>").text(post.message).appendTo(item);
+            $("<small>").text(post.time).appendTo(item);
+
+            $("#feed").prepend(item);
+        });
+
+        $(this).hide();
+    });
+
+    // Simulate new content arriving without moving the feed.
+    setTimeout(() => $("#new-posts").show(), 1500);
+</script>
+</body>
+</html>

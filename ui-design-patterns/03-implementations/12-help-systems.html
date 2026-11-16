@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Help Systems</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .help {
+            display: none;
+            padding: 15px;
+            margin-top: 10px;
+            background: #f1f1f1;
+        }
+
+        .field {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+<h1>Editor</h1>
+
+<div class="field">
+    <label for="title">Document title</label>
+    <input id="title" title="Enter a descriptive document title.">
+    <button id="field-help">Field Help</button>
+    <div class="help" id="field-info">
+        Choose a short title that clearly describes the document.
+    </div>
+</div>
+
+<button id="guide">Show Quick Guide</button>
+<button id="documentation">Open Documentation</button>
+
+<div class="help" id="guide-info">
+    <h2>Quick Guide</h2>
+    <p>1. Enter a document title.</p>
+    <p>2. Add your content.</p>
+    <p>3. Save your document.</p>
+</div>
+
+<div class="help" id="documentation-info">
+    <h2>Documentation</h2>
+    <p>Use the editor to create, modify, and organize documents. Save your work regularly to avoid losing changes.</p>
+</div>
+
+<script>
+    $("#field-help").on("click", function () {
+        $("#field-info").slideToggle();
+    });
+
+    $("#guide").on("click", function () {
+        $("#guide-info").slideToggle();
+    });
+
+    $("#documentation").on("click", function () {
+        $("#documentation-info").slideToggle();
+    });
+</script>
+</body>
+</html>

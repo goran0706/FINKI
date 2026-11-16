@@ -27,7 +27,7 @@ controlled access. Minimize required fields and avoid requesting information tha
 <head>
     <meta charset="UTF-8">
     <title>Account Registration</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <form id="registration">
@@ -73,7 +73,7 @@ and explain what information the application requests.
 <head>
     <meta charset="UTF-8">
     <title>Social Login</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button class="provider" data-provider="Google">Continue with Google</button>
@@ -119,7 +119,7 @@ required security level. Tokens should be single-use, expire appropriately, and 
 <head>
     <meta charset="UTF-8">
     <title>Magic Login Link</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <form id="login">
@@ -172,7 +172,7 @@ verification when legal, security, or operational requirements demand it before 
 <head>
     <meta charset="UTF-8">
     <title>Deferred Verification</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p>You can explore the application before verifying your email.</p>
@@ -221,7 +221,7 @@ such as content platforms, tools, and services with optional persistence.
 <head>
     <meta charset="UTF-8">
     <title>Lazy Registration</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button id="try">Try the feature</button>
@@ -274,7 +274,7 @@ sensitive operations and protect guest data according to the application's secur
 <head>
     <meta charset="UTF-8">
     <title>Guest Access</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button id="guest">Continue as guest</button>
@@ -327,7 +327,7 @@ application.
 <head>
     <meta charset="UTF-8">
     <title>Onboarding Carousel</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div class="slide">
@@ -410,7 +410,7 @@ experience. Keep the message concise and make the next action clear.
 <head>
     <meta charset="UTF-8">
     <title>Welcome Screen</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <section id="welcome">
@@ -456,7 +456,7 @@ preferences. Keep questions relevant and allow users to update their choices lat
 <head>
     <meta charset="UTF-8">
     <title>Personalization Form</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <form id="preferences">
@@ -519,7 +519,7 @@ if they were confirmed.
 <head>
     <meta charset="UTF-8">
     <title>Smart Prefill</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <input id="name" placeholder="Full name">
@@ -562,7 +562,7 @@ synchronizing calendars, or accessing external storage. Request only the permiss
 <head>
     <meta charset="UTF-8">
     <title>Connected Accounts</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p id="status">Google account: Not connected</p>
@@ -610,7 +610,7 @@ formats, validation errors, and the consequences of importing data.
 <head>
     <meta charset="UTF-8">
     <title>Data Import</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <input id="file" type="file" accept=".csv">
@@ -664,7 +664,7 @@ platforms. Enforce role permissions on the server rather than relying on interfa
 <head>
     <meta charset="UTF-8">
     <title>Role-based Invite</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <input id="email" type="email" placeholder="Invitee email">
@@ -718,7 +718,7 @@ or notifications. Request permissions contextually and only when they are needed
 <head>
     <meta charset="UTF-8">
     <title>Permission Priming</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h3>Enable location access</h3>
@@ -777,7 +777,7 @@ effective than reading instructions. Clearly distinguish simulated actions from 
 <head>
     <meta charset="UTF-8">
     <title>Playthrough</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h3>Try the demo</h3>
@@ -824,7 +824,7 @@ tours short and avoid forcing users to repeat them unnecessarily.
 <head>
     <meta charset="UTF-8">
     <title>Guided Tour</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button id="dashboard">Dashboard</button>
@@ -892,7 +892,7 @@ infrequently. Keep each step focused on a specific action and provide a clear co
 <head>
     <meta charset="UTF-8">
     <title>Walkthrough</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h3>Create a project</h3>
@@ -955,7 +955,7 @@ existing interface. Avoid displaying too many coachmarks simultaneously.
 <head>
     <meta charset="UTF-8">
     <title>Coachmarks</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button id="create">Create project</button>
@@ -994,7 +994,7 @@ information is associated with specific locations.
 <head>
     <meta charset="UTF-8">
     <title>Hotspot</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div style="position:relative; width:300px; height:150px; background:#eee;">
@@ -1036,7 +1036,7 @@ improvements. Keep hints brief and distinguish them from error messages or manda
 <head>
     <meta charset="UTF-8">
     <title>Inline Hints</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <label for="title">Project title:</label>
@@ -1080,7 +1080,7 @@ strict sequence.
 <head>
     <meta charset="UTF-8">
     <title>Onboarding Checklist</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h3>Getting started</h3>
@@ -1129,7 +1129,7 @@ important functionality. Avoid repeatedly interrupting users with promotions for
 <head>
     <meta charset="UTF-8">
     <title>Feature Spotlight</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         .highlight {
             outline: 3px solid orange;
@@ -1179,7 +1179,7 @@ created or imported data. Make the suggested action relevant to the user's immed
 <head>
     <meta charset="UTF-8">
     <title>Blank Slate</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div id="empty">
@@ -1223,7 +1223,7 @@ contains.
 <head>
     <meta charset="UTF-8">
     <title>Template Gallery</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div class="template" data-template="Project Plan">
@@ -1272,7 +1272,7 @@ control.
 <head>
     <meta charset="UTF-8">
     <title>Suggested Action</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h3>Recommended next step</h3>
@@ -1310,7 +1310,7 @@ meaningful operations. Do not display success feedback before the operation has 
 <head>
     <meta charset="UTF-8">
     <title>Success State</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button id="submit">Complete operation</button>
@@ -1354,7 +1354,7 @@ engagement.
 <head>
     <meta charset="UTF-8">
     <title>Streak Counter</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p id="streak">Current streak: 0 days</p>
@@ -1406,7 +1406,7 @@ reminders.
 <head>
     <meta charset="UTF-8">
     <title>Reminder Scheduler</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <input id="reminder" type="datetime-local">
@@ -1465,7 +1465,7 @@ prompts.
 <head>
     <meta charset="UTF-8">
     <title>Suggested Prompts</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button class="prompt">Summarize this document</button>
@@ -1515,7 +1515,7 @@ the effect of each control clear and preserve the ability to review or revert ch
 <head>
     <meta charset="UTF-8">
     <title>Refinement Controls</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p id="output">This is an example generated response.</p>
@@ -1576,7 +1576,7 @@ system rather than being generated as decorative references.
 <head>
     <meta charset="UTF-8">
     <title>Source Citations</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p>
@@ -1632,7 +1632,7 @@ controlled feature availability. Enforce restrictions on the server as well as i
 <head>
     <meta charset="UTF-8">
     <title>Feature Gate</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button id="feature">Open advanced reports</button>
@@ -1676,7 +1676,7 @@ disclose pricing, billing frequency, renewal terms, and cancellation conditions.
 <head>
     <meta charset="UTF-8">
     <title>Paywall</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h2>Premium content</h2>
@@ -1727,7 +1727,7 @@ Ensure that the displayed values reflect authoritative usage data.
 <head>
     <meta charset="UTF-8">
     <title>Usage Meter</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p id="usage"></p>
@@ -1772,7 +1772,7 @@ terms clear when the trial begins and avoid misleading countdowns or artificial 
 <head>
     <meta charset="UTF-8">
     <title>Trial Countdown</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p id="countdown"></p>
@@ -1832,7 +1832,7 @@ accessible and transparent, and comply with applicable consumer-protection requi
 <head>
     <meta charset="UTF-8">
     <title>Cancellation Flow</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div id="subscription">

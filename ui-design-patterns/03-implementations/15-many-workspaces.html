@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Many Workspaces</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .workspace {
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .active {
+            background: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<h1>Workspaces</h1>
+
+<div id="workspace-list">
+    <button data-workspace="Development">Development</button>
+    <button data-workspace="Design">Design</button>
+    <button data-workspace="Research">Research</button>
+</div>
+
+<section class="workspace">
+    <h2 id="workspace-name">Development</h2>
+    <p id="workspace-content">Development tasks and technical documentation.</p>
+</section>
+
+<script>
+    const workspaces = {
+        Development: "Development tasks and technical documentation.",
+        Design: "Design files, prototypes, and visual assets.",
+        Research: "Research notes, references, and findings."
+    };
+
+    function switchWorkspace(name) {
+        $("#workspace-name").text(name);
+        $("#workspace-content").text(workspaces[name]);
+
+        $("[data-workspace]").removeClass("active");
+        $(`[data-workspace="${name}"]`).addClass("active");
+    }
+
+    $("#workspace-list").on("click", "[data-workspace]", function () {
+        switchWorkspace($(this).data("workspace"));
+    });
+
+    switchWorkspace("Development");
+</script>
+</body>
+</html>

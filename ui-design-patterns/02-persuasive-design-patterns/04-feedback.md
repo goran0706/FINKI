@@ -77,7 +77,7 @@ decision. Do not use when the timing of the message has no meaningful effect on 
     <div id="message" hidden aria-live="polite"></div>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#situation").on("change", function () {
         const messages = {
@@ -177,7 +177,7 @@ reinforcing and stabilizing effects to avoid uncontrolled feedback.
     <p id="feedback" aria-live="polite">Start reading to track your progress.</p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const goal = 30;
     let minutes = 0;
@@ -286,7 +286,7 @@ personalization that does not improve relevance or that makes unsupported assump
     </section>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const recommendations = {
         development: {
@@ -392,7 +392,7 @@ before deciding when and how to present a prompt.
     <p id="status" aria-live="polite"></p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#showReminder").on("click", function () {
         $("#reminder").prop("hidden", false);
@@ -496,7 +496,7 @@ real-world outcomes.
     <p><small>This simplified simulation assumes no interest, fees, or withdrawals.</small></p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const currency = new Intl.NumberFormat("en-US", {
         style: "currency",
@@ -612,7 +612,7 @@ Combine the fresh-start opportunity with a clear and achievable action rather th
     </div>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#goalForm").on("submit", function (event) {
         event.preventDefault();

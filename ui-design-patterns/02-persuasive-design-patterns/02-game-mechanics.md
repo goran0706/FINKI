@@ -50,7 +50,7 @@ where difficulty can be adapted to individual progress.
 <button id="submit">Submit</button>
 <p id="feedback" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let level = 1;
     let expected;
@@ -128,7 +128,7 @@ where a narrative can make progression more meaningful.
     <button id="continue">Continue story</button>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const chapters = [
         "Chapter 1: You have arrived at the abandoned research station.",
@@ -209,7 +209,7 @@ discovering additional information is part of the intended interaction.
 
 <button id="complete">Complete chapter 1</button>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#complete").on("click", function () {
         $("#chapter2").html(
@@ -277,7 +277,7 @@ accumulated user contributions improve the experience.
 <button id="save">Save note</button>
 <ul id="notes"></ul>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const storageKey = "investment-loop-notes";
 
@@ -359,7 +359,7 @@ recurring activities or scheduled content.
 </div>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     function getWeekNumber(date) {
         const firstDay = new Date(date.getFullYear(), 0, 1);
@@ -439,7 +439,7 @@ repeatedly perform similar activities.
     <button id="refresh">Show another activity</button>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const activities = [
         ["Vocabulary challenge", "Learn five new words today."],
@@ -508,7 +508,7 @@ progress can be divided into stages.
 <br><br>
 <button id="earn">Earn 25 points</button>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let points = 0;
     let level = 1;
@@ -572,7 +572,7 @@ systems where users benefit from tracking their own behavior.
 <button id="reset">Reset</button>
 <ul id="history"></ul>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const key = "study-session-history";
     let history = JSON.parse(localStorage.getItem(key) || "[]");
@@ -656,7 +656,7 @@ rewards is appropriate. Avoid using unpredictable rewards to encourage harmful o
 <button id="claim">Claim reward</button>
 <div class="reward" id="result" aria-live="polite"></div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const rewards = [
         "5 bonus points",
@@ -716,7 +716,7 @@ experiences where predictable incentives support participation.
 <button id="complete">Complete lesson</button>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let completed = false;
 
@@ -775,7 +775,7 @@ need to learn complex actions incrementally.
 <button id="submit">Submit</button>
 <p id="feedback" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     const stages = [
         {text: "hi", description: "Stage 1: Type a short greeting."},
@@ -867,7 +867,7 @@ experiences where users work toward a defined goal.
 <button id="earn">Earn one point</button>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let points = 7;
 
@@ -940,7 +940,7 @@ where different participation levels provide legitimate additional benefits.
     <button id="upgrade">Reach premium membership</button>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#upgrade").on("click", function () {
         $("#privilege").text(
@@ -1008,7 +1008,7 @@ progressive feature availability.
 </div>
 <button id="complete">Complete introduction</button>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#complete").on("click", function () {
         $("#advanced").html(
@@ -1074,7 +1074,7 @@ small positive surprise can improve the experience.
     <p>You also reached your daily productivity milestone.</p>
 </div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#finish").on("click", function () {
         $("#surprise").slideDown();
@@ -1131,7 +1131,7 @@ users can reach recognizable milestones.
 <button id="complete">Complete a task</button>
 <div id="achievements"></div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let completed = 0;
     const earned = new Set();
@@ -1208,7 +1208,7 @@ positive reinforcement can support learning or continued participation.
 <button id="complete">Complete exercise</button>
 <div id="feedback" aria-live="polite"></div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#complete").on("click", function () {
         $("#feedback")
@@ -1262,7 +1262,7 @@ participation depends on a specific time.
 <button id="remind">Set a reminder</button>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     $("#remind").on("click", function () {
         const tomorrow = new Date();
@@ -1338,7 +1338,7 @@ involving extended sessions. Avoid mechanics that intentionally undermine users'
 </div>
 <p id="result" aria-live="polite"></p>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 <script>
     let session = 1;
     const total = 3;

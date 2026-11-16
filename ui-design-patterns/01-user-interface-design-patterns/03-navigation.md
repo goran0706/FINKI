@@ -28,7 +28,7 @@ sections that require a deeper hierarchy.
 <head>
     <meta charset="UTF-8">
     <title>Navigation Tabs</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         .tab.active {
             background: #ddd;
@@ -92,7 +92,7 @@ refresh.
 <head>
     <meta charset="UTF-8">
     <title>Module Tabs</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div id="tabs">
@@ -144,7 +144,7 @@ architecture is flat or the user's location is already obvious.
 <head>
     <meta charset="UTF-8">
     <title>Breadcrumbs</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <nav aria-label="Breadcrumb">
@@ -191,7 +191,7 @@ without a clear organizational purpose.
 <head>
     <meta charset="UTF-8">
     <title>Fat Footer</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <main>
@@ -252,7 +252,7 @@ accessibility and support closing with the Escape key when appropriate.
 <head>
     <meta charset="UTF-8">
     <title>Modal</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         #overlay {
             display: none;
@@ -327,7 +327,7 @@ updates. Keep messages concise, avoid unnecessary interruptions, and provide acc
 <head>
     <meta charset="UTF-8">
     <title>Notifications</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button id="notify">Show notification</button>
@@ -371,7 +371,7 @@ compact interface element. Avoid placing essential navigation exclusively in an 
 <head>
     <meta charset="UTF-8">
     <title>Shortcut Dropdown</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button id="toggle">Quick links ▼</button>
@@ -423,7 +423,7 @@ location and behavior consistent throughout the interface.
 <head>
     <meta charset="UTF-8">
     <title>Home Link</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <nav>
@@ -473,7 +473,7 @@ because it can be difficult to use on touch devices.
 <head>
     <meta charset="UTF-8">
     <title>Vertical Dropdown Menu</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <nav>
@@ -522,7 +522,7 @@ need to compare or access many sections simultaneously.
 <head>
     <meta charset="UTF-8">
     <title>Accordion Menu</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <nav>
@@ -579,7 +579,7 @@ than relying only on hover.
 <head>
     <meta charset="UTF-8">
     <title>Horizontal Dropdown Menu</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <nav>
@@ -637,7 +637,7 @@ when switching.
 <head>
     <meta charset="UTF-8">
     <title>Adaptable View</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         .grid {
             display: flex;
@@ -697,7 +697,7 @@ large.
 <head>
     <meta charset="UTF-8">
     <title>Article List</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <ul id="articles">
@@ -744,7 +744,7 @@ can belong to multiple topics. Keep tag names consistent and avoid creating exce
 <head>
     <meta charset="UTF-8">
     <title>Tagging</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <button class="tag" data-tag="Java">Java</button>
@@ -793,7 +793,7 @@ continuous browsing is more appropriate.
 <head>
     <meta charset="UTF-8">
     <title>Pagination</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <ul id="items"></ul>
@@ -869,7 +869,7 @@ unnecessary fragmentation.
 <head>
     <meta charset="UTF-8">
     <title>Categorization</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <select id="category">
@@ -922,7 +922,7 @@ Keep card content focused and ensure that interactive areas and actions are clea
 <head>
     <meta charset="UTF-8">
     <title>Cards</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div class="card">
@@ -971,7 +971,7 @@ accessible navigation controls.
 <head>
     <meta charset="UTF-8">
     <title>Carousel</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <div id="carousel">
@@ -1028,7 +1028,7 @@ actions behind unnecessary interactions.
 <head>
     <meta charset="UTF-8">
     <title>Progressive Disclosure</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h3>Basic settings</h3>
@@ -1089,7 +1089,7 @@ items. Provide an accessible alternative and consider performance when the colle
 <head>
     <meta charset="UTF-8">
     <title>Continuous Scrolling</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <ul id="items"></ul>
@@ -1151,7 +1151,7 @@ relationship.
 <head>
     <meta charset="UTF-8">
     <title>Tag Cloud</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
     <style>
         .tag {
             margin: 5px;
@@ -1211,7 +1211,7 @@ Make dates and event details clear, support relevant time zones, and provide an 
 <head>
     <meta charset="UTF-8">
     <title>Event Calendar</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h3>November 2026</h3>
@@ -1280,7 +1280,7 @@ policies when relevant.
 <head>
     <meta charset="UTF-8">
     <title>Archive</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <h3>Active items</h3>
@@ -1330,7 +1330,7 @@ sufficient image quality for recognition and provide meaningful alternative text
 <head>
     <meta charset="UTF-8">
     <title>Thumbnail</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <img class="thumbnail"
@@ -1380,7 +1380,7 @@ state easy to change.
 <head>
     <meta charset="UTF-8">
     <title>Favorites</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <ul>
@@ -1443,7 +1443,7 @@ action during ordinary scrolling.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pull to Refresh</title>
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
 </head>
 <body>
 <p id="status">Pull down to refresh.</p>

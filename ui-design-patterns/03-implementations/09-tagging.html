@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Tagging</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 6px 10px;
+            margin: 4px;
+            background: #eee;
+            border-radius: 15px;
+            cursor: pointer;
+        }
+
+        .tag.active {
+            background: #333;
+            color: white;
+        }
+
+        .item {
+            padding: 15px;
+            border: 1px solid #ddd;
+            margin: 10px 0;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+<h1>Articles</h1>
+<div id="tags"></div>
+<div id="articles"></div>
+
+<script>
+    const articles = [
+        {title: "Web Security Basics", tags: ["Security", "Web Development"]},
+        {title: "Building REST APIs", tags: ["Web Development", "Backend"]},
+        {title: "Authentication Methods", tags: ["Security", "Backend"]}
+    ];
+
+    let selectedTag = null;
+
+    function render() {
+        $("#articles").empty();
+
+        articles
+            .filter(article => !selectedTag || article.tags.includes(selectedTag))
+            .forEach(article => {
+                const item = $("<article>", {class: "item"});
+                $("<h3>").text(article.title).appendTo(item);
+                $("<p>").text(article.tags.join(", ")).appendTo(item);
+                $("#articles").append(item);
+            });
+
+        $(".tag").removeClass("active");
+        $("[data-tag]").filter(function () {
+            return $(this).data("tag") === selectedTag;
+        }).addClass("active");
+    }
+
+    const tags = [...new Set(articles.flatMap(article => article.tags))];
+
+    tags.forEach(tag => {
+        $("<button>", {class: "tag", text: tag})
+            .attr("data-tag", tag)
+            .appendTo("#tags");
+    });
+
+    $("#tags").on("click", "[data-tag]", function () {
+        selectedTag = selectedTag === $(this).data("tag") ? null : $(this).data("tag");
+        render();
+    });
+
+    render();
+</script>
+</body>
+</html>
