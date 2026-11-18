@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Modal Dialog</title>
+
+    <link href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+
+</head>
+<body>
+<h2>User Information</h2>
+<button id="getData">Get Data</button>
+<div id="data"></div>
+<div id="dialog" title="Enter User Data">
+    <form>
+        <div>
+            <label for="name">Name:</label>
+            <input id="name" type="text">
+        </div>
+        <br>
+        <div>
+            <label for="surname">Surname:</label>
+            <input id="surname" type="text">
+        </div>
+    </form>
+</div>
+
+<script>
+    $(document).ready(function () {
+
+        $("#dialog").dialog({
+            autoOpen: false,
+            modal: true,
+            buttons: {
+                Proceed: function () {
+                    let name = $("#name").val().trim();
+                    let surname = $("#surname").val().trim();
+
+                    if (name === "" || surname === "") {
+                        alert("Name and surname are required!");
+                        return;
+                    }
+
+                    $("#data").text(name + " " + surname);
+                    $(this).dialog("close");
+                }
+            }
+        });
+
+        $("#getData").click(function () {
+            $("#dialog").dialog("open");
+        });
+
+    });
+</script>
+</body>
+</html>

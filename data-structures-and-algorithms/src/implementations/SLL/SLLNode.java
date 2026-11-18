@@ -1,4 +1,4 @@
-package impl.SLL;
+package implementations.SLL;
 
 /**
  * Represents a node in a singly linked list.

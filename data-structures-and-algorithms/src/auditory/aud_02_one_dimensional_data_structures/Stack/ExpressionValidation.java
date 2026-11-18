@@ -1,7 +1,7 @@
-package aud.aud_02_one_dimensional_data_structures.Stack;
+package auditory.aud_02_one_dimensional_data_structures.Stack;
 
-import impl.Stack.LinkedStack;
-import impl.Stack.Stack;
+import implementations.Stack.LinkedStack;
+import implementations.Stack.Stack;
 
 import java.util.Scanner;
 

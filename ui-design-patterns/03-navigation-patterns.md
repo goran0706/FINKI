@@ -150,17 +150,6 @@ devices where touch is the primary input method.
 - **Pull to Refresh:** Allows users to refresh the currently displayed content by dragging the content area downward and
   releasing it. The gesture initiates a request for updated information without requiring a separate refresh button.
 
-## Navigation Design Considerations
-
-Navigation patterns should be selected according to the information hierarchy, the number and relationship of available
-destinations, the user's tasks, and the device being used. They can be combined when they serve complementary purposes.
-For example, navigation tabs can provide access to major sections, breadcrumbs can communicate the user's position
-within a deeper hierarchy, and pagination can support navigation through large collections of content.
-
-A well-designed navigation system makes the structure of an application understandable, keeps frequently used
-destinations accessible, and provides predictable ways to move between sections. Its effectiveness depends on balancing
-visibility, simplicity, consistency, and flexibility while minimizing unnecessary navigation effort.
-
 ## 1. Clear Entry Points
 
 **Context:** Clear Entry Points provide a small number of clearly defined and visually prominent paths to

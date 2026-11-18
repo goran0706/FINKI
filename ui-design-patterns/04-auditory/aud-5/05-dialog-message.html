@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>jQuery UI Dialog - Modal message</title>
+
+    <link href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+
+    <script>
+        $(function () {
+            $("#dialog-message").dialog({
+                autoOpen: false,
+                modal: true,
+                buttons: {
+                    Ok: function () {
+                        $(this).dialog("close");
+                    }
+                }
+            });
+
+            $("#opener").on("click", function () {
+                $("#dialog-message").dialog("open");
+            });
+        });
+    </script>
+</head>
+<body>
+
+<div id="dialog-message" title="Download complete">
+    <p>
+            <span class="ui-icon ui-icon-circle-check"
+                  style="float:left; margin:0 7px 50px 0;"></span>
+        Your files have downloaded successfully into the My Downloads folder.
+    </p>
+
+    <p>
+        Currently using <b>36% of your storage space</b>.
+    </p>
+</div>
+
+<button id="opener">Show message</button>
+
+</body>
+</html>

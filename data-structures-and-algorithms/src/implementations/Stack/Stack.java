@@ -1,4 +1,4 @@
-package impl.Stack;
+package implementations.Stack;
 
 /**
  * Defines the Stack abstract data type (ADT).

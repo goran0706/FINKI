@@ -1,4 +1,4 @@
-package impl.DLL;
+package implementations.DLL;
 
 /**
  * Represents a node in a doubly linked list.

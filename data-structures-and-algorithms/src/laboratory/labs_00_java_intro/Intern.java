@@ -1,4 +1,4 @@
-package labs.labs_00_java_intro;
+package laboratory.labs_00_java_intro;
 
 // is-a relationship
 public class Intern extends Employee {

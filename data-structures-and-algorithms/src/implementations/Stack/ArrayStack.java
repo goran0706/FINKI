@@ -1,4 +1,4 @@
-package impl.Stack;
+package implementations.Stack;
 
 import java.util.NoSuchElementException;
 

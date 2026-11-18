@@ -1,7 +1,7 @@
-package labs.labs_02_lists;
+package laboratory.labs_02_lists;
 
-import impl.DLL.DLL;
-import impl.DLL.DLLNode;
+import implementations.DLL.DLL;
+import implementations.DLL.DLLNode;
 
 import java.util.Scanner;
 

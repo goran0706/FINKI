@@ -1,4 +1,4 @@
-package aud.aud_04_algorithms_and_sorting.Algorithms;
+package auditory.aud_04_algorithms_and_sorting.Algorithms;
 
 // ========================================
 // Алчни алгоритми

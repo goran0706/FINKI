@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Display Social Media Icons</title>
+
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+
+        .social {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 8px;
+        }
+
+        .social li {
+            width: 40px;
+            height: 40px;
+            overflow: hidden;
+            border-radius: 5px;
+            transition: width 0.3s ease;
+        }
+
+        .social li:hover {
+            width: 130px;
+        }
+
+        .social a {
+            display: flex;
+            align-items: center;
+            width: 130px;
+            height: 40px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .social strong {
+            padding-left: 10px;
+            white-space: nowrap;
+        }
+
+        .delicious {
+            background: #3274d1;
+        }
+
+        .digg {
+            background: #2169a8;
+        }
+
+        .facebook {
+            background: #3b5998;
+        }
+
+        .flickr {
+            background: #ff0084;
+        }
+
+        .linkedin {
+            background: #0077b5;
+        }
+
+        .reddit {
+            background: #ff4500;
+        }
+
+        .rss {
+            background: #f26522;
+        }
+
+        .twitter {
+            background: #1da1f2;
+        }
+    </style>
+
+    <script>
+        $(document).ready(function () {
+            $(".social li").hover(
+                function () {
+                    $(this).stop().animate({
+                        width: "130px"
+                    }, 300);
+                },
+                function () {
+                    $(this).stop().animate({
+                        width: "40px"
+                    }, 300);
+                }
+            );
+        });
+    </script>
+</head>
+
+<body>
+
+<div>
+    <ul class="social" id="jquery">
+
+        <li class="delicious">
+            <a href="https://www.delicious.com/">
+                <strong>Delicious</strong>
+            </a>
+        </li>
+
+        <li class="digg">
+            <a href="https://digg.com/">
+                <strong>Digg</strong>
+            </a>
+        </li>
+
+        <li class="facebook">
+            <a href="https://www.facebook.com/">
+                <strong>Facebook</strong>
+            </a>
+        </li>
+
+        <li class="flickr">
+            <a href="https://www.flickr.com/">
+                <strong>Flickr</strong>
+            </a>
+        </li>
+
+        <li class="linkedin">
+            <a href="https://www.linkedin.com/">
+                <strong>LinkedIn</strong>
+            </a>
+        </li>
+
+        <li class="reddit">
+            <a href="https://www.reddit.com/">
+                <strong>Reddit</strong>
+            </a>
+        </li>
+
+        <li class="rss">
+            <a href="https://feeds.feedburner.com/marcofolio">
+                <strong>RSS</strong>
+            </a>
+        </li>
+
+        <li class="twitter">
+            <a href="https://twitter.com/">
+                <strong>Twitter</strong>
+            </a>
+        </li>
+
+    </ul>
+</div>
+
+</body>
+</html>

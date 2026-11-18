@@ -1,4 +1,4 @@
-package labs.labs_04_algorithm_design_techniques;
+package laboratory.labs_04_algorithm_design_techniques;
 
 import java.util.ArrayList;
 import java.util.List;

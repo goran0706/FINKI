@@ -1,9 +1,9 @@
-package labs.labs_03_one_dimensional_data_structures;
+package laboratory.labs_03_one_dimensional_data_structures;
 
-import impl.Queue.ArrayQueue;
-import impl.Queue.Queue;
-import impl.Stack.ArrayStack;
-import impl.Stack.Stack;
+import implementations.Queue.ArrayQueue;
+import implementations.Queue.Queue;
+import implementations.Stack.ArrayStack;
+import implementations.Stack.Stack;
 
 import java.util.Scanner;
 
@@ -77,6 +77,7 @@ Example:
         Process-B 1
         Process-A 3
 */
+
 public class ExeLabs {
     static void main() {
         Scanner sc = new Scanner(System.in);

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Hover Effects</title>
+
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        /* Buttons */
+        .button {
+            padding: 10px 18px;
+            border: 1px solid #245a91;
+            border-radius: 5px;
+            background-color: #3478b9;
+            color: white;
+            cursor: pointer;
+        }
+
+        .button-hover {
+            background-color: #1d456d;
+            border-color: #102f4c;
+        }
+
+        /* Links */
+        .link {
+            color: #1769aa;
+            text-decoration: none;
+        }
+
+        .link-hover {
+            color: #c0392b;
+            text-decoration: underline;
+        }
+
+        /* List items */
+        .item {
+            width: 220px;
+            padding: 8px;
+            margin: 4px 0;
+            background-color: #eeeeee;
+            cursor: pointer;
+        }
+
+        .item-hover {
+            background-color: #cfe8ff;
+            padding-left: 16px;
+        }
+
+        /* Menu */
+        .menu {
+            display: flex;
+            gap: 5px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .menu li {
+            padding: 10px 16px;
+            background-color: #444;
+            color: white;
+            cursor: pointer;
+        }
+
+        .menu-hover {
+            background-color: #16835d;
+        }
+
+        /* Image */
+        .image {
+            width: 180px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #777;
+            border-radius: 6px;
+            background-color: #dceeff;
+            color: #245a91;
+            font-weight: bold;
+        }
+
+        .image-hover {
+            background-color: #245a91;
+            color: white;
+            border-color: #102f4c;
+        }
+    </style>
+</head>
+<body>
+
+<h1>jQuery Hover Effects</h1>
+
+<section>
+    <h2>1. Hover на копче</h2>
+    <button class="button">Hover над мене</button>
+</section>
+
+<section>
+    <h2>2. Hover на линк</h2>
+    <a class="link" href="#">Hover над овој линк</a>
+</section>
+
+<section>
+    <h2>3. Hover на елементи од листа</h2>
+    <ul>
+        <li class="item">Прв елемент</li>
+        <li class="item">Втор елемент</li>
+        <li class="item">Трет елемент</li>
+    </ul>
+</section>
+
+<section>
+    <h2>4. Hover на мени</h2>
+    <ul class="menu">
+        <li>Почетна</li>
+        <li>За нас</li>
+        <li>Услуги</li>
+        <li>Контакт</li>
+    </ul>
+</section>
+
+<section>
+    <h2>5. Hover на слика/елемент</h2>
+    <div class="image">Нормална состојба</div>
+</section>
+
+<script>
+    // 1. Копче
+    $(".button").hover(
+        function () {
+            $(this).addClass("button-hover");
+        },
+        function () {
+            $(this).removeClass("button-hover");
+        }
+    );
+
+    // 2. Линк
+    $(".link").hover(
+        function () {
+            $(this).addClass("link-hover");
+        },
+        function () {
+            $(this).removeClass("link-hover");
+        }
+    );
+
+    // 3. Елементи од листа
+    $(".item").hover(
+        function () {
+            $(this).addClass("item-hover");
+        },
+        function () {
+            $(this).removeClass("item-hover");
+        }
+    );
+
+    // 4. Мени
+    $(".menu li").hover(
+        function () {
+            $(this).addClass("menu-hover");
+        },
+        function () {
+            $(this).removeClass("menu-hover");
+        }
+    );
+
+    // 5. Слика/елемент
+    $(".image").hover(
+        function () {
+            $(this).addClass("image-hover");
+            $(this).text("Hover состојба");
+        },
+        function () {
+            $(this).removeClass("image-hover");
+            $(this).text("Нормална состојба");
+        }
+    );
+</script>
+
+</body>
+</html>

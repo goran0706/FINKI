@@ -1,6 +1,6 @@
-package impl.Stack;
+package implementations.Stack;
 
-import impl.SLL.SLLNode;
+import implementations.SLL.SLLNode;
 
 import java.util.NoSuchElementException;
 

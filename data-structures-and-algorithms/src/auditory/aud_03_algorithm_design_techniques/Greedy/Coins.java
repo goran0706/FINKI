@@ -1,4 +1,6 @@
-package aud.aud_03_algorithm_design_techniques.Greedy;
+package auditory.aud_03_algorithm_design_techniques.Greedy;
+
+import java.util.Scanner;
 
 // ========================================
 // Алчни алгоритми
@@ -8,8 +10,6 @@ package aud.aud_03_algorithm_design_techniques.Greedy;
 // Дадени се парички со одредена вредност (постојат парички од 50, 10, 5, 2 и 1 денар),
 // и притоа бројот на парички од секоја вредност е неограничен.
 // За дадена сума да се определи најмалиот број на парички кои се потребни да се формира таа сума.
-
-import java.util.Scanner;
 
 public class Coins {
 

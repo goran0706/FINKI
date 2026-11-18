@@ -1,4 +1,4 @@
-package labs.labs_01_java_intro;
+package laboratory.labs_01_java_intro;
 
 import java.text.DecimalFormat;
 import java.util.Scanner;
@@ -99,11 +99,10 @@ Top food expires in D days, if Fridge is not empty
 Top electronics warranty: W months, if Tech is not empty
 
 Items 4 and 5 are obtained directly from mostExpensive(), without casting.
-
 */
 
 public class Main {
-    public static void main(String[] args) {
+    static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         DecimalFormat formatter = new DecimalFormat("0.00");
 

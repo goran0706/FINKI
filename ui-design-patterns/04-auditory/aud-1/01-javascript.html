@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>JavaScript DOM Exercises</title>
+    <style>
+        .start {
+            color: yellow;
+            background: navy;
+        }
+
+        .end {
+            color: green;
+            background: #ff00ff;
+        }
+
+        .canvas {
+            border: 1px solid black;
+            width: 300px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+
+<form name="highlight">
+    <input type="button" value="Pass Your Mouse Over Me">
+    <input type="button" value="Pass Your Mouse Over Me Too">
+</form>
+
+<section>
+    <div class="canvas"></div>
+    <p id="coords"></p>
+</section>
+
+<section>
+    <h2 id="animated-text">Animated Text</h2>
+</section>
+
+<section>
+    <h2>Table of Factorials</h2>
+    <ul id="factorials-list"></ul>
+</section>
+
+<section>
+    <button id="button-time">The time is?</button>
+    <p id="time">JavaScript can change the HTML content</p>
+</section>
+
+<section>
+    <button id="button-change">Change the paragraph</button>
+    <p id="paragraph-placeholder">JavaScript can change the HTML content</p>
+</section>
+
+<section>
+    <button id="button-restyle">Change the style</button>
+    <p id="style-placeholder">JavaScript can change the style of an HTML element.</p>
+</section>
+
+<section>
+    <form id="number-submit-form">
+        <label for="number-input">
+            Please input a number between 1 and 10:
+        </label>
+        <!-- use min="1" max="10" -->
+        <input id="number-input" name="number-input" required step="1" type="number">
+        <button type="submit">Submit</button>
+        <p id="number-feedback"></p>
+    </form>
+</section>
+
+<script>
+    // -------------- Button Hover --------------
+
+    const form = document.querySelector('form[name="highlight"]');
+
+    form.addEventListener('mouseover', (e) => {
+        if (e.target.tagName === 'INPUT') {
+            e.target.classList.add('start');
+            e.target.classList.remove('end');
+        }
+    });
+
+    form.addEventListener('mouseout', (e) => {
+        if (e.target.tagName === 'INPUT') {
+            e.target.classList.add('end');
+            e.target.classList.remove('start');
+        }
+    });
+
+
+    // -------------- Mouse Position - Coordinates --------------
+
+    const canvas = document.querySelector('.canvas');
+    const coords = document.querySelector('#coords');
+
+    canvas.addEventListener('mousemove', (e) => {
+        coords.textContent = `Coordinates: ${e.offsetX}, ${e.offsetY}`;
+    });
+
+    // Mouse positions:
+    // e.clientX – mouse position on the horizontal (X) axis.
+    // e.clientY – mouse position on the vertical (Y) axis.
+    // Other useful ones:
+    // e.pageX / e.pageY – coordinates relative to the entire page.
+    // e.screenX / e.screenY – coordinates relative to the screen.
+    // e.offsetX / e.offsetY – coordinates relative to the event target element.
+
+    // -------------- Simple Animation --------------
+
+    const animatedText = document.querySelector('#animated-text');
+    animatedText.style.position = 'absolute';
+
+    function animate(from, to, duration) {
+        if (from < to) {
+            animatedText.style.left = `${from}px`;
+
+            setTimeout(() => {
+                animate(Math.min(from * 1.5 + 1, to), to, duration);
+            }, duration);
+        } else {
+            animatedText.style.left = `${to}px`;
+            animatedText.style.visibility = 'hidden';
+        }
+    }
+
+    animate(0, 400, 50);
+
+
+    // -------------- Factorials --------------
+
+    const factorialList = document.querySelector('#factorials-list');
+
+    function renderFactorials(n) {
+        for (let i = 0; i <= n; i++) {
+            const li = document.createElement('li');
+            li.textContent = `${i}! = ${factorial(i)}`;
+            factorialList.append(li);
+        }
+    }
+
+    function factorial(n) {
+        if (n === 0 || n === 1) return 1;
+
+        return n * factorial(n - 1);
+    }
+
+    renderFactorials(10);
+
+
+    // -------------- Time and Date --------------
+
+    const timeBtn = document.querySelector('#button-time');
+    const time = document.querySelector('#time');
+
+    timeBtn.addEventListener('click', () => {
+        time.textContent = new Date().toLocaleString();
+    });
+
+
+    // -------------- Change Element Content --------------
+
+    const paragraphPlaceholder = document.querySelector('#paragraph-placeholder');
+    const changeParagraphBtn = document.querySelector('#button-change');
+
+    changeParagraphBtn.addEventListener('click', () => {
+        changeHandler('New Content');
+    });
+
+    function changeHandler(value, type = 'textContent') {
+        paragraphPlaceholder[type] = value;
+    }
+
+
+    // -------------- Change Element Style --------------
+
+    const stylePlaceholder = document.querySelector('#style-placeholder');
+    const restyleBtn = document.querySelector('#button-restyle');
+
+    restyleBtn.addEventListener('click', () => {
+        stylePlaceholder.style.color = 'red';
+    });
+
+
+    // -------------- Input Validation --------------
+
+    const numberSubmitForm = document.querySelector('#number-submit-form');
+    const numberFeedback = document.querySelector('#number-feedback');
+
+    numberSubmitForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(numberSubmitForm);
+        const number = Number(formData.get('number-input'));
+
+        if (Number.isInteger(number) && number >= 1 && number <= 10) {
+            numberFeedback.style.color = 'green';
+            numberFeedback.textContent = 'Entered: ' + number;
+        } else {
+            numberFeedback.style.color = 'red';
+            numberFeedback.textContent = 'Invalid number';
+        }
+    });
+</script>
+</body>
+</html>
+
+

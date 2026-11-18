@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Custom jQuery Plugin</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+</head>
+<body>
+
+<div id="plugin">
+    <h2>Custom Plugin</h2>
+    <p>This element will disappear.</p>
+</div>
+
+<button id="activate">Activate Plugin</button>
+
+<script>
+    (function ($) {
+        $.fn.myPlugin = function () {
+            return this.fadeOut('normal');
+        };
+    })(jQuery);
+
+    $(document).ready(function () {
+        $('#activate').click(function () {
+            $('#plugin').myPlugin();
+        });
+    });
+</script>
+
+</body>
+</html>

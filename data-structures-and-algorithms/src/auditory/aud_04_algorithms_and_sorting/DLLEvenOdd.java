@@ -1,7 +1,7 @@
-package aud.aud_04_algorithms_and_sorting;
+package auditory.aud_04_algorithms_and_sorting;
 
-import impl.DLL.DLL;
-import impl.DLL.DLLNode;
+import implementations.DLL.DLL;
+import implementations.DLL.DLLNode;
 
 import java.util.Scanner;
 

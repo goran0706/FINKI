@@ -1,8 +1,7 @@
-package labs.labs_00_java_intro;
+package laboratory.labs_00_java_intro;
 
 // is-a relationship
 public class TeamLead extends Developer {
-    private final int RATE = 1000;
     private int teamSize;
 
     public TeamLead(String id, String name, double baseSalary, int overtimeHours, int teamSize) {
@@ -20,6 +19,7 @@ public class TeamLead extends Developer {
 
     @Override
     public double calculateSalary() {
+        int RATE = 1000;
         double totalSalary = super.calculateSalary() + (teamSize * RATE);
 
         if (teamSize >= 5) {

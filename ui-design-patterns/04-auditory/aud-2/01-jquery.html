@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" type='text/javascript'></script>
+    <style>
+        .red {
+            background-color: red;
+        }
+
+        .blue {
+            color: blue;
+        }
+
+        .green {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<button id="btn-dom-ready">DOM is ready</button>
+
+<ol id="ordered-list">
+    <li>First element</li>
+    <li>Second element</li>
+    <li>Third element</li>
+</ol>
+<ol id="ordered-list2">
+    <li>First element, second list</li>
+    <li>Second element, second list</li>
+    <li>Third element, second list</li>
+    <li>Li with child ul
+        <ul>
+            <li>Child One</li>
+            <li>child two</li>
+        </ul>
+    </li>
+</ol>
+
+<script>
+    $(document).ready(function () {
+        // do stuff when DOM is ready
+        $('#btn-dom-ready').click(function () {
+            alert('DOM is ready!');
+        })
+
+        // $("#ordered-list").addClass("red");
+
+        // $("#ordered-list > li").addClass("blue");
+
+        $("#ordered-list li:last").hover(function () {
+            $(this).addClass("green");
+        }, function () {
+            $(this).removeClass("green");
+        });
+
+        $("#ordered-list").find("li").each(function (i) {
+            $(this).append(" No " + i);
+        });
+
+        $("li").not(":has(ul)").css("border", "1px solid black");
+    })
+</script>
+</body>
+</html>

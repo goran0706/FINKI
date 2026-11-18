@@ -1,4 +1,7 @@
-package aud.aud_04_algorithms_and_sorting.Algorithms;
+package auditory.aud_04_algorithms_and_sorting.Algorithms;
+
+import java.util.ArrayList;
+import java.util.List;
 
 // ========================================
 // Алчни алгоритми
@@ -8,9 +11,6 @@ package aud.aud_04_algorithms_and_sorting.Algorithms;
 // Дадени се N затворени интервали.
 // Да се најдат сите интервали кои се преклопуваат и да се спојат.
 // На крај излезот да содржи само дисјунктни интервали.
-
-import java.util.ArrayList;
-import java.util.List;
 
 public class Intervals {
 

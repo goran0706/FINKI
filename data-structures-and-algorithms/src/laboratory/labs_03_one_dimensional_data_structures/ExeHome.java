@@ -1,6 +1,6 @@
-package labs.labs_03_one_dimensional_data_structures;
+package laboratory.labs_03_one_dimensional_data_structures;
 
-import impl.Queue.ArrayQueue;
+import implementations.Queue.ArrayQueue;
 
 import java.util.Scanner;
 

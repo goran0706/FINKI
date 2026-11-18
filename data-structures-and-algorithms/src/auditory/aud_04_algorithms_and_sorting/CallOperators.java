@@ -1,7 +1,7 @@
-package aud.aud_04_algorithms_and_sorting;
+package auditory.aud_04_algorithms_and_sorting;
 
-import impl.Queue.LinkedQueue;
-import impl.Queue.Queue;
+import implementations.Queue.LinkedQueue;
+import implementations.Queue.Queue;
 
 import java.util.Scanner;
 

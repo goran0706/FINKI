@@ -1,4 +1,8 @@
-package labs.labs_04_algorithm_design_techniques;
+package laboratory.labs_04_algorithm_design_techniques;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
 
 /*
 Дадени се N задачи кои треба да се извршат една по една (секвенцијално).
@@ -169,14 +173,9 @@ Input 	Result
 1 2 3
 */
 
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Scanner;
-
 public class ExeLabs {
     static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-
         List<Task> tasks = new ArrayList<>();
 
         int n = scanner.nextInt();

@@ -1,4 +1,4 @@
-package aud.aud_02_one_dimensional_data_structures.Queue;
+package auditory.aud_02_one_dimensional_data_structures.Queue;
 
 // Задача 3)
 // Студентската служба на факултет работи со студенти од 09:00 до 12:00.
@@ -10,8 +10,8 @@ package aud.aud_02_one_dimensional_data_structures.Queue;
 // Да се одреди колку работно време (во минути) е потребно на студентската служба за да ги опслужи студентите
 // кои не биле опслужени за тој ден.
 
-import impl.Queue.ArrayQueue;
-import impl.Queue.Queue;
+import implementations.Queue.ArrayQueue;
+import implementations.Queue.Queue;
 
 import java.util.Scanner;
 

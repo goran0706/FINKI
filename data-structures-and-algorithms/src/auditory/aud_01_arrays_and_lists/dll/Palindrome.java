@@ -1,8 +1,7 @@
-package aud.aud_01_arrays_and_lists.dll;
+package auditory.aud_01_arrays_and_lists.dll;
 
-
-import impl.DLL.DLL;
-import impl.DLL.DLLNode;
+import implementations.DLL.DLL;
+import implementations.DLL.DLLNode;
 
 public class Palindrome {
     // Дадена е двоjно поврзана листа со N jазли каде секоj jазел содржи по еден броj.

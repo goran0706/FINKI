@@ -1,4 +1,4 @@
-package labs.labs_01_java_intro;
+package laboratory.labs_01_java_intro;
 
 import java.text.DecimalFormat;
 import java.util.ArrayList;

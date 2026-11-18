@@ -1,4 +1,4 @@
-package AV4.Sort;
+package auditory.aud_04_algorithms_and_sorting.Sort;
 
 import java.util.Arrays;
 

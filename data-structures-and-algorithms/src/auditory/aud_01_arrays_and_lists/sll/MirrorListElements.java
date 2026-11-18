@@ -1,6 +1,6 @@
-package aud.aud_01_arrays_and_lists.sll;
+package auditory.aud_01_arrays_and_lists.sll;
 
-import impl.SLL.SLL;
+import implementations.SLL.SLL;
 
 public class MirrorListElements {
     // Да се напише функција што ги превртува сите врски во еднострано поврзана листа.

@@ -1,4 +1,4 @@
-package aud.aud_03_algorithm_design_techniques.BruteForce;
+package auditory.aud_03_algorithm_design_techniques.BruteForce;
 
 // ========================================
 // Техника на груба сила (brute force)
@@ -10,7 +10,6 @@ package aud.aud_03_algorithm_design_techniques.BruteForce;
 // Две кралици се напаѓаат ако се наоѓаат во ист ред, колона или дијагонала.
 
 public class ChessStrategy {
-
     static void main(String[] args) {
         int size = 8;
         int count = 0;

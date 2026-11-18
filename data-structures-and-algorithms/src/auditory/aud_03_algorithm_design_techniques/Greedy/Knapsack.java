@@ -1,9 +1,4 @@
-package aud.aud_03_algorithm_design_techniques.Greedy;
-
-import java.util.ArrayList;
-import java.util.Comparator;
-import java.util.List;
-
+package auditory.aud_03_algorithm_design_techniques.Greedy;
 // ========================================
 // Алчни алгоритми
 // ========================================
@@ -20,6 +15,10 @@ import java.util.List;
 // 2. 0-1 Knapsack:
 //    Предметите не може да се делат.
 //    Се користи Dynamic Programming.
+
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
 
 public class Knapsack {
     static void main(String[] args) {

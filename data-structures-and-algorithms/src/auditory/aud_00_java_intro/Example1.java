@@ -1,4 +1,4 @@
-package aud.aud_00_java_intro;
+package auditory.aud_00_java_intro;
 
 import java.util.ArrayList;
 import java.util.List;

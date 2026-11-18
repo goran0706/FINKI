@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Multi-step Form</title>
+
+    <link href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+
+    <style>
+        label {
+            display: inline-block;
+            width: 100px;
+            margin: 5px;
+        }
+
+        input {
+            width: 90px;
+            margin: 5px;
+        }
+
+        .content {
+            width: 300px;
+            background: #eef;
+            padding: 5px;
+            border: 1px dotted gray;
+            font-size: 1.4em;
+        }
+
+        .passed,
+        .active,
+        .pending {
+            display: inline-block;
+            width: 100px;
+            margin: 5px;
+            padding: 5px;
+            font-size: 1em;
+            cursor: pointer;
+        }
+
+        .passed {
+            background: #9dc8e2;
+            color: white;
+        }
+
+        .active {
+            background: #2184be;
+            color: white;
+        }
+
+        .pending {
+            background: #eee;
+            color: #aaa;
+        }
+
+        section {
+            background: #eef;
+        }
+
+        #example-form .step {
+            display: none;
+            width: 300px;
+            height: 200px;
+        }
+    </style>
+
+    <script>
+        $(document).ready(function () {
+            const steps = $("#example-form .step");
+            const status = $("#status");
+            let currentStep = 0;
+
+            // Initialize the step indicators.
+            steps.each(function (index) {
+                const title = $(this).find("h3").text();
+
+                status.append(
+                    $("<span>")
+                        .text(title)
+                        .addClass(index === 0 ? "active" : "pending")
+                );
+            });
+
+            // Display the selected step and update its status.
+            function showStep(index) {
+                currentStep = index;
+
+                steps.hide();
+                steps.eq(currentStep).show();
+
+                status.children("span").each(function (i) {
+                    $(this)
+                        .removeClass("passed active pending")
+                        .addClass(
+                            i < currentStep ? "passed" :
+                                i === currentStep ? "active" : "pending"
+                        );
+                });
+            }
+
+            // Navigate to the next step.
+            $("#next").click(function () {
+                if (currentStep < steps.length - 1) {
+                    showStep(currentStep + 1);
+                } else {
+                    alert("DONE!");
+                }
+            });
+
+            // Navigate to the previous step.
+            $("#prev").click(function () {
+                if (currentStep > 0) {
+                    showStep(currentStep - 1);
+                }
+            });
+
+            // Display the initial step.
+            showStep(0);
+        });
+    </script>
+</head>
+
+<body>
+
+<div id="status"></div>
+
+<form action="#" id="example-form">
+
+    <div class="step">
+        <h3>Account</h3>
+        <section>
+            <label for="userName">User name</label>
+            <input class="required" id="userName" name="userName" type="text">
+
+            <label for="password">Password</label>
+            <input class="required" id="password" name="password" type="password">
+
+            <label for="confirm">Confirm Password</label>
+            <input class="required" id="confirm" name="confirm" type="password">
+        </section>
+    </div>
+
+    <div class="step">
+        <h3>Profile</h3>
+        <section>
+            <label for="name">First name</label>
+            <input class="required" id="name" name="name" type="text">
+
+            <label for="surname">Last name</label>
+            <input class="required" id="surname" name="surname" type="text">
+
+            <label for="email">Email</label>
+            <input class="required" id="email" name="email" type="email">
+
+            <label for="address">Address</label>
+            <input id="address" name="address" type="text">
+        </section>
+    </div>
+
+    <div class="step">
+        <h3>Hints</h3>
+        <section>
+            <ul>
+                <li>Foo</li>
+                <li>Bar</li>
+                <li>Foobar</li>
+            </ul>
+        </section>
+    </div>
+
+    <div class="step">
+        <h3>Finish</h3>
+        <section>
+            <input
+                    class="required"
+                    id="acceptTerms"
+                    name="acceptTerms"
+                    type="checkbox"
+            >
+            <label for="acceptTerms">
+                I agree with the Terms and Conditions.
+            </label>
+        </section>
+    </div>
+
+</form>
+
+<input id="prev" type="button" value="Previous">
+<input id="next" type="button" value="Next">
+
+</body>
+</html>

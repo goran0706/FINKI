@@ -1,7 +1,7 @@
-package aud.aud_01_arrays_and_lists.sll;
+package auditory.aud_01_arrays_and_lists.sll;
 
-import impl.SLL.SLL;
-import impl.SLL.SLLNode;
+import implementations.SLL.SLL;
+import implementations.SLL.SLLNode;
 
 public class JoinSortedLists {
     // Нека се дадени две еднострано поврзани листи чии јазли се сортирани во растечки редослед.

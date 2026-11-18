@@ -1,4 +1,4 @@
-package aud.aud_03_algorithm_design_techniques.BruteForce;
+package auditory.aud_03_algorithm_design_techniques.BruteForce;
 
 import java.util.Scanner;
 

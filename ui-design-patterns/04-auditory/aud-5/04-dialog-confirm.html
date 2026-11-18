@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>jQuery UI Dialog - Modal confirmation</title>
+
+    <link href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+
+    <script>
+        $(function () {
+            $("#dialog-confirm").dialog({
+                autoOpen: false,
+                resizable: true,
+                height: "auto",
+                width: 400,
+                modal: true,
+                buttons: {
+                    "Delete all items": function () {
+                        $(this).dialog("close");
+                    },
+                    Cancel: function () {
+                        $(this).dialog("close");
+                    }
+                }
+            });
+
+            $("#opener").on("click", function () {
+                $("#dialog-confirm").dialog("open");
+            });
+        });
+    </script>
+</head>
+<body>
+
+<div id="dialog-confirm" title="Empty the recycle bin?">
+    <p>
+            <span class="ui-icon ui-icon-alert"
+                  style="float:left; margin:12px 12px 20px 0;"></span>
+        These items will be permanently deleted and cannot be recovered.
+        Are you sure?
+    </p>
+</div>
+
+<button id="opener">Delete items</button>
+
+</body>
+</html>

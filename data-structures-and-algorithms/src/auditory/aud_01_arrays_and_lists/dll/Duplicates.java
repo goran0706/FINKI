@@ -1,7 +1,7 @@
-package aud.aud_01_arrays_and_lists.dll;
+package auditory.aud_01_arrays_and_lists.dll;
 
-import impl.DLL.DLL;
-import impl.DLL.DLLNode;
+import implementations.DLL.DLL;
+import implementations.DLL.DLLNode;
 
 public class Duplicates {
     // Да се напише програма за произволна двојно поврзана листа во која ќе се исфрлат сите јазли што се повторуваат.

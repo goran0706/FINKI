@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Movie Library</title>
+
+    <link href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+
+    <style>
+        .selectable {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            width: 300px;
+        }
+
+        .selectable li {
+            margin: 3px;
+            padding: 10px;
+            font-size: 1.2em;
+            cursor: pointer;
+        }
+
+        .selectable .ui-selected {
+            background: #F39814;
+            color: white;
+        }
+
+        .content {
+            width: 300px;
+            background: #eef;
+            padding: 5px;
+            border: 1px gray dotted;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+
+<body>
+<!-- Main view: Movie list -->
+<div id="high-level">
+    <h2>My Movie Library</h2>
+    <ol class="selectable"></ol>
+</div>
+
+<!-- Detail view: Selected movie -->
+<div id="low-level">
+    <button id="prev">Previous</button>
+    <button id="top">Top</button>
+    <button id="next">Next</button>
+    <h3>Title:</h3>
+    <div class="content" id="title"></div>
+    <h3>Description:</h3>
+    <div class="content" id="desc"></div>
+</div>
+
+<script>
+    let movies = [
+        {
+            title: "Oblivion",
+            desc: "A veteran assigned to extract Earth's remaining resources begins to question what he knows about his mission and himself."
+        },
+        {
+            title: "Ender's Game",
+            desc: "Young Ender Wiggin is recruited by the International Military to lead the fight against an alien race."
+        },
+        {
+            title: "Elysium",
+            desc: "In the year 2154, the wealthy live on a space station while the rest of the population resides on a ruined Earth."
+        },
+        {
+            title: "Edge of Tomorrow",
+            desc: "A military officer fights an extraterrestrial enemy with the ability to reset the day."
+        }
+    ];
+
+    $(document).ready(function () {
+        let index = -1;
+
+        // Initially display the movie list.
+        $("#low-level").hide();
+
+        // Populate the movie list.
+        $.each(movies, function (i, movie) {
+            $(".selectable").append(
+                "<li class='ui-widget-content' data-index='" + i + "'>" +
+                movie.title +
+                "</li>"
+            );
+        });
+
+        // Initialize the Selectable widget.
+        $(".selectable").selectable({
+            selected: function (event, ui) {
+                index = parseInt($(ui.selected).attr("data-index"));
+
+                showMovie(index);
+
+                $("#high-level").hide();
+                $("#low-level").show();
+            }
+        });
+
+        // Display the selected movie.
+        function showMovie(index) {
+            $("#title").text(movies[index].title);
+            $("#desc").text(movies[index].desc);
+        }
+
+        // Display the next movie.
+        $("#next").click(function () {
+            index = (index + 1) % movies.length;
+            showMovie(index);
+            selectMovie(index);
+        });
+
+        // Display the previous movie.
+        $("#prev").click(function () {
+            index = (index - 1 + movies.length) % movies.length;
+            showMovie(index);
+            selectMovie(index);
+        });
+
+        // Return to the movie list.
+        $("#top").click(function () {
+            $("#low-level").hide();
+            $("#high-level").show();
+
+            $(".selectable li").removeClass("ui-selected");
+            index = -1;
+        });
+
+        // Update the selected movie in the list.
+        function selectMovie(index) {
+            $(".selectable li").removeClass("ui-selected");
+            $(".selectable li").eq(index).addClass("ui-selected");
+        }
+    });
+</script>
+
+</body>
+</html>

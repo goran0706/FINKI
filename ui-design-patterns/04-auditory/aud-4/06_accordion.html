@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <title>jQuery UI Accordion - Default functionality</title>
+
+    <link href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.min.js"></script>
+
+    <script>
+        $(function () {
+            $("#accordion").accordion({
+                collapsible: true, active: false, disabled: false
+            });
+
+            // $("#accordion h3.accordion-header").click(function () {
+            //     $(this).next().slideToggle();
+            // });
+            //
+            $(".accordion-expand-all").click(function () {
+                $("#accordion h3.accordion-header").next().slideDown();
+            });
+        });
+
+    </script>
+</head>
+<body>
+<p class="accordion-expand-all"><a href="#">Expand all</a></p>
+<div id="accordion">
+
+    <h3 class="accordion-header">Section 1</h3>
+    <div>
+        <p>
+            Text 1
+        </p>
+    </div>
+    <h3 class="accordion-header">Section 2</h3>
+    <div>
+        <p>
+            Text 2
+        </p>
+    </div>
+    <h3 class="accordion-header">Section 3</h3>
+    <div>
+        <p>
+            Text 3
+        </p>
+        <ul>
+            <li>List item one</li>
+            <li>List item two</li>
+            <li>List item three</li>
+        </ul>
+    </div>
+    <h3 class="accordion-header">Section 4</h3>
+    <div>
+        <p>
+            Text 4 - first
+        </p>
+        <p>
+            Text 4 - second
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

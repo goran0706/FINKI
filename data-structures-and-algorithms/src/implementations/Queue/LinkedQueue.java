@@ -1,4 +1,4 @@
-package impl.Queue;
+package implementations.Queue;
 
 import java.util.NoSuchElementException;
 

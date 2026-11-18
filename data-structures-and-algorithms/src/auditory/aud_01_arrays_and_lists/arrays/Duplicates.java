@@ -1,6 +1,6 @@
-package aud.aud_01_arrays_and_lists.arrays;
+package auditory.aud_01_arrays_and_lists.arrays;
 
-import impl.Array.Array;
+import implementations.Array.Array;
 
 import java.util.ArrayList;
 import java.util.Arrays;

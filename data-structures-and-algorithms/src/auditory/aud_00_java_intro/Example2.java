@@ -1,4 +1,4 @@
-package aud.aud_00_java_intro;
+package auditory.aud_00_java_intro;
 
 interface VendingMachine<T> {
     void insertItem(T item);

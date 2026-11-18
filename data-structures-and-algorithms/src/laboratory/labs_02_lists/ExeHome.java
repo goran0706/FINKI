@@ -1,9 +1,4 @@
-package labs.labs_02_lists;
-
-import impl.SLL.SLL;
-import impl.SLL.SLLNode;
-
-import java.util.Scanner;
+package laboratory.labs_02_lists;
 
 /*
 Дадени се две еднострано поврзани листи чии јазли содржат цели броеви. Дополнително, даден е и ненегативен реален број x.
@@ -61,6 +56,11 @@ Input 	Result
 Outlier 10
 Prazna lista!!!
 */
+
+import implementations.SLL.SLL;
+import implementations.SLL.SLLNode;
+
+import java.util.Scanner;
 
 public class ExeHome {
     static void main(String[] args) {

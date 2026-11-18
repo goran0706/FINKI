@@ -1,4 +1,4 @@
-package labs.labs_00_java_intro;
+package laboratory.labs_00_java_intro;
 
 import java.math.RoundingMode;
 import java.text.DecimalFormat;
