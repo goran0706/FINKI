@@ -12,7 +12,6 @@ import java.util.Scanner;
 // За дадена сума да се определи најмалиот број на парички кои се потребни да се формира таа сума.
 
 public class Coins {
-
     static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 

@@ -11,7 +11,6 @@ import java.util.Scanner;
 // Пресметајте кое е најмалото растојание помеѓу две точки.
 
 public class MinimalDistance {
-
     static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 

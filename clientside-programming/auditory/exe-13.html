@@ -1,0 +1,29 @@
+<!--
+    Да се напише JavaScript функција која крати стринг ако има повеќе од одреден број на знаци.
+    Скратените стрингови ќе завршуваат со „...“ или со друг специфициран стринг.
+
+    Пример:
+    console.log(text_truncate('We are doing JS string exercises.'))         // "We are doing JS string exercises."
+    console.log(text_truncate('We are doing JS string exercises.',19))      // "We are doing JS ..."
+    console.log(text_truncate('We are doing JS string exercises.',15,'!!’)) // "We are doing !!"
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        function text_truncate(text, index, suffix) {
+            return `${text.slice(0, index)} ${suffix ? `${suffix}` : '...'}`;
+        }
+
+        console.log(text_truncate('We are doing JS string exercises.'))
+        console.log(text_truncate('We are doing JS string exercises.', 19))
+        console.log(text_truncate('We are doing JS string exercises.', 15, '!!'));
+    </script>
+</head>
+<body>
+
+</body>
+</html>

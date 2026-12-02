@@ -1,0 +1,25 @@
+<!--
+    Напишете ја функцијата style() која ќе го смени фонтот, големината и бојата на текст на параграфот
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        function applyStyle() {
+            const el = document.getElementById("text");
+            el.style.fontFamily = '"Helvetica Neue", Helvetica, Arial, sans-serif';
+            el.style.fontSize = '1rem';
+            el.style.color = 'red';
+        }
+    </script>
+</head>
+<body>
+<p id='text'>Change my style</p>
+<div>
+    <button onclick="applyStyle()">Style</button>
+</div>
+</body>
+</html>

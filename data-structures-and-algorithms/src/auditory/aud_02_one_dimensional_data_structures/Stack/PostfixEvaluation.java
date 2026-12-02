@@ -20,6 +20,12 @@ import java.util.Scanner;
 // 4. After processing all tokens, the stack contains the final result.
 
 public class PostfixEvaluation {
+    static void main() {
+        Scanner sc = new Scanner(System.in);
+        String expression = sc.nextLine();
+        System.out.println(evaluate(expression));
+    }
+
     static int evaluate(String expression) {
         Stack<Integer> stack = new LinkedStack<>();
 
@@ -49,11 +55,5 @@ public class PostfixEvaluation {
         }
 
         return stack.pop();
-    }
-
-    static void main() {
-        Scanner sc = new Scanner(System.in);
-        String expression = sc.nextLine();
-        System.out.println(evaluate(expression));
     }
 }

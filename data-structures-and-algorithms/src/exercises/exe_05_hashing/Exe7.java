@@ -1,0 +1,155 @@
+package exercises.exe_05_hashing;
+
+/*
+Платформа споредува одговори генерирани од големи јазични модели (LLMs).
+Секое поставено прашање има единствен идентификатор promptID.
+За исто прашање можат да пристигнат повеќе одговори, од ист или од различни модели.
+Секој одговор добива оценка, при што повисоката оценка означува подобар одговор.
+
+Даден е позитивен цел број N, кој го означува бројот на оценети одговори.
+Одговорите се зададени по редоследот на пристигнување, во обликот promptID modelName score.
+Вредностите promptIDи modelName се низи од знаци без празни места, а оценката score е ненегативен цел број.
+За секое прашање треба да се зачуваат името на моделот и оценката на најдобриот одговор.
+Ако повеќе одговори за исто прашање имаат иста највисока оценка, се избира оној што пристигнал прв.
+
+По обработката на сите одговори е даден позитивен цел број Q, кој го означува бројот на барања за споредба.
+Секое барање е од обликот promptID1 promptID2 K, каде што Kе позитивен цел број.
+Се споредуваат оценките на најдобрите одговори за двете прашања.
+Прагот Kја означува најмалата разлика што се смета за значајна.
+
+Ако за барем едно од прашањата нема одговор, да се испечати NO RESPONSE.
+Во спротивно, пресметајте ја апсолутната разлика меѓу двете зачувани оценки.
+Ако разликата е помала од прагот K, да се испечати TOO CLOSE.
+Ако разликата е поголема или еднаква на K, да се испечати promptID modelName difference,
+со идентификаторот на прашањето со повисока оценка, името на моделот што го дал избраниот одговор за тоа прашање и пресметаната разлика.
+Одговорите на барањата се печатат по зададениот редослед, секој во нов ред.
+Барањата не ги менуваат зачуваните одговори.
+Секое барање треба да се обработува со просечна сложеност O(1).
+
+Избор на најдобар одговор:Одговорите се споредуваат само ако се однесуваат на истото прашање promptID.
+Нов одговор го заменува избраниот само ако има строго повисока оценка.
+При еднаква оценка се задржува претходно избраниот одговор.
+
+Влез на тест случајот даден како пример:
+
+7
+summary nova 78
+translate atlas 88
+summary atlas 91
+code nova 85
+translate orion 88
+code orion 82
+summary orion 89
+4
+summary code 6
+translate code 4
+code summary 5
+reasoning summary 1
+
+Излез на тест случајот даден како пример:
+
+summary atlas 6
+TOO CLOSE
+summary atlas 6
+NO RESPONSE
+
+Објаснување на тест случајот даден како пример:За summary се зачувува одговорот од atlas со оценка 91, а за code одговорот од nova со оценка 85.
+Во првото барање разликата е 91 − 85 = 6, што е еднакво на прагот K = 6, па се печати summary atlas 6.
+За translate се зачувува atlas со оценка 88, бидејќи неговиот одговор пристигнал пред оној од orion со истата оценка.
+Во второто барање разликата е 3, помала од прагот K = 4, па се печати TOO CLOSE.
+Третото барање аналогно ја избира summary, иако е наведено второ.
+Во последното барање за reasoning нема одговор, па се печати NO RESPONSE.
+
+Идеја за решавање:Користете хеш-табела во која клуч е идентификаторот на прашањето promptID,
+а вредноста ги содржи името на моделот и оценката на досега најдобриот одговор. За секој нов одговор проверете дали за тоа прашање веќе постои запис и дали новата оценка е повисока. За секое барање, пронајдете ги двата зачувани одговора, пресметајте ја апсолутната разлика меѓу нивните оценки и споредете ја со прагот K. Потребни се само две пребарувања во табелата и една споредба на оценките, па обработката е со просечна сложеност O(1).
+
+Чекори за решавање:
+
+    Подгответе празна хеш-табела за најдобрите одговори по прашање.
+    Прочитајте го бројот на одговори Nи обработувајте ги одговорите еден по еден, по зададениот редослед.
+    Ако за прочитаниот promptIDнема запис, зачувајте ги името на моделот modelNameи оценката score.
+    Ако запис веќе постои, споредете ја новата оценка со зачуваната. Заменете го записот само ако новата оценка е строго повисока. Во спротивно, задржете го постојниот запис.
+    По сите одговори, прочитајте го бројот на барања Q. За секое барање прочитајте ги promptID1, promptID2и прагот K, па побарајте ги двата записа во хеш-табелата.
+    Ако недостасува барем еден запис, испечатете NO RESPONSE. Инаку, пресметајте ја апсолутната разлика меѓу оценките. Ако таа е помала од K, испечатете TOO CLOSE. Во спротивно, испечатете ги идентификаторот на прашањето со повисока оценка, зачуваното име на моделот за тоа прашање и разликата.
+
+Влез:Во првиот ред е даден бројот на оценети одговори N. Во следните N редови е даден по еден одговор од обликот promptID modelName score. Потоа е даден бројот на барања Q, по кој следуваат Q редови од обликот promptID1 promptID2 K.
+
+Излез:За секое барање да се испечати NO RESPONSEако недостасува одговор за барем едно прашање, TOO CLOSEако разликата меѓу оценките е помала од прагот K, или promptID modelName differenceза прашањето со повисока оценка во спротивно. Секој резултат се печати во посебен ред.
+
+A platform compares responses generated by large language models (LLMs). Each submitted prompt has a unique identifier promptID. Multiple responses may arrive for the same prompt, from the same model or different models. Each response receives a score, with a higher score indicating a better response.
+
+You are given a positive integer N, representing the number of scored responses. Responses are provided in arrival order, in the form promptID modelName score. The values promptID and modelName are strings without spaces, and the score score is a nonnegative integer. For each prompt, store the model name and score of the best response. If multiple responses to the same prompt share the highest score, select the one that arrived first.
+
+After all responses have been processed, a positive integer Q gives the number of comparison queries. Each query has the form promptID1 promptID2 K, where K is a positive integer. Compare the scores of the best responses to the two prompts. The threshold K specifies the smallest difference considered significant.
+
+If either prompt has no responses, print NO RESPONSE. Otherwise, calculate the absolute difference between the two stored scores. If the difference is less than the threshold K, print TOO CLOSE. If the difference is greater than or equal to K, print promptID modelName difference, giving the identifier of the prompt with the higher score, the model that produced its selected response, and the calculated difference. Print query results in the given order, each on a separate line. Queries do not change the stored responses. Each query should be processed in O(1) time on average.
+
+Selecting the best response: Compare responses only when they belong to the same prompt promptID. A new response replaces the selected one only if its score is strictly higher. If the scores are equal, keep the previously selected response.
+
+Input of the example test case:
+
+7
+summary nova 78
+translate atlas 88
+summary atlas 91
+code nova 85
+translate orion 88
+code orion 82
+summary orion 89
+4
+summary code 6
+translate code 4
+code summary 5
+reasoning summary 1
+
+Output of the example test case:
+
+summary atlas 6
+TOO CLOSE
+summary atlas 6
+NO RESPONSE
+
+Example test case explained: For summary, the stored response is from atlas with a score of 91. For code, it is from nova with a score of 85. In the first query, the difference is 91 − 85 = 6, equal to the threshold K = 6, so the output is summary atlas 6. For translate, atlas is stored with a score of 88 because its response arrived before the equally scored response from orion. In the second query, the difference is 3, less than the threshold K = 4, so the output is TOO CLOSE. The third query similarly selects summary, even though it is listed second. In the last query, reasoning has no responses, so the output is NO RESPONSE.
+
+Solution idea: Use a hash table whose key is the prompt identifier promptID and whose value contains the model name and score of the best response seen so far. For each new response, check whether an entry already exists for that prompt and whether the new score is higher. For each query, retrieve the two stored responses, calculate the absolute difference between their scores, and compare it with the threshold K. Only two table lookups and a comparison of the scores are needed, so each query takes O(1) time on average.
+
+Steps to solve the exercise:
+
+    Prepare an empty hash table for the best responses by prompt.
+    Read the number of responses N and process them one at a time, in the given order.
+    If there is no entry for the current promptID, store the model name modelName and score score.
+    If an entry already exists, compare the new score with the stored score. Replace the entry only if the new score is strictly higher. Otherwise, keep the existing entry.
+    After all responses, read the number of queries Q. For each query, read promptID1, promptID2, and the threshold K, then look up both entries in the hash table.
+    If either entry is missing, print NO RESPONSE. Otherwise, calculate the absolute difference between the scores. If it is less than K, print TOO CLOSE. Otherwise, print the identifier of the prompt with the higher score, its stored model name, and the difference.
+
+Input: The first line contains the number of scored responses N. Each of the next N lines contains one response in the form promptID modelName score. Next comes the number of queries Q, followed by Q lines in the form promptID1 promptID2 K.
+
+Output: For each query, print NO RESPONSE if either prompt has no responses, TOO CLOSE if the difference between the scores is less than the threshold K, or promptID modelName difference for the prompt with the higher score otherwise. Print each result on a separate line.
+
+For example:
+Input 	Result
+
+7
+summary nova 78
+translate atlas 88
+summary atlas 91
+code nova 85
+translate orion 88
+code orion 82
+summary orion 89
+4
+summary code 6
+translate code 4
+code summary 5
+reasoning summary 1
+
+
+
+summary atlas 6
+TOO CLOSE
+summary atlas 6
+NO RESPONSE
+*/
+
+public class Exe7 {
+}

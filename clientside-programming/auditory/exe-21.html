@@ -1,0 +1,22 @@
+<!--
+    Напишете JavaScript програма која ќе ги прикаже сите атрибути на даден објект
+
+    Влез:
+    let student = {
+        name : "David Rayy",
+        sclass : "VI",
+        rollno : 12
+    };
+
+    Излез:
+    name, sclass, rollno
+-->
+<script>
+    let student = {
+        name: "David Rayy",
+        sclass: "VI",
+        rollno: 12
+    };
+
+    Object.keys(student).forEach((key) => console.log(key))
+</script>

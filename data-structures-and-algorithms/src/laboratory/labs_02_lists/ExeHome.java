@@ -1,5 +1,10 @@
 package laboratory.labs_02_lists;
 
+import implementations.SLL.SLL;
+import implementations.SLL.SLLNode;
+
+import java.util.Scanner;
+
 /*
 Дадени се две еднострано поврзани листи чии јазли содржат цели броеви. Дополнително, даден е и ненегативен реален број x.
 За секој јазол од првата листа да се спореди неговата вредност a со вредноста b на јазолот на истата позиција во втората листа.
@@ -56,11 +61,6 @@ Input 	Result
 Outlier 10
 Prazna lista!!!
 */
-
-import implementations.SLL.SLL;
-import implementations.SLL.SLLNode;
-
-import java.util.Scanner;
 
 public class ExeHome {
     static void main(String[] args) {

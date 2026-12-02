@@ -1,0 +1,23 @@
+<!--
+    Напишете ја функцијата background() која ќе ја постави црвена позадина на параграфите
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+
+    <script>
+        function background() {
+            document.querySelectorAll('p').forEach(el => el.style.backgroundColor = 'red')
+        }
+    </script>
+</head>
+<body>
+<input onclick="background()" type="button" value="Click to set paragraph back
+ground color">
+<p>Paragraph 1</p>
+<p>Paragraph 2</p>
+</body>
+</html>

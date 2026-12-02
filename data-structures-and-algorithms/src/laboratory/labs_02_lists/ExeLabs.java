@@ -71,6 +71,7 @@ Input 	Result
 9<->4
 4<->9
 */
+
 public class ExeLabs {
     static void main() {
         Scanner sc = new Scanner(System.in);

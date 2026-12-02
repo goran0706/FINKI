@@ -1,4 +1,3 @@
-// 4.
 // Daphne invests $100 at 10% simple interest. That is, every year, the investment earns 10% of the original investment,
 // or $10 each and every year: interest = 0.10 × original balance
 //

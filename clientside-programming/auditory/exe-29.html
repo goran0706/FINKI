@@ -1,0 +1,19 @@
+<!--
+    Напишете ја функцијата isPrime() која е ќе провери дали случајно генерираниот број n (од 1 до 100) е прост број.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Check a number is prime or not</title>
+    <script>
+        // Math.random() – генерира случаен број од 0 до 1
+        // Math.floor() – заокружува на најблискиот помал цел број
+        var n = Math.floor((Math.random() * 100) + 1);
+        console.log(n + ', ' + isPrime(n));
+    </script>
+</head>
+<body>
+</body>
+</html>

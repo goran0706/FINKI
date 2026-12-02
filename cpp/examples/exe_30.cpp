@@ -1,4 +1,4 @@
-// 7. Design a structure called car that holds the following information about an automobile:
+// Design a structure called car that holds the following information about an automobile:
 // its make, as a string in a character array or in a string object, and the year it was built, as an integer.
 //
 // Write a program that asks the user how many cars to catalog. The program should then use new to create a dynamic array of that many car structures.

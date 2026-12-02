@@ -1,0 +1,23 @@
+<!--
+    Да се напише програма за пресметување на y = x^n за даден природен број n, n >= 1 и реален број x.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        const x = Number.parseFloat(prompt("Enter x real number"));
+        const n = Number.parseInt(prompt("Enter n number"));
+
+        if (Number.isFinite(x) && Number.isFinite(n)) {
+            alert(x ** n);
+        } else {
+            alert("Invalid input");
+        }
+    </script>
+</head>
+<body>
+</body>
+</html>

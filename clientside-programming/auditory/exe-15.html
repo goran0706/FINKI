@@ -1,0 +1,36 @@
+<!--
+    Да се напише JavaScript функција од даден стринг str ќе го врати делот пред (a) или после (b) даден знак char
+
+    Пример:
+    console.log(subStrAfterChars('w3resource:Exercises', ':','a'));
+    console.log(subStrAfterChars('w3resource:Exercises', 'E','b'));
+    JavaScript
+    JavaScript
+    "w3resource"
+    "xercises"
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        function subStrAfterChars(str, char, afterBefore) {
+            let pos = str.indexOf(char);
+
+            if (afterBefore === 'a') {
+                return str.substring(0, pos);
+            } else {
+                return str.substring(pos + 1);
+            }
+        }
+
+        console.log(subStrAfterChars('w3resource:Exercises', ':','a'));
+        console.log(subStrAfterChars('w3resource:Exercises', 'E','b'));
+    </script>
+</head>
+<body>
+
+</body>
+</html>

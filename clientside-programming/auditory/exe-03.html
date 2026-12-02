@@ -1,0 +1,42 @@
+<!--
+    Од тастатура се внесуваат координати на една точка.
+    Да се напише програма со која ќе се испечати на кој квадрант или оска припаѓа внесената точка.
+    Ако станува збор за точка која лежи на координатниот почеток, да се испечати соодветна порака.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        let x = prompt("Enter x coordinate");
+        let y = prompt("Enter y coordinate");
+
+        x = Number.parseInt(x);
+        y = Number.parseInt(y);
+
+        if (x > 0 && y > 0) {
+            alert("Q-I")
+        } else if (x > 0 && y < 0) {
+            alert("Q-II")
+        } else if (x < 0 && y < 0) {
+            alert("Q-III")
+        } else if (x < 0 && y > 0) {
+            alert("Q-IV")
+        } else if (x === 0 || y === 0) {
+            alert("Coordinates lie on the axis")
+        }
+    </script>
+</head>
+<body>
+</body>
+</html>
+
+<!--
+                        |
+x negative y positive   | both positive
+------------------------|-------------------------------
+both negative           | x positive y negative
+                        |
+-->

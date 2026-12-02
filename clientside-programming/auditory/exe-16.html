@@ -1,0 +1,26 @@
+<!--
+    Напишете JavaScript функција која како аргумент прима поле и параметар n,
+    а како резултат ги враќа првите n елементи од полето.
+
+    Влез:
+    console.log(first([],3));
+    console.log(first([7, 9, 0, -2],3));
+    console.log(first([7, 9, 0, -2],6));
+    console.log(first([7, 9, 0, -2],-3));
+
+    Излез:
+    []
+    [7, 9, 0]
+    [7, 9, 0, -2]
+    []
+-->
+<script>
+    function first(arr, n) {
+        return arr.slice(0, n);
+    }
+
+    console.log(first([],3));
+    console.log(first([7, 9, 0, -2],3));
+    console.log(first([7, 9, 0, -2],6));
+    console.log(first([7, 9, 0, -2],-3));
+</script>

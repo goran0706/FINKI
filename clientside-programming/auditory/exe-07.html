@@ -1,0 +1,36 @@
+<!--
+    Да се напише програма која од непознат број на цели броеви кои се внесуваат од тастатура ќе го определи бројот со максимална вредност.
+    Програмата завршува ако наместо број се внесе знак што не е цифра
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        let max = -Infinity;
+        let hasInput = false;
+
+        while (true) {
+            let input = prompt("Enter a number");
+            input = Number.parseFloat(input);
+
+            if (Number.isNaN(input)) break;
+
+            if (!hasInput || input > max) {
+                max = input;
+                hasInput = true;
+            }
+        }
+
+        if (hasInput) {
+            alert("Maximum number is " + max);
+        } else {
+            alert("No numbers entered.");
+        }
+    </script>
+</head>
+<body>
+</body>
+</html>

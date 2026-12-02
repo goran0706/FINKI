@@ -73,7 +73,7 @@ public class SLLNode<E> {
      *
      * @param succ new successor
      */
-    void setSucc(SLLNode<E> succ) {
+    public void setSucc(SLLNode<E> succ) {
         this.succ = succ;
     }
 }

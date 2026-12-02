@@ -1,4 +1,4 @@
-// 2. Write a short program that asks for your height in feet and inches and your weight in pounds.
+// Write a short program that asks for your height in feet and inches and your weight in pounds.
 // (Use three variables to store the information.) Have the program report your body mass index (BMI).
 // To calculate the BMI, first convert your height in feet and inches to your height in inches (1 foot = 12 inches).
 // Then convert your height in inches to your height in meters by multiplying by 0.0254.

@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Programming competition</title>
+
+    <style>
+        .teams-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+        }
+
+        .card {
+            border: 1px solid black;
+            width: 180px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .red {
+            background-color: lightcoral;
+        }
+
+        .yellow {
+            background-color: khaki;
+        }
+
+        .green {
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+<body>
+
+<div id="registration-view">
+    <h1>Programming competition</h1>
+    <h2>Register team</h2>
+
+    <form>
+        <div>
+            <label for="team">Team name:</label>
+            <input id="team" name="team" type="text">
+        </div>
+        <div>
+            <label for="captain">Captain:</label>
+            <input id="captain" name="captain" type="text">
+        </div>
+        <div>
+            <label for="faculty">Faculty:</label>
+            <input id="faculty" name="faculty" type="text">
+        </div>
+        <div>
+            <label for="category">Category:</label>
+            <select id="category" name="category">
+                <option value="junior">Junior</option>
+                <option value="senior">Senior</option>
+            </select>
+        </div>
+        <button type="submit">Add team</button>
+    </form>
+
+    <h2>Teams</h2>
+    <button disabled id="start-button">Start competition</button>
+    <div class="teams-container" id="registered-teams"></div>
+</div>
+
+<div id="competition-view">
+    <h1>Programming competition</h1>
+    <h2>Teams</h2>
+    <h4>Total points: <span id="total-points">0</span></h4>
+    <div class="teams-container" id="competition-teams"></div>
+</div>
+
+<script>
+    const form = document.querySelector('form');
+    const registeredTeams = document.querySelector('#registered-teams');
+    const competitionTeams = document.querySelector('#competition-teams');
+    const startButton = document.querySelector('#start-button');
+
+    const teams = [];
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(form);
+        const team = Object.fromEntries(formData);
+
+        for (const value of Object.values(team)) {
+            if (value.trim() === '') {
+                alert('All fields are required!');
+                return;
+            }
+        }
+
+        const invalidCharacters = '0123456789#@';
+
+        for (const char of team.team) {
+            if (invalidCharacters.includes(char)) {
+                alert('Invalid team name!');
+                return;
+            }
+        }
+
+        for (const existingTeam of teams) {
+            if (existingTeam.team.toLowerCase() === team.team.toLowerCase()) {
+                alert('Team name already exists!');
+                return;
+            }
+        }
+
+        team.disqualified = false;
+        teams.push(team);
+
+        createRegistrationCard(team);
+
+        if (teams.length >= 3) {
+            startButton.disabled = false;
+        }
+    });
+
+
+    function createRegistrationCard(team) {
+        const card = document.createElement('div');
+        card.className = 'card';
+
+        card.innerHTML = `
+            <p>Team: ${team.team}</p>
+            <p>Captain: ${team.captain}</p>
+            <p>Faculty: ${team.faculty}</p>
+            <p>Category: ${team.category}</p>
+        `;
+
+        registeredTeams.appendChild(card);
+    }
+
+
+    startButton.addEventListener('click', () => {
+        document.querySelector('#registration-view').style.display = 'none';
+        document.querySelector('#competition-view').style.display = 'block';
+
+        teams.forEach(team => {
+            team.tasks = Math.floor(Math.random() * 11);
+            createCompetitionCard(team);
+        });
+
+        updateTotalPoints();
+    });
+
+
+    function createCompetitionCard(team) {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+            <p>Team: ${team.team}</p>
+            <p>Captain: ${team.captain}</p>
+            <p>Faculty: ${team.faculty}</p>
+            <p>Category: ${team.category}</p>
+            <p class="tasks"></p>
+            <p class="points"></p>
+        `;
+
+        const increaseButton = document.createElement('button');
+        increaseButton.textContent = '+1';
+        increaseButton.addEventListener('click', () => {
+            if (team.tasks < 10) {
+                team.tasks++;
+                updateCard(team, card);
+                updateTotalPoints();
+            }
+        });
+
+        const disqualifyButton = document.createElement('button');
+        disqualifyButton.textContent = 'Disqualify';
+        disqualifyButton.addEventListener('click', () => {
+            team.disqualified = true;
+            card.remove();
+            updateTotalPoints();
+        });
+
+        card.appendChild(increaseButton);
+        card.appendChild(disqualifyButton);
+        competitionTeams.appendChild(card);
+        updateCard(team, card);
+    }
+
+
+    function updateCard(team, card) {
+        const points = calculatePoints(team);
+
+        card.querySelector('.tasks').textContent = 'Solved tasks: ' + team.tasks;
+        card.querySelector('.points').textContent = 'Points: ' + points;
+        card.classList.remove('red', 'yellow', 'green');
+
+        if (team.tasks <= 3) {
+            card.classList.add('red');
+        } else if (team.tasks <= 7) {
+            card.classList.add('yellow');
+        } else {
+            card.classList.add('green');
+        }
+    }
+
+    function calculatePoints(team) {
+        let points = team.tasks * 10;
+        if (team.category === 'junior') {
+            points += 20;
+        }
+        return points;
+    }
+
+    function updateTotalPoints() {
+        let total = 0;
+        teams.forEach(team => {
+            if (!team.disqualified) {
+                total += calculatePoints(team);
+            }
+        });
+        document.querySelector('#total-points').textContent = total;
+    }
+</script>
+
+</body>
+</html>
+<!--
+Да се направи веб-страница за натпревар во програмирање.
+Во горниот дел од веб-страницата се внесуваат податоци за тимот, и тоа име на тимот, име и презиме на капитенот,
+факултет и од паѓачка листа се избира категоријата на тимот (junior, senior).
+Под формата се наоѓаат сите досега пријавени тимови, прикажани во картички.
+При кликнување на копчето Add team, ако сите полиња се пополнети, се додава картичка со новопријавениот тим, а полињата не се ресетираат (15 поени).
+Ако не се внесени сите полиња, се печати порака за грешка (5 поени).
+Пред да се додаде нов тим, треба да се провери дали името на тимот е слободно (никој не го искористил досега)
+и дали е во правилен формат, т.е. не смее да содржи броеви и знаците # и @ (15 поени).
+Доколку наведените услови се исполнети, тимот се пријавува и се додава, во спротивно се печати порака за грешка и тимот не се додава.
+Откако ќе се пријават барем 3 тима, натпреварот може да започне.
+Со клик на копчето Start competition, формата и копчето Start competition се сокриваат,
+а за секој тим случајно се генерира и се прикажува бројот на решени задачи, кој е цел број од 0 до 10 (10 поени).
+Соодветно, картичките на оние тимови кои имаат решено 3 или помалку задачи се обојуваат во црвено, картичките со 4 до 7 решени задачи се жолти,
+а со 8 до 10 решени задачи се зелени (10 поени). Сите картички во овој момент добиваат копчиња +1 и Disqualify.
+При клик на копчето +1, бројот на решени задачи на тој тим се зголемува за 1, но најмногу до 10,
+при што соодветно се менуваат поените и бојата на картичката (5 поени).
+Доколку се притисне копчето Disqualify на дадена картичка, картичката се брише од екранот,
+а вкупните поени се намалуваат за поените на тој тим (5 поени).
+По започнувањето на натпреварот, над картичките се наоѓа бројач, кој покажува колку поени имаат сите тимови заедно.
+Поените на еден тим се пресметуваат како resheni_zadachi*10, а ако тимот е junior, се додаваат уште 20 (5 поени).
+Во прилог е изгледот на страницата пред и по започнувањето на натпреварот (10 поени).
+
+Сѐ пишувате во еден .html фајл. Фајлот да биде именуван ime_prezime_indeks.html
+
+---
+Create a web page for a programming competition.
+At the top of the web page, the user inputs data about the team including the team name, the captain's name and surname,
+faculty, and selects the team category (junior, senior) from a dropdown menu. Below the form, all previously registered
+teams are displayed as cards. When the Add team button is clicked, if all fields are filled, a card with the newly
+registered team is added, and the input fields are not reset (15 points). If not all fields are filled, an error message
+is displayed (5 points). Before adding a new team, it must be checked whether the team name is available
+(nobody has used it so far) and whether it is in the correct format, i.e. it must not contain numbers, # or @ (15 points).
+If the specified conditions are met, the team is registered and added; otherwise, an error message is displayed and the team is not added.
+
+Once at least 3 teams are registered, the competition can start. When the Start competition button is clicked,
+the form and the Start competition button are hidden, and for each team the number of solved tasks, an integer from 0 to 10,
+is randomly generated and displayed (10 points). Accordingly, the cards of teams that have solved 3 or
+fewer tasks are colored red, the cards with 4 to 7 solved tasks are yellow, and those with 8 to 10 solved tasks are green (10 points).
+At this point, all cards are given +1 and Disqualify buttons. When the +1 button is clicked, the number of solved tasks
+of that team increases by 1, up to a maximum of 10, and the points and the color of the card are updated accordingly (5 points).
+If the Disqualify button on a given card is clicked, the card is removed from the screen, and the total points are reduced
+by the points of that team (5 points). After the competition starts, there is a counter above the cards that shows how many points
+all teams have together. The points of a single team are calculated as follows: solved_tasks*10, and if the team is junior,
+another 20 are added (5 points). Attached is the appearance of the page before and after the competition starts (10 points).
+
+The entire code must be written in a single .html file. The file should be named as follows: ime_prezime_indeks.html
+-->

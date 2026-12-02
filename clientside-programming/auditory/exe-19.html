@@ -1,0 +1,37 @@
+<!--
+    Напишете функција во JavaScript која како аргументи прима две полиња,
+    а како резултат враќа унија од двете полиња
+
+    Пример:
+    console.log(union([1, 2, 3], [100, 2, 1, 10])); // [1, 2, 3, 10, 100]
+-->
+<script>
+    // Best using Set
+    // function union(arrA, arrB) {
+    //     return [...new Set([...arrA, ...arrB])];
+    // }
+
+    // Best not using Set / using lookup table
+    function union(arrA, arrB) {
+        const seen = new Map();
+        const result = [];
+
+        for (const el of arrA) {
+            if (!seen.has(el)) {
+                seen.set(el, true);
+                result.push(el);
+            }
+        }
+
+        for (const el of arrB) {
+            if (!seen.has(el)) {
+                seen.set(el, true);
+                result.push(el);
+            }
+        }
+
+        return result;
+    }
+
+    console.log(union([1, 2, 3], [100, 2, 1, 10])); // [1, 2, 3, 10, 100]
+</script>

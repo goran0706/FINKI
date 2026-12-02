@@ -1,0 +1,26 @@
+<!--
+    Да се напише програма со која ќе се отпечати максимумот од два броја чии вредности се читаат од тастатура.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        let a = prompt("Enter first number");
+        let b = prompt("Enter second number");
+
+        a = Number.parseFloat(a);
+        b = Number.parseFloat(b);
+
+        if (Number.isFinite(a) && Number.isFinite(b)) {
+            alert(a > b ? a : b)
+        } else {
+            alert("Invalid input");
+        }
+    </script>
+</head>
+<body>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!--
+    Да се напише програма коjа броеви (внесени од тастатура) ´ке го определи бројот на броеви што се деливи со 3,
+    при делењето со 3 имаат остаток 1, односно 2.
+    Броеви се внесуваат се додека корисникот не внесе знак.
+-->
+<!doctype html>
+<html lang="\">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        const numbers = [];
+
+        while (true) {
+            const input = Number.parseFloat(prompt("Enter a number"));
+
+            if (Number.isNaN(input)) {
+                break;
+            } else {
+                numbers.push(input);
+            }
+        }
+
+        let count3 = 0;
+        let count2 = 0;
+        let count1 = 0;
+
+        for (const number of numbers) {
+            const r = ((number % 3) + 3) % 3;
+            if (r === 0) {
+                count3++;
+            } else if (r === 1) {
+                count1++;
+            } else {
+                count2++;
+            }
+        }
+
+        let message = `
+            Divided by 3 count = ${count3}
+            Remaining 1 count = ${count1}
+            Remaining 2 count = ${count2}
+        `;
+
+        alert(message);
+    </script>
+</head>
+<body>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!--
+    Да се направи веб страница за внесување на податоци за проекти во табела.
+    Во текстуални полиња се внесува името на авторот, проектот и цена на проектот.
+    При клик на копчето Add се проверува дали сите три полиња се пополенети (во спротивно се појавува порака)
+    и доколку се пополнети се додава нов запис во табелата, а полињата се ресетираат.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+</head>
+<body>
+<h1>Projects</h1>
+
+<form>
+    <div>
+        <label for="author">Author</label>
+        <input id="author" name="author" type="text">
+    </div>
+    <div>
+        <label for="project">Project</label>
+        <input id="project" name="project" type="text">
+    </div>
+    <div>
+        <label for="price">Price</label>
+        <input id="price" name="price" type="number">
+    </div>
+    <button type="submit">Add</button>
+</form>
+
+<table>
+    <thead>
+    <th>Author</th>
+    <th>Project</th>
+    <th>Price</th>
+    </thead>
+    <tbody>
+    </tbody>
+</table>
+
+<script>
+    const form = document.querySelector('form');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());
+        const {author, project, price} = data;
+
+        if (author && project && price) {
+            // Option 1: insertAdjacentHTML (simplest)
+            document.querySelector('tbody').insertAdjacentHTML('beforeend', `
+                <tr>
+                    <td>${author}</td>
+                    <td>${project}</td>
+                    <td>${price}</td>
+                </tr>
+            `);
+
+            // Option 2: innerHTML
+            document.querySelector('tbody').innerHTML += `
+                <tr>
+                    <td>${author}</td>
+                    <td>${project}</td>
+                    <td>${price}</td>
+                </tr>
+            `;
+
+            // Option 3: insertRow + insertCell (safest, no HTML injection)
+            const row = document.querySelector('tbody').insertRow();
+            row.insertCell().textContent = author;
+            row.insertCell().textContent = project;
+            row.insertCell().textContent = price;
+            form.reset();
+        } else {
+            alert('Please fill out the fields.');
+        }
+    })
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!--
+    Да се напише JavaScript функција која на даден стринг првата буква ќе му ја направи голема
+
+    Пример:
+    console.log(capitalize('js string exercises')); // "Js string exercises"
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        function capitalize(value) {
+            return value.charAt(0).toUpperCase() + value.slice(1);
+        }
+
+        console.log(capitalize('js string exercises')); // "Js string exercises"
+    </script>
+</head>
+<body>
+</body>
+</html>

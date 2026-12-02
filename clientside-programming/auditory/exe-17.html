@@ -1,0 +1,33 @@
+<!--
+    Напишете JavaScript код кој ќе ги спои сите елементи во еден стринг
+
+    Влез:
+    myColor = ["Red", "Green", "White", "Black"];
+
+    Излез :
+    "Red,Green,White,Black"
+    "Red,Green,White,Black"
+    "Red+Green+White+Black"
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        const myColor = ["Red", "Green", "White", "Black"];
+
+        function merge(elements, delimiter) {
+            return elements.join(delimiter);
+        }
+
+        console.log(merge(myColor))
+        console.log(merge(myColor, ','))
+        console.log(merge(myColor, '+'))
+    </script>
+</head>
+<body>
+
+</body>
+</html>

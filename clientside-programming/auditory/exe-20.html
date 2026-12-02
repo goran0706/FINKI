@@ -1,0 +1,24 @@
+<!--
+    Да се напише функција која ќе пополнува низа со вредности (број и карактер) според дадени параметри
+
+    Пример
+    console.log(num_string_range('a', "z", 2));
+    ["a", "c", "e", "g", "i", "k", "m", "o", "q", "s", "u", "w", "y"]
+-->
+<script>
+    function num_string_range(start, end, step) {
+        start = start.charCodeAt(0);
+        end = end.charCodeAt(0);
+
+        let result = [];
+
+        while (start <= end) {
+            result.push(String.fromCharCode(start));
+            start += step;
+        }
+
+        return result;
+    }
+
+    console.log(num_string_range('a', 'z', 2));
+</script>

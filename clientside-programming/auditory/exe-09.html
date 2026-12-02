@@ -1,0 +1,25 @@
+<!--
+    Да се напише JavaScript функција која ќе провери дали даден стринг е празен или не
+
+    Пример:
+    console.log(is_Blank(''));      // true
+    console.log(is_Blank('abc’));   // false
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        function is_blank(value) {
+            return typeof value === 'string' && value.length === 0;
+        }
+
+        console.log(is_blank(''));
+        console.log(is_blank('abc'));
+    </script>
+</head>
+<body>
+</body>
+</html>

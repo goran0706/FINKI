@@ -1,0 +1,86 @@
+<!--
+    Да се прошири претходната задача со тоа што покрај во секој ред ќе има опција да се избрише од табелата и
+    при секоја промена (add/remove) на табелатапостојано ќе се прикажува вкупната вредност на проектит.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+</head>
+<body>
+<h1>Projects</h1>
+
+<form>
+    <div>
+        <label for="author">Author</label>
+        <input id="author" name="author" type="text">
+    </div>
+    <div>
+        <label for="project">Project</label>
+        <input id="project" name="project" type="text">
+    </div>
+    <div>
+        <label for="price">Price</label>
+        <input id="price" name="price" type="number">
+    </div>
+    <button type="submit">Add</button>
+</form>
+
+<table>
+    <thead>
+    <th>Author</th>
+    <th>Project</th>
+    <th>Price</th>
+    <th>Action</th>
+    </thead>
+    <tbody>
+    </tbody>
+    <tfoot>
+    <tr>
+        <td>Total Projects:</td>
+    </tr>
+    </tfoot>
+</table>
+
+<script>
+    let projectCount = 0;
+
+    const form = document.querySelector('form');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());
+        const {author, project, price} = data;
+
+        if (author && project && price) {
+            const row = document.querySelector('tbody').insertRow(0);
+            row.insertCell().textContent = author;
+            row.insertCell().textContent = project;
+            row.insertCell().textContent = price;
+
+            const btn = document.createElement('button');
+            btn.textContent = 'Delete';
+            btn.addEventListener('click', (e) => {
+                e.target.disabled = true;
+                row.style.backgroundColor = 'grey';
+                updateCount(--projectCount);
+            });
+            row.insertCell().appendChild(btn);
+            updateCount(++projectCount);
+
+            form.reset();
+        } else {
+            alert('Please fill out the fields.');
+        }
+    })
+
+    const updateCount = (projectCount) => {
+        const td = document.querySelector('tfoot tr td')
+        td.textContent = projectCount.toString();
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!--
+    Напишете JavaScript функција која ќе трансформира објект во листа од `[key,value]` парови
+
+    Влез:
+    {red: "#FF0000", green: "#00FF00", white: "#FFFFFF"}
+
+    Излез:
+    [["red", "#FF0000"], ...]
+-->
+<script>
+    const pairs = [...Object.entries({red: "#FF0000", green: "#00FF00", white: "#FFFFFF"})];
+    console.log(pairs);
+    console.log(pairs.toString());
+</script>

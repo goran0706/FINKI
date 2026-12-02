@@ -1,0 +1,36 @@
+<!--
+    Да се напише JavaScript функција која вметнува стринг во друг стринг на одредена позиција
+
+    Пример:
+    console.log(insert('We are doing some exercises.'));                    // "We are doing some exercises."
+    console.log(insert('We are doing some exercises.','JavaScript '));      // "JavaScript We are doing some exercises."
+    console.log(insert('We are doing some exercises.','JavaScript ',18));   // "We are doing some JavaScript exercises."
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        function insert(text, string, index) {
+            if (string && index >= 0) {
+                return text.slice(0, index) + string + text.slice(index, text.length);
+                // return `${text.slice(0, index)} ${string} ${text.slice(index, text.length)}`;
+                // return text.slice(0, index).concat(string).concat(text.slice(index, text.length));
+            } else if (string) {
+                return string + text;
+                // return string.concat(text);
+            } else {
+                return text;
+            }
+        }
+
+        console.log(insert('We are doing some exercises.'));
+        console.log(insert('We are doing some exercises.', 'JavaScript '));
+        console.log(insert('We are doing some exercises.', 'JavaScript ', 18));
+    </script>
+</head>
+<body>
+</body>
+</html>

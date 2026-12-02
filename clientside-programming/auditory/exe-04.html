@@ -1,0 +1,42 @@
+<!--
+    Да се напише програма која за внесен број на поени од испит ќе генерира соодветна оценка според следната табела.
+    0-50 -> 5
+    51-60 -> 6
+    61-70 -> 7
+    71-80 -> 8
+    81-90 -> 9
+    91-100 -> 10
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        let grade = 5;
+        let points = prompt("Enter points");
+        points = Number.parseInt(points);
+
+        if (points < 0 || points > 100) {
+            alert("Invalid points");
+        } else {
+            if (points > 90) {
+                grade = 10;
+            } else if (points > 80) {
+                grade = 9;
+            } else if (points > 70) {
+                grade = 8;
+            } else if (points > 60) {
+                grade = 7;
+            } else if (points > 50) {
+                grade = 6;
+            }
+
+            alert("Grade " + grade);
+        }
+    </script>
+</head>
+<body>
+</body>
+</html>

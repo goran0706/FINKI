@@ -1,0 +1,36 @@
+<!--
+    Напишете JavaScript код кој прима број како влез и вметнува „-“ помеѓу секои два парни броеви.
+
+    Влез:
+    025468
+
+    Излез :
+    0-254-6-8
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        function insertDash(number) {
+            return number.toString().split("").reduce((result, current, index, arr) => {
+                result += current;
+                if (index < arr.length - 1) {
+                    const curr = parseInt(arr[index]);
+                    const next = parseInt(arr[index + 1]);
+                    if (curr % 2 === 0 && next % 2 === 0) {
+                        result += '-';
+                    }
+                }
+                return result;
+            }, '');
+        }
+
+        console.log(insertDash('025468')); // "0-254-6-8"
+    </script>
+</head>
+<body>
+</body>
+</html>

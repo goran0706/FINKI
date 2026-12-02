@@ -1,0 +1,21 @@
+<!--
+    Напишете JavaScript програма која ќе пресметува периметар и плоштина на круг.
+
+    Забелешка: Креирајте два методи за периметар и плоштина.
+    Радиусот ќе биде даден како влез од корисникот
+-->
+
+<script>
+    function area(radius) {
+        return Math.PI * radius * radius;
+    }
+
+    function perimeter(radius) {
+        return Math.PI * 2 * radius;
+    }
+
+    const radius = parseFloat(prompt("Enter radius"));
+
+    console.log(`Perimeter: ${perimeter(radius)}`);
+    console.log(`Area: ${area(radius)}`);
+</script>

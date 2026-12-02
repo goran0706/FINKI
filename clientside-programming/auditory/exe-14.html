@@ -1,0 +1,35 @@
+<!--
+    Да се напише JavaScript функција која ќе го избрише првото појавување на даден стринг `searchstr` во стринг str.
+
+    Пример:
+    console.log(remove_first_occurrence("The quick brown fox jumps over the lazy dog", 'the'));
+    // "The quick brown fox jumps over lazy dog"
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        function remove_first_occurrence(text, value) {
+            let pos = text.indexOf(value);
+            if (pos === -1) return text;
+
+            let start = pos;
+            let end = pos + value.length;
+
+            // absorb one adjacent space
+            if (start > 0 && text[start - 1] === ' ') start--;
+            else if (end < text.length && text[end] === ' ') end++;
+
+            return text.slice(0, start) + text.slice(end);
+        }
+
+        console.log(remove_first_occurrence("The quick brown fox jumps over the lazy dog", 'the'));
+    </script>
+</head>
+<body>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 15px;
+            height: 100%;
+        }
+
+        #documents {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 4rem;
+        }
+
+        #document-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .form-control {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        #document-printer {
+            background-color: greenyellow;
+            border: 1px solid lightgray;
+            padding: 15px;
+        }
+
+        #awaiting-documents,
+        #printed-documents {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .card {
+            padding: 10px;
+            border: 1px solid #ccc;
+            min-width: 200px;
+        }
+    </style>
+</head>
+<body>
+<h1>Printing Documents</h1>
+
+<section id="documents">
+    <form id="document-form">
+        <h2>Add document details</h2>
+        <div class="form-control">
+            <label for="author">Author:</label>
+            <input id="author" name="author" type="text">
+        </div>
+        <div class="form-control">
+            <label for="documentTitle">Document title:</label>
+            <input id="documentTitle" name="documentTitle" type="text">
+        </div>
+        <div class="form-control">
+            <label for="documentId">Document id:</label>
+            <input id="documentId" name="documentId" type="text">
+        </div>
+        <div class="form-control">
+            <label for="documentYear">Document year:</label>
+            <input id="documentYear" max="2100" min="1900" name="documentYear" type="number">
+        </div>
+        <div class="form-control">
+            <label for="pageCount">Pages:</label>
+            <input id="pageCount" min="1" name="pageCount" type="number">
+        </div>
+        <div class="form-control">
+            <label for="priority">Priority:</label>
+            <select id="priority" name="priority">
+                <option value="normal">Normal</option>
+                <option value="urgent">Urgent</option>
+            </select>
+        </div>
+        <button type="submit">Add document</button>
+    </form>
+
+    <div id="document-printer">
+        <h2>Print documents</h2>
+        <div id="document-printer-details">
+            <button id="print-button">Print</button>
+            <p id="printer-capacity">Printer capacity: —</p>
+            <p id="printer-total">Total printed pages: 0</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Awaiting documents</h2>
+    <div id="awaiting-documents"></div>
+</section>
+
+<section>
+    <h2>Printed documents</h2>
+    <div id="printed-documents"></div>
+</section>
+
+<script>
+    const awaitingDocuments = [];
+    const printedDocuments = [];
+    let totalPrintedPages = 0;
+
+    const form = document.querySelector('#document-form');
+    const printButton = document.querySelector('#print-button');
+    const awaitingRef = document.querySelector('#awaiting-documents');
+    const printedRef = document.querySelector('#printed-documents');
+    const capacityRef = document.querySelector('#printer-capacity');
+    const totalRef = document.querySelector('#printer-total');
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(form);
+        const doc = Object.fromEntries(formData.entries());
+
+        if (!doc.author || !doc.documentTitle || !doc.documentId || !doc.documentYear || !doc.pageCount) {
+            return alert('All fields are required!');
+        }
+
+        if (!isDocumentIdValid(doc.documentId)) {
+            return alert('Document ID format is invalid!');
+        }
+
+        if (checkDocumentExists(doc.documentId)) {
+            return alert('Document ID already exists!');
+        }
+
+        doc.pageCount = Number(doc.pageCount);
+        doc.totalPages = doc.pageCount;
+        doc.documentYear = Number(doc.documentYear);
+
+        awaitingDocuments.push(doc);
+        render();
+    });
+
+    printButton.addEventListener('click', () => {
+        const capacity = getRandomInt(10, 30);
+        capacityRef.textContent = `Printer capacity: ${capacity}`;
+
+        let remaining = capacity;
+
+        const queue = [
+            ...awaitingDocuments.filter(d => d.priority === 'urgent'),
+            ...awaitingDocuments.filter(d => d.priority === 'normal'),
+        ];
+
+        for (const doc of queue) {
+            if (remaining <= 0) break;
+
+            if (remaining >= doc.pageCount) {
+                totalPrintedPages += doc.pageCount;
+                remaining -= doc.pageCount;
+                doc.pageCount = 0;
+                printedDocuments.push(doc);
+                removeFromAwaiting(doc.documentId);
+            } else {
+                totalPrintedPages += remaining;
+                doc.pageCount -= remaining;
+                remaining = 0;
+            }
+        }
+
+        totalRef.textContent = `Total printed pages: ${totalPrintedPages}`;
+        render();
+    });
+
+    function isDocumentIdValid(value) {
+        return value.length === 6
+            && (value.match(/\d/g) || []).length === 2
+            && (value.match(/[A-Za-z]/g) || []).length === 4;
+    }
+
+    function checkDocumentExists(id) {
+        return [...awaitingDocuments, ...printedDocuments].some(d => d.documentId === id);
+    }
+
+    function removeFromAwaiting(id) {
+        const idx = awaitingDocuments.findIndex(d => d.documentId === id);
+        if (idx !== -1) awaitingDocuments.splice(idx, 1);
+    }
+
+    function createDocumentCard(doc) {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.style.backgroundColor = doc.priority === 'urgent' ? 'lightcoral' : 'lightyellow';
+        card.innerHTML = `
+            <p>Author: ${doc.author}</p>
+            <p>Document: ${doc.documentTitle}</p>
+            <p>Year: ${doc.documentYear}</p>
+            <p>Total pages: ${doc.totalPages}</p>
+            <p>Remaining pages: ${doc.pageCount}</p>
+        `;
+        return card;
+    }
+
+    function render() {
+        awaitingRef.innerHTML = '';
+        printedRef.innerHTML = '';
+        awaitingDocuments.forEach(doc => awaitingRef.append(createDocumentCard(doc)));
+        printedDocuments.forEach(doc => printedRef.append(createDocumentCard(doc)));
+    }
+
+    function getRandomInt(min, max) {
+        return Math.floor(Math.random() * (max - min + 1)) + min;
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!--
+    Напишете JavaScript програма која ќе гo избрише атрибутот rollno од следниот објект
+
+    let student = {
+        name : "David Rayy",
+        sclass : "VI",
+        rollno : 12
+    };
+-->
+<script>
+    let student = {
+        name : "David Rayy",
+        sclass : "VI",
+        rollno : 12
+    };
+
+    Object.keys(student).forEach((key) => console.log(key))
+    delete student.rollno;
+    Object.keys(student).forEach((key) => console.log(key))
+</script>

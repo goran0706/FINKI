@@ -1,4 +1,4 @@
-// 1. Write a C++ program that requests and displays information as shown in the following example of output:
+// Write a C++ program that requests and displays information as shown in the following example of output:
 
 // What is your first name? Betty Sue
 // What is your last name? Yewe

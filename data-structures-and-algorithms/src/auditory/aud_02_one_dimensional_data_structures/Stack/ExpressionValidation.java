@@ -20,6 +20,11 @@ import java.util.Scanner;
 // (– b + sqrt/b2 – 4ac)] / 2a      некоректни
 
 public class ExpressionValidation {
+    static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String expression = sc.nextLine();
+        System.out.println(isValid(expression) ? "Correct brackets" : "Incorrect brackets");
+    }
 
     static boolean isValid(String expression) {
         Stack<Character> stack = new LinkedStack<>();
@@ -48,11 +53,5 @@ public class ExpressionValidation {
 
         // All opening brackets must have a corresponding closing bracket.
         return stack.isEmpty();
-    }
-
-    static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        String expression = sc.nextLine();
-        System.out.println(isValid(expression) ? "Correct brackets" : "Incorrect brackets");
     }
 }

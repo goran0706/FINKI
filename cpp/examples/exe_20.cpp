@@ -1,4 +1,4 @@
-// 7. William Wingate runs a pizza-analysis service. For each pizza, he needs to record the following information:
+// William Wingate runs a pizza-analysis service. For each pizza, he needs to record the following information:
 // The name of the pizza company, which can consist of more than one word
 // The diameter of the pizza
 // The weight of the pizza

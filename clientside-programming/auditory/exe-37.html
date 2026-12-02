@@ -1,0 +1,51 @@
+<!--
+    Да се направи веб страница за генерирање на checkbox/radio копчиња.
+    Во тестуално поле се внесува бројот на елементи кои треба да се генерираат и
+    преку паѓачка листа се бира каков вид на копче да се генерира.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+</head>
+<body>
+
+<form>
+    <div>
+        <label for="count">Buttons Count</label>
+        <input id="count" name="count" type="number">
+    </div>
+    <div>
+        <label for="type">Select Type</label>
+        <select id="type" name="type">
+            <option value="checkbox">Checkbox</option>
+            <option value="radio">Radio</option>
+        </select>
+    </div>
+    <button>Generate</button>
+</form>
+
+<script>
+    const form = document.querySelector('form');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(form);
+        const data = Object.fromEntries(formData.entries());
+        const count = parseInt(data.count);
+
+        for (let i = 0; i < count; i++) {
+            const btn = document.createElement('input');
+            btn.type = data.type;
+            btn.name = 'generated';
+            btn.value = String(i + 1);
+            form.append(btn);
+        }
+
+        form.reset();
+    });
+</script>
+</body>
+</html>

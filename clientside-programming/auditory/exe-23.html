@@ -1,0 +1,44 @@
+<!--
+    Напишете JavaScript програма која во конзола ќе ги испечати податоците за следните објекти
+    (книга, автор и статус)
+
+    let library = [
+        {
+            author: 'Bill Gates',
+            title: 'The Road Ahead',
+            readingStatus: true
+        },
+        {
+            author: 'Steve Jobs',
+            title: 'Walter Isaacson',
+            readingStatus: true
+        },
+        {
+            author: 'Suzanne Collins',
+            title: 'Mockingjay: The Final Book of The Hunger Games',
+            readingStatus: false
+        }
+    ];
+-->
+<script>
+    let library = [
+        {
+            author: 'Bill Gates',
+            title: 'The Road Ahead',
+            readingStatus: true
+        },
+        {
+            author: 'Steve Jobs',
+            title: 'Walter Isaacson',
+            readingStatus: true
+        },
+        {
+            author: 'Suzanne Collins',
+            title: 'Mockingjay: The Final Book of The Hunger Games',
+            readingStatus: false
+        }
+    ];
+
+    // library.forEach(obj => Object.values(obj).forEach((val) => console.log(val)))
+    library.forEach(book => console.log(`Author: ${book.author}, Title: ${book.title}, Status: ${book.readingStatus ? 'Read' : 'Not read'}`))
+</script>

@@ -1,0 +1,26 @@
+<!--
+    Да се напише JavaScript функција која ќе провери дали даден податок е стринг или не.
+
+    Пример:
+    console.log(is_string('w3resource')); // true
+    console.log(is_string([1, 2, 4, 0])); // false
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        let input = prompt("Enter document");
+
+        function is_string(value) {
+            return typeof value === "string";
+        }
+
+        alert(is_string(input));
+    </script>
+</head>
+<body>
+</body>
+</html>

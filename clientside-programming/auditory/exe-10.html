@@ -1,0 +1,26 @@
+<!--
+    Да се напише JavaScript функција која даден стринг ќе го „параметризира“
+
+    Пример:
+    console.log(string_parameterize("Robin Singh from USA.")); // "robin-singh-from-usa"
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+    <script>
+        function string_parameterize(value) {
+            return value
+                .toLowerCase()
+                .replace(/[^a-z0-9\s]/g, '')
+                .replace(/\s/g, '-');
+        }
+
+        console.log(string_parameterize("Robin Singh from USA.")); // "robin-singh-from-usa"
+    </script>
+</head>
+<body>
+</body>
+</html>

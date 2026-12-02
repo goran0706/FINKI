@@ -1,0 +1,27 @@
+<!--
+    Напишете ја функцијата getAttributes () која во конзола ќе ги испечати
+    href, hreflang, rel, target, и type атрибутите на линкот
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+
+    <script>
+        function getAttributes() {
+            document.querySelector('a')
+                .getAttributeNames()
+                .filter(attribute => attribute !== 'id')
+                .forEach(attribute => console.log(attribute))
+        }
+    </script>
+</head>
+<body>
+<p>
+    <a href="https://www.w3resource.com/" hreflang="en-us" id="finki" rel="nofollow" target="_self" type="text/html">finki</a>
+</p>
+<button onclick="getAttributes()">Click here to get attributes value</button>
+</body>
+</html>

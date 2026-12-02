@@ -1,0 +1,193 @@
+<!--
+                                    - Прв колоквиум –
+                        Интернет програмирање на клиентска страна
+
+    Да се направи веб-страница за регистрирање на корисници во систем за online часови.
+    Во горниот дел од веб-страницата се внесуваат податоци за корисникот и тоа име и презиме,
+    емаил адреса, години на старост, корисничко име, лозинка и од паѓачка листа се избира дали
+    корисникот е наставник или ученик (teacher, student).
+
+    Под формата се наоѓа табела во која се сместуваат корисниците.
+
+    При кликнување на копчето Add, ако сите полиња се пополнети, се додава нов корисник во
+    табелата, а полињата не се ресетираат (15 поени). Ако не се внесени сите полиња се печати
+    порака за грешка (5 поени).
+
+    Пред да се додаде нов корисник во табелата, треба да се провери дали корисничкото име е
+    веќе искористено. Доколку некој корисник го искористил тоа корисничко име, не треба да се
+    додаде новиот корисник и треба да се прикаже порака за грешка (10 поени). Исто така, треба
+    да се направи проверка на лозинката на корисникот да биде долга барем 10 знаци, да содржи
+    барем една голема буква и една бројка (15 поени). Дополнително, корисник помлад од 18
+    години не може да биде наставник на платформата, па не треба да се овозможи вакво
+    додавање (5 поени).
+
+    При прикажувањето на секој корисник, се прикажува името и презимето на корисникот,
+    неговото корисничко име, емаил адреса, години на старост и улога. Сите студенти се обоени
+    со сина боја, а наставниците со зелена (5 поени).
+
+    За секој наставник, дополнително во секоја редица се наоѓа и копче Hire. При клик на
+    копчето Hire, копчето се брише од редицата, а редицата се обојува во сиво (5 поени).
+
+    Над табелата, стои поле во кое е прикажан бројот на слободни наставници кои може да се
+    ангажираат за часови (5 поени).
+
+    Во прилог е изгледот на страницата (15 поени).
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Document</title>
+</head>
+<body>
+
+<h1>Online Courses</h1>
+
+<form>
+    <div>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text">
+    </div>
+    <div>
+        <label for="surname">Surname</label>
+        <input id="surname" name="surname" type="text">
+    </div>
+    <div>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email">
+    </div>
+    <div>
+        <label for="birthdate">Birthdate</label>
+        <input id="birthdate" max="2100" min="1900" name="birthdate" type="number">
+    </div>
+    <div>
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text">
+    </div>
+    <div>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password">
+    </div>
+    <div>
+        <label for="role">Role</label>
+        <select id="role" name="role">
+            <option value="student">Student</option>
+            <option value="teacher">Teacher</option>
+        </select>
+    </div>
+    <button type="submit">Add</button>
+</form>
+
+<p id="teacher-count"></p>
+
+<table>
+    <thead>
+    <th>Name</th>
+    <th>Surname</th>
+    <th>Email</th>
+    <th>Birthday</th>
+    <th>Username</th>
+    <th>Role</th>
+    <th>Actions</th>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script>
+    const users = [];
+    const form = document.querySelector('form');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(form);
+        const user = Object.fromEntries(formData.entries());
+        const {name, surname, email, birthdate, username, password, role} = user;
+
+        if (!name || !surname || !email || !birthdate || !username || !password || !role) {
+            return alert("All fields are required!");
+        }
+
+        if (checkUserExists(username)) {
+            return alert("User already exists!");
+        }
+
+        if (checkUserBirthdateAndRole(birthdate, role)) {
+            return alert("User is to young!");
+        }
+
+        if (!validatePassword(password, 10)) {
+            return alert("Passwords is weak!");
+        }
+
+        users.push(user);
+
+        const tbody = document.querySelector('tbody');
+        const row = tbody.insertRow(0);
+        row.insertCell().textContent = name;
+        row.insertCell().textContent = surname;
+        row.insertCell().textContent = email;
+        row.insertCell().textContent = birthdate;
+        row.insertCell().textContent = username;
+        row.insertCell().textContent = role;
+        row.style.backgroundColor = setRowStyleBasedOnUserRole(role);
+        createUserAction(user, row);
+        updateTeachersCount();
+    });
+
+    function checkUserExists(username) {
+        return users.some(user => user.username === username);
+    }
+
+    function checkUserBirthdateAndRole(birthdate, role) {
+        const age = new Date().getFullYear() - birthdate;
+        return age < 18 && role === 'teacher';
+    }
+
+    function validatePassword(password, minChar) {
+        const hasUppercase = /[A-Z]/.test(password);
+        const hasLowercase = /[a-z]/.test(password);
+        const hasDigit = /[0-9]/.test(password);
+        const minLength = password.length >= minChar;
+
+        return hasUppercase && hasLowercase && hasDigit && minLength;
+    }
+
+    function setRowStyleBasedOnUserRole(role) {
+        return role === 'teacher' ? 'lightgreen' : 'lightblue';
+    }
+
+    function createUserAction(user, row) {
+        if (user.role === 'teacher') {
+            row.insertCell().appendChild(createButton("Hire", user));
+        }
+    }
+
+    function createButton(label, user) {
+        const button = document.createElement('button');
+        button.textContent = label;
+        button.addEventListener('click', (e) => {
+            button.setAttribute('disabled', 'disabled');
+            button.closest('tr').style.backgroundColor = 'lightgray';
+            user.hired = true;
+            updateTeachersCount();
+        });
+        return button;
+    }
+
+    function updateTeachersCount() {
+        document.querySelector('#teacher-count').innerText = countTeachersForHire();
+    }
+
+    function countTeachersForHire() {
+        let count = 0;
+        for (const {role, hired} of users) {
+            if (role === 'teacher' && !hired) {
+                count++;
+            }
+        }
+        return count;
+    }
+</script>
+</body>
+</html>

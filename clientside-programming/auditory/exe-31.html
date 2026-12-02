@@ -1,0 +1,39 @@
+<!--
+    Напишете ја функцијата getOptions() која ќе ги изброи и испечати сите елементи од листата
+-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Count and display items of a dropdown list</title>
+    <style type="text/css">
+        body {
+            margin: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+    <label for="mySelect">Select your favorite Color:</label>
+    <select id="mySelect">
+        <option>Red</option>
+        <option>Green</option>
+        <option>Blue</option>
+        <option>White</option>
+    </select>
+    <input onclick="getOptions()" type="button" value="Count and Output all items">
+</form>
+
+<script>
+    function getOptions() {
+        const options = document.querySelectorAll('option');
+        console.log(options.length);
+        options.forEach(opt => {
+            console.log(opt.value);
+        });
+    }
+</script>
+</body>
+</html>
