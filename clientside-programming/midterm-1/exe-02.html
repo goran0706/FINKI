@@ -2,25 +2,227 @@
                                     - Прв колоквиум –
                         Интернет програмирање на клиентска страна
 
-    Да се направи веб-страница за огласување на предмети за продажба преку интернет. Во
-    горниот дел од веб-страницата се внесуваат податоци за предметот и тоа име и презиме на
+    Да се направи веб-страница за огласување на предмети за продажба преку интернет.
+
+    Во горниот дел од веб-страницата се внесуваат податоци за предметот и тоа име и презиме на
     огласувачот, име на предметот што се продава, код на предметот, опис на предметот, цена на
-    чинење на произодот и од паѓачка листа се избира дали производот е употребуван или не
-    (used, never-used). Под формата се наоѓаат две табели, една табела во која се додаваат
-    огласите за користени предмети, а во другата табела се додаваат огласите за предмети кои
-    не се користени. При кликнување на копчето Add, ако сите полиња се пополнети, се додава
-    нов оглас во соодветната табела според тоа дали предметот е користен, а полињата не се
-    ресетираат (15 поени). Ако не се внесени сите полиња се печати порака за грешка (5 поени).
+    чинење на произодот и од паѓачка листа се избира дали производот е употребуван или не (used, never-used).
+
+    Под формата се наоѓаат две табели, една табела во која се додаваат огласите за користени предмети,
+    а во другата табела се додаваат огласите за предмети кои не се користени.
+
+    При кликнување на копчето Add, ако сите полиња се пополнети, се додава нов оглас во соодветната табела
+    според тоа дали предметот е користен, а полињата не се ресетираат (15 поени).
+    Ако не се внесени сите полиња се печати порака за грешка (5 поени).
+
     Пред да се додаде новиот оглас, потребно е да се провери дали веќе постои огласен предмет
     кој го има тој код. Доколку веќе има додадено предмет со тој код, потребно е да прикаже
-    порака за грешка и предметот да не се додава (10 поени). Дополнително, треба да се провери
-    дали податоците кои се внесени одговараат на потребните вредности, односно цената на
-    производот треба да биде поголема од 0. При прикажување, цената на секој производ треба
-    да се зголеми за 10% како вредност која останува за огласникот (5 поени). За секој оглас, се
-    прикажува име и презиме на огласувачот, име на предметот, пресметана цена, кодот на
-    предметот, каталошки број и копче Sold. Каталошки број на даден предмет се добива кога
-    од кодот на бројот ќе се извадат сите броеви и знакот ! (15 поени). При клик на копчето Sold
-    огласот се обојува во жолто и копчето се брише од редицата (10 поени). Во поле над табелите
-    се наоѓа бројач кој прикажува број на активни огласи од двете табели (не продадени) (5 поени).
+    порака за грешка и предметот да не се додава (10 поени).
+
+    Дополнително, треба да се провери дали податоците кои се внесени одговараат на потребните вредности,
+    односно цената на производот треба да биде поголема од 0. При прикажување, цената на секој производ
+    треба да се зголеми за 10% како вредност која останува за огласникот (5 поени).
+
+    За секој оглас, се прикажува име и презиме на огласувачот, име на предметот, пресметана цена, кодот на
+    предметот, каталошки број и копче Sold.
+    Каталошки број на даден предмет се добива кога од кодот на бројот ќе се извадат сите броеви и знакот ! (15 поени).
+    При клик на копчето Sold огласот се обојува во жолто и копчето се брише од редицата (10 поени).
+    Во поле над табелите се наоѓа бројач кој прикажува број на активни огласи од двете табели (не продадени) (5 поени).
+
     Во прилог е изгледот на страницата (15 поени).
 -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Online Marketplace</title>
+    <style>
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 50%;
+        }
+
+        input, select, button {
+            padding: 0.4rem;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 800px;
+            margin-bottom: 1rem;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 0.6rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<form id="subject-form">
+    <label for="publisher-name">First name:</label>
+    <input id="publisher-name" type="text">
+
+    <label for="publisher-surname">Last name:</label>
+    <input id="publisher-surname" type="text">
+
+    <label for="subject-id">Subject code:</label>
+    <input id="subject-id" type="text">
+
+    <label for="subject-name">Subject name:</label>
+    <input id="subject-name" type="text">
+
+    <label for="subject-description">Description:</label>
+    <input id="subject-description" type="text">
+
+    <label for="subject-price">Price:</label>
+    <input id="subject-price" step="any" type="number">
+
+    <label for="subject-status">Status:</label>
+    <select id="subject-status">
+        <option value="used">Used</option>
+        <option value="never-used">Never-used</option>
+    </select>
+
+    <button type="submit">Add</button>
+</form>
+
+<h2>Active subjects: <span id="active-subjects">0</span></h2>
+
+<h2>Used subjects</h2>
+<table>
+    <thead>
+    <tr>
+        <th>Publisher</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Code</th>
+        <th>Catalog number</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+    <tbody id="used-subjects"></tbody>
+</table>
+
+<h2>Never-used subjects</h2>
+<table>
+    <thead>
+    <tr>
+        <th>Publisher</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Code</th>
+        <th>Catalog number</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+    <tbody id="never-used-subjects"></tbody>
+</table>
+
+<script>
+    const formRef = document.getElementById('subject-form');
+
+    const publisherNameRef = document.getElementById('publisher-name');
+    const publisherSurnameRef = document.getElementById('publisher-surname');
+    const subjectIdRef = document.getElementById('subject-id');
+    const subjectNameRef = document.getElementById('subject-name');
+    const subjectDescriptionRef = document.getElementById('subject-description');
+    const subjectPriceRef = document.getElementById('subject-price');
+    const subjectStatusRef = document.getElementById('subject-status');
+
+    const activeSubjectsRef = document.getElementById('active-subjects');
+    const usedSubjectsRef = document.getElementById('used-subjects');
+    const neverUsedSubjectsRef = document.getElementById('never-used-subjects');
+
+    const subjects = [];
+
+    formRef.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        if (!publisherNameRef.value.trim() ||
+            !publisherSurnameRef.value.trim() ||
+            !subjectIdRef.value.trim() ||
+            !subjectNameRef.value.trim() ||
+            !subjectDescriptionRef.value.trim() ||
+            !subjectPriceRef.value) {
+            return alert('All fields are required!');
+        }
+
+        const price = Number(subjectPriceRef.value);
+
+        if (price <= 0 || !Number.isFinite(price)) {
+            return alert('Price must be a positive number!');
+        }
+
+        const id = subjectIdRef.value.trim();
+
+        if (subjects.some(subject => subject.id === id)) {
+            return alert('Subject code already exists!');
+        }
+
+        const subject = {
+            publisher: publisherNameRef.value.trim() + ' ' + publisherSurnameRef.value.trim(),
+            id: id,
+            name: subjectNameRef.value.trim(),
+            description: subjectDescriptionRef.value.trim(),
+            price: price * 1.1,
+            catalogNumber: id.replace(/[0-9!]/g, ''),
+            status: subjectStatusRef.value,
+            sold: false
+        };
+
+        subjects.push(subject);
+
+        render();
+    });
+
+    function render() {
+        usedSubjectsRef.innerHTML = '';
+        neverUsedSubjectsRef.innerHTML = '';
+
+        for (const subject of subjects) {
+            const row = createRow(subject);
+
+            if (subject.status === 'used') {
+                usedSubjectsRef.appendChild(row);
+            } else {
+                neverUsedSubjectsRef.appendChild(row);
+            }
+        }
+
+        activeSubjectsRef.textContent = subjects.filter(subject => !subject.sold).length.toString();
+    }
+
+    function createRow(subject) {
+        const row = document.createElement('tr');
+        row.insertCell().textContent = subject.publisher;
+        row.insertCell().textContent = subject.name;
+        row.insertCell().textContent = subject.price.toFixed(2);
+        row.insertCell().textContent = subject.id;
+        row.insertCell().textContent = subject.catalogNumber;
+
+        const actionCell = row.insertCell();
+
+        if (subject.sold) {
+            row.style.backgroundColor = 'yellow';
+        } else {
+            const soldButton = document.createElement('button');
+            soldButton.textContent = 'Sold';
+            soldButton.addEventListener('click', function () {
+                subject.sold = true;
+                render();
+            });
+
+            actionCell.appendChild(soldButton);
+        }
+
+        return row;
+    }
+</script>
+</body>
+</html>

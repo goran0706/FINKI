@@ -1,16 +1,191 @@
 <!--
     Дадено инпут поле со броеви, селект елемент и button mix!
+
     Од jsonot само да се додадат опциите (Pop,Rock,Blues) по еднаш, да не се додаваат дупликатите.
+
     Се бира n број на песни во инпут полето со броеви, и доколку n е поголемо од бројот на песни,
     се прикажуваат сите песни од jsonot, ако е помало се прикажуваат онолку песни колку што е n.
-    Id-то се добива така што од Title и Artist се земаат само големите букви и се спојуваат
-    Имаше копчиња две UP и DOWN, ако се кликне UP редицата се носи една позиција нагоре, ако се кликне DOWN редицата се носи надолу
-    во табелата.
+
+    Id-то се добива така што од Title и Artist се земаат само големите букви и се спојуваат.
+
+    Имаше копчиња две UP и DOWN, ако се кликне UP редицата се носи една позиција нагоре,
+    ако се кликне DOWN редицата се носи надолу во табелата.
+
     Koга се бира жанр се додаваат песните само од тој жанр, или ако се кликне all се додаваат сите пeсни.
     Се додаваат работиве во табела:
-
     id artist title genre releaseYear move.
 
-    JSON (Нешто вака беше со многу повеќе песни)
     '[{"artist":"Marc", "title":"TheWorks", "genre":"Pop", "releaseYear":"2022"}, {"artist":"James", "title":"Jinx", "genre":"Rock", "releaseYear":"2021"},{"artist":"Jayne", "title":"Roll", "genre":"Blues", "releaseYear":"2023"},{"artist":"Alfie", "title":"MegaGiga", "genre":"Pop", "releaseYear":"2019"},{"artist":"Rick", "title":"Extract", "genre":"Rock", "releaseYear":"2028"},{"artist":"William", "title":"Extract", "genre":"Blues", "releaseYear":"2026"}]'
 -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Music Playlist</title>
+
+    <style>
+        form {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        input, select, button {
+            padding: 0.4rem;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 800px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 0.6rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<form id="music-form">
+    <label for="song-count">Number of songs:</label>
+    <input id="song-count" min="1" type="number" value="6">
+
+    <label for="genre">Genre:</label>
+    <select id="genre">
+        <option value="all">All</option>
+    </select>
+
+    <button type="submit">Mix</button>
+</form>
+
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Artist</th>
+        <th>Title</th>
+        <th>Genre</th>
+        <th>Release year</th>
+        <th>Move</th>
+    </tr>
+    </thead>
+
+    <tbody id="songs-list"></tbody>
+</table>
+
+<script>
+    const songCountRef = document.getElementById('song-count');
+    const genreRef = document.getElementById('genre');
+    const musicFormRef = document.getElementById('music-form');
+    const songsListRef = document.getElementById('songs-list');
+
+    const songs = [
+        {artist: 'Marc', title: 'TheWorks', genre: 'Pop', releaseYear: '2022'},
+        {artist: 'James', title: 'Jinx', genre: 'Rock', releaseYear: '2021'},
+        {artist: 'Jayne', title: 'Roll', genre: 'Blues', releaseYear: '2023'},
+        {artist: 'Alfie', title: 'MegaGiga', genre: 'Pop', releaseYear: '2019'},
+        {artist: 'Rick', title: 'Extract', genre: 'Rock', releaseYear: '2028'},
+        {artist: 'William', title: 'Extract', genre: 'Blues', releaseYear: '2026'}
+    ];
+
+    const displayedSongs = [];
+
+    function generateId(song) {
+        return (song.title + song.artist).replace(/[^A-Z]/g, '');
+    }
+
+    function populateGenres() {
+        const genres = [...new Set(songs.map(song => song.genre))];
+
+        for (const genre of genres) {
+            const option = document.createElement('option');
+            option.value = genre;
+            option.textContent = genre;
+            genreRef.append(option);
+        }
+    }
+
+    function filterSongs() {
+        const selectedGenre = genreRef.value;
+        const songCount = Number(songCountRef.value);
+
+        const filteredSongs = selectedGenre === 'all'
+            ? songs
+            : songs.filter(song => song.genre === selectedGenre);
+
+        return filteredSongs.slice(0, songCount);
+    }
+
+    function renderSongs() {
+        songsListRef.innerHTML = '';
+
+        for (const song of displayedSongs) {
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${generateId(song)}</td>
+                <td>${song.artist}</td>
+                <td>${song.title}</td>
+                <td>${song.genre}</td>
+                <td>${song.releaseYear}</td>
+                <td></td>
+            `;
+
+            const upButton = document.createElement('button');
+            upButton.textContent = 'UP';
+            upButton.disabled = displayedSongs.indexOf(song) === 0;
+            upButton.addEventListener('click', () => {
+                moveSong(song, -1);
+            });
+
+            const downButton = document.createElement('button');
+            downButton.textContent = 'DOWN';
+            downButton.disabled = displayedSongs.indexOf(song) === displayedSongs.length - 1;
+            downButton.addEventListener('click', () => {
+                moveSong(song, 1);
+            });
+
+            row.cells[5].append(upButton, downButton);
+            songsListRef.append(row);
+        }
+    }
+
+    function moveSong(song, direction) {
+        const currentIndex = displayedSongs.indexOf(song);
+        const newIndex = currentIndex + direction;
+
+        if (newIndex < 0 || newIndex >= displayedSongs.length) {
+            return;
+        }
+
+        const temp = displayedSongs[currentIndex];
+        displayedSongs[currentIndex] = displayedSongs[newIndex];
+        displayedSongs[newIndex] = temp;
+        
+        renderSongs();
+    }
+
+    musicFormRef.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        if (songCountRef.value === '' || Number(songCountRef.value) < 1) {
+            return;
+        }
+
+        displayedSongs.length = 0;
+        displayedSongs.push(...filterSongs());
+
+        renderSongs();
+    });
+
+    populateGenres();
+
+    displayedSongs.push(...filterSongs());
+    renderSongs();
+</script>
+
+</body>
+</html>

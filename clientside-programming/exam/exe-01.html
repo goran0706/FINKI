@@ -1,13 +1,199 @@
 <!--
-    Да се направи веб страна која што ќе содржи три лабели, три полиља за внесување на податоци и едно копче кое што ќе симулира
-    програма за пребарување по слободни денови.
-    Полето Od автоматски се поставува со денешна дата, полето Do автоматски се поставува со денешна дата,
+    Да се направи веб страна која што ќе содржи три лабели, три полиља за внесување на податоци и
+    едно копче кое што ќе симулира програма за пребарување по слободни денови.
+
+    Полето Od автоматски се поставува со денешна дата,
+    полето Do автоматски се поставува со денешна дата,
     а полето за број на соби се поставува со вредност 1.
+
     Со клик на копчето Prebaraj се филтрираат сите хотели кои што ги исполнуваат условите,
     да се слободни помеѓу дадените датуми и имаат доволен број на соби.
+
     Со клик на копчето Rezerviraj се појавува alert со информација дека е резервирано,
     се ажурира бројот на слободни соби и соодветната редица во табелата се бои во зелена боја.
+
     Податоците за хотелите се дадени во следниот јson Стринг.
 
     '[{"hoteli":[{"ime":"Monastero","od":"31.8.2021","do":"11.9.2021","sobi":3},{"ime":"Hotel 71","od":"1.9.2021","do":"3.9.2021","sobi":1},{"ime":"RAAS Jodhpur","od":"28.8.2021","do":"10.10.2021","sobi":10},{"ime":"Archer Hotel ","od":"1.8.2021","do":"1.10.2021","sobi":0},{"ime":"The Langham Huntington","od":"3.8.2021","do":"3.9.2021","sobi":5}]}]'
 -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Hotel Reservation</title>
+
+    <style>
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 380px;
+        }
+
+        form div {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        input {
+            width: 220px;
+            padding: 0.3rem;
+        }
+
+        button {
+            padding: 0.4rem 0.8rem;
+            cursor: pointer;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin-top: 1rem;
+            width: 800px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 0.6rem;
+            text-align: center;
+        }
+
+        th:first-child,
+        td:first-child {
+            text-align: left;
+        }
+
+        .reserved {
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+<body>
+
+<form id="search-form">
+    <div>
+        <label for="date-from">From:</label>
+        <input id="date-from" name="date-from" required type="date">
+    </div>
+
+    <div>
+        <label for="date-to">To:</label>
+        <input id="date-to" name="date-to" required type="date">
+    </div>
+
+    <div>
+        <label for="rooms">Rooms:</label>
+        <input id="rooms" min="1" name="rooms" required type="number" value="1">
+    </div>
+
+    <button type="submit">Search</button>
+</form>
+
+<section>
+    <h2>Hotels</h2>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Available from</th>
+            <th>Available to</th>
+            <th>Available rooms</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+
+        <tbody id="hotels-list"></tbody>
+    </table>
+</section>
+
+<script>
+    const dateFromRef = document.getElementById('date-from');
+    const dateToRef = document.getElementById('date-to');
+    const roomsRef = document.getElementById('rooms');
+    const searchFormRef = document.getElementById('search-form');
+    const hotelsListRef = document.getElementById('hotels-list');
+
+    const today = new Date();
+    const todayFormatted = [
+        today.getFullYear(),
+        String(today.getMonth() + 1).padStart(2, '0'),
+        String(today.getDate()).padStart(2, '0')
+    ].join('-');
+
+    dateFromRef.value = todayFormatted;
+    dateToRef.value = todayFormatted;
+
+    const hotels = [
+        {name: 'Monastero', availableFrom: '2021-08-31', availableTo: '2021-09-11', availableRooms: 3},
+        {name: 'Hotel 71', availableFrom: '2021-09-01', availableTo: '2021-09-03', availableRooms: 1},
+        {name: 'RAAS Jodhpur', availableFrom: '2021-08-28', availableTo: '2021-10-10', availableRooms: 10},
+        {name: 'Archer Hotel', availableFrom: '2021-08-01', availableTo: '2021-10-01', availableRooms: 0},
+        {name: 'The Langham Huntington', availableFrom: '2021-08-03', availableTo: '2021-09-03', availableRooms: 5}
+    ];
+
+    function filterHotels() {
+        const dateFrom = dateFromRef.value;
+        const dateTo = dateToRef.value;
+        const requestedRooms = Number(roomsRef.value);
+
+        return hotels.filter(hotel =>
+            hotel.availableFrom <= dateFrom &&
+            hotel.availableTo >= dateTo &&
+            hotel.availableRooms >= requestedRooms
+        );
+    }
+
+    function renderHotels(filteredHotels) {
+        hotelsListRef.innerHTML = '';
+
+        for (const hotel of filteredHotels) {
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${hotel.name}</td>
+                <td>${hotel.availableFrom}</td>
+                <td>${hotel.availableTo}</td>
+                <td>${hotel.availableRooms}</td>
+                <td></td>
+            `;
+
+            const reserveButton = document.createElement('button');
+            reserveButton.textContent = 'Reserve';
+            reserveButton.addEventListener('click', () => {
+                const requestedRooms = Number(roomsRef.value);
+
+                if (hotel.availableRooms < requestedRooms) {
+                    alert('Not enough available rooms!');
+                    return;
+                }
+
+                hotel.availableRooms -= requestedRooms;
+                alert(`Successfully reserved ${requestedRooms} room(s) at ${hotel.name}!`);
+
+                row.cells[3].textContent = hotel.availableRooms;
+                row.classList.add('reserved');
+
+                reserveButton.disabled = true;
+            });
+
+            row.cells[4].append(reserveButton);
+            hotelsListRef.append(row);
+        }
+    }
+
+    renderHotels(hotels);
+
+    searchFormRef.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        if (dateFromRef.value > dateToRef.value) {
+            alert('The starting date cannot be after the ending date!');
+            return;
+        }
+
+        renderHotels(filterHotels());
+    });
+</script>
+</body>
+</html>

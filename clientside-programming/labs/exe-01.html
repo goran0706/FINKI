@@ -1,3 +1,46 @@
+<!--
+Да се направи веб-страница за регистрирање на пратки во курирска служба.
+Во горниот дел од веб-страницата се внесуваат податоци за пратката, и тоа име и презиме на примачот, град, код на пратката,
+тежина во килограми и од паѓачка листа се избира типот на достава (standard, express). Под формата се наоѓаат две табели,
+една табела во која се додаваат пратките со стандардна достава, а во другата табела се додаваат пратките со експресна достава.
+При кликнување на копчето Add, ако сите полиња се пополнети, се додава нова пратка во соодветната табела според типот на достава,
+а полињата не се ресетираат (15 поени). Ако не се внесени сите полиња, се печати порака за грешка (5 поени).
+Пред да се додаде новата пратка, потребно е да се провери дали во некоја од двете табели веќе постои пратка која го има тој код.
+Доколку веќе има додадено пратка со тој код, потребно е да се прикаже порака за грешка и пратката да не се додава (10 поени).
+Исто така, треба да се провери дали кодот на пратката е долг точно 8 знаци, дали првите два знака се големи латинични букви и
+дали останатите шест се бројки, во спротивно се печати порака за грешка и пратката не се додава (15 поени).
+Дополнително, тежината на пратката треба да биде цел број поголем од 0, во спротивно се печати порака за грешка и пратката не се додава (5 поени).
+При прикажувањето на секоја пратка, се прикажува името и презимето на примачот, градот, кодот, тежината, цената и копче Deliver.
+Цената се пресметува како 100 + tezhina*30, а ако доставата е експресна, се додава уште 150 (5 поени).
+При клик на копчето Deliver, редицата се обојува во сиво и копчето се брише од редицата (10 поени).
+Во поле над табелите се наоѓа бројач кој го прикажува бројот на пратки од двете табели кои сѐ уште не се доставени (5 поени).
+Во прилог е изгледот на страницата (10 поени).
+
+Сѐ пишувате во еден .html фајл. Фајлот да биде именуван ime_prezime_indeks.html
+
+---
+Create a web page for registering parcels in a courier service. At the top of the web page,
+the user inputs data about the parcel including the recipient's name and surname, city, parcel code,
+weight in kilograms, and selects the delivery type (standard, express) from a dropdown menu.
+Below the form, there are two tables: one table to which parcels with standard delivery are added,
+and another table to which parcels with express delivery are added. When the Add button is clicked,
+if all fields are filled, a new parcel is added to the corresponding table according to the delivery type,
+and the input fields are not reset (15 points). If not all fields are filled, an error message is displayed (5 points).
+Before adding the new parcel, it must be checked whether a parcel with that code already exists in either of the two tables.
+If a parcel with that code has already been added, an error message must be displayed and the parcel must not be added (10 points).
+Also, the parcel code must be validated: it should be exactly 8 characters long,
+the first two characters should be uppercase Latin letters, and the remaining six should be digits;
+otherwise, an error message is displayed and the parcel is not added (15 points).
+Additionally, the weight of the parcel should be an integer greater than 0;
+otherwise, an error message is displayed and the parcel is not added (5 points).
+For each parcel, the recipient's name and surname, city, code, weight, price and a Deliver button are displayed.
+The price is calculated as follows: 100 + weight*30, and if the delivery is express, another 150 is added (5 points).
+When the Deliver button is clicked, the row is colored gray and the button is removed from the row (10 points).
+In a field above the tables, there is a counter that shows the number of parcels from both tables that have not been delivered yet (5 points).
+Attached is the appearance of the page (10 points).
+
+The entire code must be written in a single .html file. The file should be named as follows: ime_prezime_indeks.html
+-->
 <!doctype html>
 <html lang="en">
 <head>
@@ -135,47 +178,3 @@
 
 </body>
 </html>
-
-<!--
-Да се направи веб-страница за регистрирање на пратки во курирска служба.
-Во горниот дел од веб-страницата се внесуваат податоци за пратката, и тоа име и презиме на примачот, град, код на пратката,
-тежина во килограми и од паѓачка листа се избира типот на достава (standard, express). Под формата се наоѓаат две табели,
-една табела во која се додаваат пратките со стандардна достава, а во другата табела се додаваат пратките со експресна достава.
-При кликнување на копчето Add, ако сите полиња се пополнети, се додава нова пратка во соодветната табела според типот на достава,
-а полињата не се ресетираат (15 поени). Ако не се внесени сите полиња, се печати порака за грешка (5 поени).
-Пред да се додаде новата пратка, потребно е да се провери дали во некоја од двете табели веќе постои пратка која го има тој код.
-Доколку веќе има додадено пратка со тој код, потребно е да се прикаже порака за грешка и пратката да не се додава (10 поени).
-Исто така, треба да се провери дали кодот на пратката е долг точно 8 знаци, дали првите два знака се големи латинични букви и
-дали останатите шест се бројки, во спротивно се печати порака за грешка и пратката не се додава (15 поени).
-Дополнително, тежината на пратката треба да биде цел број поголем од 0, во спротивно се печати порака за грешка и пратката не се додава (5 поени).
-При прикажувањето на секоја пратка, се прикажува името и презимето на примачот, градот, кодот, тежината, цената и копче Deliver.
-Цената се пресметува како 100 + tezhina*30, а ако доставата е експресна, се додава уште 150 (5 поени).
-При клик на копчето Deliver, редицата се обојува во сиво и копчето се брише од редицата (10 поени).
-Во поле над табелите се наоѓа бројач кој го прикажува бројот на пратки од двете табели кои сѐ уште не се доставени (5 поени).
-Во прилог е изгледот на страницата (10 поени).
-
-Сѐ пишувате во еден .html фајл. Фајлот да биде именуван ime_prezime_indeks.html
-
----
-Create a web page for registering parcels in a courier service. At the top of the web page,
-the user inputs data about the parcel including the recipient's name and surname, city, parcel code,
-weight in kilograms, and selects the delivery type (standard, express) from a dropdown menu.
-Below the form, there are two tables: one table to which parcels with standard delivery are added,
-and another table to which parcels with express delivery are added. When the Add button is clicked,
-if all fields are filled, a new parcel is added to the corresponding table according to the delivery type,
-and the input fields are not reset (15 points). If not all fields are filled, an error message is displayed (5 points).
-Before adding the new parcel, it must be checked whether a parcel with that code already exists in either of the two tables.
-If a parcel with that code has already been added, an error message must be displayed and the parcel must not be added (10 points).
-Also, the parcel code must be validated: it should be exactly 8 characters long,
-the first two characters should be uppercase Latin letters, and the remaining six should be digits;
-otherwise, an error message is displayed and the parcel is not added (15 points).
-Additionally, the weight of the parcel should be an integer greater than 0;
-otherwise, an error message is displayed and the parcel is not added (5 points).
-For each parcel, the recipient's name and surname, city, code, weight, price and a Deliver button are displayed.
-The price is calculated as follows: 100 + weight*30, and if the delivery is express, another 150 is added (5 points).
-When the Deliver button is clicked, the row is colored gray and the button is removed from the row (10 points).
-In a field above the tables, there is a counter that shows the number of parcels from both tables that have not been delivered yet (5 points).
-Attached is the appearance of the page (10 points).
-
-The entire code must be written in a single .html file. The file should be named as follows: ime_prezime_indeks.html
--->

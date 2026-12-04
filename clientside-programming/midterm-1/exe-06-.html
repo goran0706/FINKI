@@ -1,11 +1,158 @@
 <!--
     Да се направи веб страна каде што се внесува username,id,width,height,color(red,yellow,green,blue) и копче Add.
     Доколку не се пополнети сите полиња треба да не се дозволи внесување на податоците и се фрла грешка а полињата не се ресетираат.
-    Треба да се провери дали id се состои од мали букви само(не смее бројки, а специјални знаци смее, но не мора).
-    При внесување нов корисник треба да се провери дали id-to е исто, доколку е исто само треба да се апдејтираат другите податоци во
-    веќе постоечкиот корисник.Вкупната цена се пресметува како pixel * 0.5. Вкупниот број на пиксели се добива како width*height.
+    Треба да се провери дали id се состои од мали букви само (не смее бројки, а специјални знаци смее, но не мора).
+    При внесување нов корисник треба да се провери дали id-to е исто, доколку е исто само треба да се апдејтираат
+    другите податоци во веќе постоечкиот корисник.
+    Вкупната цена се пресметува како pixel * 0.5. Вкупниот број на пиксели се добива како width*height.
     Ако бојата е црвена треба да се додаде 1000 на постоечката цена, во спротивно не се додава ништо.
     Должината и висината мора да се ненулти вредности и не смеат да бидат повеќе од 500.
     При додавање се додава и копче Sell, кое што при кликнување на него се брише елементот и
     при тоа се ажурира вкупната сума на продадени картички.
 -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Card Management</title>
+    <style>
+        .card {
+            border: 1px solid black;
+            padding: 1rem;
+            margin: 1rem 0;
+            width: fit-content;
+        }
+    </style>
+</head>
+<body>
+
+<form id="form">
+    <label for="username">Username</label>
+    <input id="username" type="text">
+
+    <label for="id">Id</label>
+    <input id="id" type="text">
+
+    <label for="width">Width</label>
+    <input id="width" type="number">
+
+    <label for="height">Height</label>
+    <input id="height" type="number">
+
+    <label for="color">Color</label>
+    <select id="color">
+        <option value="">Select color</option>
+        <option value="red">Red</option>
+        <option value="yellow">Yellow</option>
+        <option value="green">Green</option>
+        <option value="blue">Blue</option>
+    </select>
+
+    <button type="submit">Add</button>
+</form>
+
+<h2>Cards</h2>
+<div id="cards"></div>
+
+<h3>Sold total: <span id="sold-total">0</span></h3>
+
+<script>
+    const formRef = document.getElementById('form');
+
+    const usernameRef = document.getElementById('username');
+    const idRef = document.getElementById('id');
+    const widthRef = document.getElementById('width');
+    const heightRef = document.getElementById('height');
+    const colorRef = document.getElementById('color');
+
+    const cardsRef = document.getElementById('cards');
+    const soldTotalRef = document.getElementById('sold-total');
+
+    const data = [];
+    let soldTotal = 0;
+
+    formRef.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        if (!usernameRef.value.trim() ||
+            !idRef.value.trim() ||
+            !widthRef.value ||
+            !heightRef.value ||
+            !colorRef.value) {
+            return alert('All fields are required!');
+        }
+
+        const id = idRef.value.trim();
+
+        if (/[A-Z0-9]/.test(id)) {
+            return alert('ID must contain lowercase letters and optional special characters!');
+        }
+
+        const width = Number(widthRef.value);
+        const height = Number(heightRef.value);
+
+        if (width <= 0 || width > 500 || height <= 0 || height > 500) {
+            return alert('Width and height must be between 1 and 500!');
+        }
+
+        const price = width * height * 0.5 + (colorRef.value === 'red' ? 1000 : 0);
+
+        const found = data.find(card => card.id === id);
+
+        if (found) {
+            found.username = usernameRef.value.trim();
+            found.width = width;
+            found.height = height;
+            found.color = colorRef.value;
+            found.price = price;
+        } else {
+            data.push({
+                username: usernameRef.value.trim(),
+                id: id,
+                width: width,
+                height: height,
+                color: colorRef.value,
+                price: price
+            });
+        }
+
+        render();
+    });
+
+    function render() {
+        cardsRef.innerHTML = '';
+
+        for (const card of data) {
+            const cardElement = document.createElement('div');
+            cardElement.className = 'card';
+            cardElement.style.backgroundColor = card.color;
+
+            cardElement.innerHTML = `
+                <p>Username: ${card.username}</p>
+                <p>ID: ${card.id}</p>
+                <p>Dimensions: ${card.width} x ${card.height}</p>
+                <p>Price: ${card.price}</p>
+            `;
+
+            const sellButton = document.createElement('button');
+            sellButton.textContent = 'Sell';
+
+            sellButton.addEventListener('click', function () {
+                soldTotal += card.price;
+
+                const index = data.indexOf(card);
+                data.splice(index, 1);
+
+                render();
+            });
+
+            cardElement.appendChild(sellButton);
+            cardsRef.appendChild(cardElement);
+        }
+
+        soldTotalRef.textContent = soldTotal.toFixed(2);
+    }
+</script>
+</body>
+</html>

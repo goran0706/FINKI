@@ -2,30 +2,340 @@
                                 Пример колоквиумски задача
                         Интернет програмирање на клиентска страна
 
-    Да се направи веб-страница за симулација на игра на среќа. Иницијално, во горниот
-    дел од веб-страницата се внесуваат податоци за корисникот и тоа име, код, сума на
-    уплата и од паѓачка листа се бираат податоци за бојата (red, green, blue, yellow, pink) и
-    формата (square, circle) на уплатената картичка. Под формата се наоѓаат сите досега
-    уплатени комбинации. При кликнување на копчето Add card, ако сите полиња се
-    пополнети, се додава картичка (големина 250х250px), а полињата не се ресетираат (15
-    поени). Ако не се внесени сите полиња се печати порака за грешка (5 поени). Пред да
-    се додаде нова картичка, треба да се провери дали кодот е во правилен формат т.е.
-    кодот смее да биде составен од големи букви и не смее да содржи броеви и знаците #
-    и & (10 поени). Доколку наведените услови се исполнети, уплатата се регистрира и се
-    додава, во спротивно не се додава.
-    Откако корисникот ќе заврши со уплаќање, корисникот ја започнува играта со кликање
-    на копчето Start Game. Тогаш, формата за уплата се сокрива, а за секоја картичка се
+    Да се направи веб-страница за симулација на игра на среќа.
+
+    Иницијално, во горниот дел од веб-страницата се внесуваат податоци за корисникот
+    и тоа име, код, сума на уплата и од паѓачка листа се бираат податоци за
+    бојата (red, green, blue, yellow, pink) и формата (square, circle) на уплатената картичка.
+
+    Под формата се наоѓаат сите досега уплатени комбинации.
+
+    При кликнување на копчето Add card, ако сите полиња се пополнети,
+    се додава картичка (големина 250х250px), а полињата не се ресетираат (15 поени).
+    Ако не се внесени сите полиња се печати порака за грешка (5 поени).
+
+    Пред да се додаде нова картичка, треба да се провери дали кодот е во правилен формат т.е.
+    кодот смее да биде составен од големи букви и не смее да содржи броеви и знаците # и & (10 поени).
+
+    Доколку наведените услови се исполнети, уплатата се регистрира и се додава,
+    во спротивно не се додава. Откако корисникот ќе заврши со уплаќање,
+    корисникот ја започнува играта со кликање на копчето Start Game.
+    Тогаш, формата за уплата се сокрива, а за секоја картичка се
     генерира и се додава случајно генерирана позиција на која таа картичка треба да се
     премести и случајно генерирана форма (види пример слика), како и копчиња за
-    промена на позицијата и формата (15 поени). Идејата на играта е корисникот со
-    минимален број на потези да ги придвижува картичките лево или десно се додека не ја
-    достигне посакуваната позиција (10 поени). Исто така, тој може да ја менува и формата
-    на картичката (копчињата во картичката се додаваат кога играта ќе започне) (5 поени).
+    промена на позицијата и формата (15 поени).
+
+    Идејата на играта е корисникот со минимален број на потези да ги придвижува
+    картичките лево или десно се додека не ја достигне посакуваната позиција (10 поени).
+
+    Исто така, тој може да ја менува и формата на картичката
+    (копчињата во картичката се додаваат кога играта ќе започне) (5 поени).
+
     Над картичките стои бројач кој ја покажува тековната состојба. Тековната состојба го
     прикажува збирот од грешките кои ги имаат сите картички. Грешката на една картичка
-    се пресметува како |posakuvana_pozicija - tekovna_pozicija|*50 + greshna_forma*30. Кога
-    сите картички ќе се донесат на вистинската позиција и во вистинска форма, бројачот
+    се пресметува како |posakuvana_pozicija - tekovna_pozicija|*50 + greshna_forma*30.
+    Кога сите картички ќе се донесат на вистинската позиција и во вистинска форма, бројачот
     добива вредност zbir_vrednosti_na_site_kartichki - broj_potezi*10 (10 поени).
+
     Во прилог е изгледот на страницата пред и по започнување на играта (10 поени).
     Се пишувате во еден .html фајл. Фајлот да биде именуван ime_prezime_indeks.html
 -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Lottery Game</title>
+    <style>
+        .card {
+            width: 250px;
+            height: 250px;
+            box-sizing: border-box;
+            padding: 15px;
+            margin: 10px;
+            display: inline-flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            border: 2px solid black;
+        }
+
+        .circle {
+            border-radius: 50%;
+        }
+
+        .square {
+            border-radius: 0;
+        }
+
+        .card button {
+            margin: 3px;
+        }
+
+        #cards {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        #score {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        #message {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+<h2>Lottery Game</h2>
+
+<form id="bet-form">
+    <label for="name">Name:</label>
+    <input id="name" name="name" type="text">
+
+    <label for="code">Code:</label>
+    <input id="code" name="code" type="text">
+
+    <label for="payment">Payment:</label>
+    <input id="payment" min="1" name="payment" type="number">
+
+    <label for="color">Color:</label>
+    <select id="color" name="color">
+        <option value="">Select color</option>
+        <option value="red">Red</option>
+        <option value="green">Green</option>
+        <option value="blue">Blue</option>
+        <option value="yellow">Yellow</option>
+        <option value="pink">Pink</option>
+    </select>
+
+    <label for="shape">Shape:</label>
+    <select id="shape" name="shape">
+        <option value="">Select shape</option>
+        <option value="square">Square</option>
+        <option value="circle">Circle</option>
+    </select>
+
+    <button type="submit">Add card</button>
+</form>
+
+<p id="message"></p>
+
+<button id="start-game">Start Game</button>
+
+<h2>Bets Submitted</h2>
+
+<div id="score"></div>
+
+<div id="cards"></div>
+
+<script>
+    const formRef = document.querySelector('#bet-form');
+    const cardsRef = document.querySelector('#cards');
+    const scoreRef = document.querySelector('#score');
+    const messageRef = document.querySelector('#message');
+    const startGameRef = document.querySelector('#start-game');
+
+    const cards = [];
+    const shapes = ['square', 'circle'];
+
+    let moves = 0;
+    let gameStarted = false;
+
+    // Add a new card.
+    formRef.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(formRef);
+        const bet = Object.fromEntries(formData.entries());
+
+        // Check whether all fields are filled.
+        if (
+            !bet.name.trim() ||
+            !bet.code.trim() ||
+            bet.payment === '' ||
+            !bet.color ||
+            !bet.shape
+        ) {
+            messageRef.textContent = 'All fields are required!';
+            return;
+        }
+
+        // Validate code: uppercase letters only.
+        if (!/^[A-Z]+$/.test(bet.code)) {
+            messageRef.textContent = 'Invalid code format!';
+            return;
+        }
+
+        // Create card object.
+        const card = {
+            name: bet.name,
+            code: bet.code,
+            payment: Number(bet.payment),
+            color: bet.color,
+            shape: bet.shape,
+            targetPosition: null,
+            targetShape: null,
+            element: null
+        };
+
+        // Create card element.
+        const cardElement = document.createElement('div');
+        cardElement.className = `card ${card.shape}`;
+        cardElement.style.backgroundColor = card.color;
+
+        const info = document.createElement('div');
+        info.innerHTML = `
+            <h3>${card.name}</h3>
+            <p>Code: ${card.code}</p>
+            <p>Payment: ${card.payment}</p>
+        `;
+
+        cardElement.appendChild(info);
+        card.element = cardElement;
+
+        cards.push(card);
+        cardsRef.appendChild(cardElement);
+        messageRef.textContent = '';
+    });
+
+    // Start the game.
+    startGameRef.addEventListener('click', () => {
+        if (cards.length === 0) {
+            messageRef.textContent = 'Add at least one card!';
+            return;
+        }
+
+        gameStarted = true;
+
+        formRef.hidden = true;
+        startGameRef.hidden = true;
+
+        messageRef.textContent = '';
+
+        // Generate random target positions.
+        const positions = cards.map((_, index) => index + 1);
+
+        // Shuffle positions using Fisher-Yates.
+        for (let i = positions.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [positions[i], positions[j]] = [positions[j], positions[i]];
+        }
+
+        // Generate target position and shape for every card.
+        cards.forEach((card, index) => {
+            card.targetPosition = positions[index];
+            card.targetShape = shapes[Math.floor(Math.random() * shapes.length)];
+
+            const targetInfo = document.createElement('p');
+            targetInfo.innerHTML = `
+                Target position: ${card.targetPosition}
+                <br>
+                Target shape: ${card.targetShape}
+                <br>
+                Current position: <span class="current-position"></span>
+            `;
+
+            const info = card.element.firstElementChild;
+            info.appendChild(targetInfo);
+
+            // Create movement and shape buttons.
+            const controls = document.createElement('div');
+
+            const leftButton = document.createElement('button');
+            leftButton.textContent = '←';
+            leftButton.type = 'button';
+
+            const rightButton = document.createElement('button');
+            rightButton.textContent = '→';
+            rightButton.type = 'button';
+
+            const shapeButton = document.createElement('button');
+            shapeButton.textContent = 'Change Shape';
+            shapeButton.type = 'button';
+
+            leftButton.addEventListener('click', () => {
+                moveCard(card, -1);
+            });
+
+            rightButton.addEventListener('click', () => {
+                moveCard(card, 1);
+            });
+
+            shapeButton.addEventListener('click', () => {
+                changeShape(card);
+            });
+
+            controls.append(
+                leftButton,
+                rightButton,
+                shapeButton
+            );
+
+            card.element.appendChild(controls);
+        });
+
+        updateGame();
+    });
+
+    // Move a card left or right by swapping it with its neighbor.
+    function moveCard(card, direction) {
+        const currentIndex = cards.indexOf(card);
+        const newIndex = currentIndex + direction;
+
+        // Check whether the new position is valid.
+        if (newIndex < 0 || newIndex >= cards.length) {
+            return;
+        }
+
+        // Swap cards.
+        [cards[currentIndex], cards[newIndex]] = [cards[newIndex], cards[currentIndex]];
+        moves++;
+
+        renderCards();
+        updateGame();
+    }
+
+    // Change the shape of a card.
+    function changeShape(card) {
+        card.shape = card.shape === 'square' ? 'circle' : 'square';
+        card.element.classList.remove('square', 'circle');
+        card.element.classList.add(card.shape);
+        moves++;
+
+        updateGame();
+    }
+
+    // Update the order of cards in the DOM.
+    function renderCards() {
+        cards.forEach(card => cardsRef.appendChild(card.element));
+    }
+
+    // Calculate and display the current game score.
+    function updateGame() {
+        let totalErrors = 0;
+
+        cards.forEach((card, index) => {
+            const currentPosition = index + 1;
+            const positionError = Math.abs(card.targetPosition - currentPosition);
+            const shapeError = card.shape !== card.targetShape ? 30 : 0;
+            totalErrors += positionError * 50 + shapeError;
+            card.element.querySelector('.current-position').textContent = currentPosition;
+        });
+
+        // Check whether all cards are in their correct positions and shapes.
+        const gameFinished = totalErrors === 0;
+
+        if (gameFinished) {
+            const totalPayments = cards.reduce((sum, card) => sum + card.payment, 0);
+            scoreRef.textContent = `Final score: ${totalPayments - moves * 10}`;
+            cards.forEach(card => card.element.querySelectorAll('button').forEach(button => button.disabled = true));
+        } else {
+            scoreRef.textContent = `Current errors: ${totalErrors}`;
+        }
+    }
+</script>
+</body>
+</html>

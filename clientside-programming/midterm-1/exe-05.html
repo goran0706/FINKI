@@ -6,13 +6,220 @@
     Да се направи веб-страница за водење евиденција на оцени на студенти. Во горниот дел од
     веб-страницата се внесуваат податоци за студентите, односно нивното име, индекс,
     телефонски број, оцена (се бира преку радио копчиња) и преку паѓачко мени се бира сесијата
-    во која полагале (January, June, September). При кликнување на копчето „Import student” во
-    соодветната табела се додава внесениот студент, само ако сите полиња се пополнети.
-    Телефонскиот број треба да се форматира на следниот начин AAA/BBB-CCC. Над табелата
-    се прикажува просечната оцена на студентите моментално внесени во табелата. Во секој ред
-    има две копчиња „Confirm“ и „Revert“. При кликнување на копчето „Confirm“, двете
-    копчиња се оневозможуваат и на тој ред се поставува зелена боја на позадина. При
-    кликнување на копчето „Revert“ се брише редот од табелата и се додава елемент во листата
+    во која полагале (January, June, September).
+
+    При кликнување на копчето „Import student” во соодветната табела се додава внесениот студент,
+    само ако сите полиња се пополнети.
+
+    Телефонскиот број треба да се форматира на следниот начин AAA/BBB-CCC.
+
+    Над табелата се прикажува просечната оцена на студентите моментално внесени во табелата.
+
+    Во секој ред има две копчиња „Confirm“ и „Revert“.
+
+    При кликнување на копчето „Confirm“, двете копчиња се оневозможуваат и
+    на тој ред се поставува зелена боја на позадина.
+
+    При кликнување на копчето „Revert“ се брише редот од табелата и се додава елемент во листата
     (Revert history), каде се запишува индексот и оцената на студентот кој е избришан.
+
     Просечната оцена треба да се освежи, при бришење на елемент од табелата.
 -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Student Grades</title>
+    <style>
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 50%;
+        }
+
+        input, select, button {
+            padding: 0.4rem;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 800px;
+            margin-bottom: 1rem;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 0.6rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<form>
+    <label for="name">Student:</label>
+    <input id="name" name="name" type="text">
+
+    <label for="index">Index:</label>
+    <input id="index" name="index" type="text">
+
+    <label for="phone">Phone:</label>
+    <input id="phone" name="phone" placeholder="999/999-999" type="text">
+
+    <fieldset>
+        <legend>Grade:</legend>
+        <label><input name="grade" type="radio" value="6"> 6</label>
+        <label><input name="grade" type="radio" value="7"> 7</label>
+        <label><input name="grade" type="radio" value="8"> 8</label>
+        <label><input name="grade" type="radio" value="9"> 9</label>
+        <label><input name="grade" type="radio" value="10"> 10</label>
+    </fieldset>
+
+    <label for="session">Session:</label>
+    <select id="session" name="session">
+        <option value="">Select session</option>
+        <option value="January">January</option>
+        <option value="June">June</option>
+        <option value="September">September</option>
+    </select>
+
+    <button type="submit">Import student</button>
+</form>
+
+<hr>
+
+<h2>Average grade:</h2>
+<p id="average-grade">0</p>
+
+<hr>
+
+<h2>Students & grades</h2>
+<table id="students-grades">
+    <thead>
+    <tr>
+        <th>Student</th>
+        <th>Index</th>
+        <th>Phone</th>
+        <th>Grade</th>
+        <th>Session</th>
+        <th>Actions</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<hr>
+
+<h2>Revert history</h2>
+<table id="revert-history">
+    <thead>
+    <tr>
+        <th>Index</th>
+        <th>Grade</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script>
+    const formRef = document.querySelector('form');
+    const studentsGradesRef = document.querySelector('#students-grades tbody');
+    const revertHistoryRef = document.querySelector('#revert-history tbody');
+    const averageGradeRef = document.querySelector('#average-grade');
+
+    const students = [];
+
+    formRef.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(formRef);
+        const student = Object.fromEntries(formData.entries());
+
+        // Validate required fields.
+        if (
+            !student.name.trim() ||
+            !student.index.trim() ||
+            !student.phone.trim() ||
+            !student.grade ||
+            !student.session
+        ) {
+            return alert('All fields are required!');
+        }
+
+        // Validate phone format: AAA/BBB-CCC.
+        if (!/^\d{3}\/\d{3}-\d{3}$/.test(student.phone)) {
+            return alert('Invalid phone format!');
+        }
+
+        student.grade = Number(student.grade);
+
+        // Add student to the array.
+        students.push(student);
+
+        // Create student row.
+        const row = studentsGradesRef.insertRow();
+
+        row.insertCell().textContent = student.name;
+        row.insertCell().textContent = student.index;
+        row.insertCell().textContent = student.phone;
+        row.insertCell().textContent = student.grade;
+        row.insertCell().textContent = student.session;
+
+        // Create action buttons.
+        const actionsCell = row.insertCell();
+
+        const btnConfirm = document.createElement('button');
+        const btnRevert = document.createElement('button');
+
+        btnConfirm.textContent = 'Confirm';
+        btnRevert.textContent = 'Revert';
+
+        btnConfirm.type = 'button';
+        btnRevert.type = 'button';
+
+        // Confirm student.
+        btnConfirm.addEventListener('click', () => {
+            row.style.backgroundColor = 'green';
+
+            btnConfirm.disabled = true;
+            btnRevert.disabled = true;
+        });
+
+        // Revert student.
+        btnRevert.addEventListener('click', () => {
+            // Add student to revert history.
+            const historyRow = revertHistoryRef.insertRow();
+
+            historyRow.insertCell().textContent = student.index;
+            historyRow.insertCell().textContent = student.grade;
+
+            // Remove student from the array and table.
+            students.splice(students.indexOf(student), 1);
+
+            row.remove();
+
+            updateAverageGrade();
+        });
+
+        actionsCell.append(btnConfirm, btnRevert);
+
+        updateAverageGrade();
+    });
+
+
+    // Calculate and display the average grade.
+    function updateAverageGrade() {
+        const total = students.reduce((sum, student) => {
+            return sum + student.grade;
+        }, 0);
+
+        const average = students.length
+            ? total / students.length
+            : 0;
+
+        averageGradeRef.textContent = average.toFixed(2);
+    }
+</script>
+</body>
+</html>

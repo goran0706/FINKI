@@ -26,3 +26,260 @@
     Доколку се притисне копчето Get paid на дадена картичка, картичката се брише од
     екранот, а уплатата се намалува за сумата која се исплатила на таа картичка (10 поени).
 -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Lottery</title>
+
+    <style>
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 50%;
+        }
+
+        input, select, button {
+            padding: 0.4rem;
+        }
+
+        .card {
+            display: inline-block;
+            width: 250px;
+            padding: 1rem;
+            margin: 1rem;
+            border: 1px solid black;
+        }
+
+        #cards {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        #winning-numbers {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        #total-payment {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Lottery Payment</h2>
+
+<form id="lottery-form">
+
+    <label for="name">Name and surname:</label>
+    <input id="name" name="name" type="text">
+
+    <label for="amount">Payment amount:</label>
+    <input id="amount" min="1" name="amount" type="number">
+
+    <label for="code">Code:</label>
+    <input id="code" name="code" type="text">
+
+    <label for="combination">Combination:</label>
+    <input id="combination" name="combination" placeholder="1,2,3,4,5,6,7"
+           type="text">
+
+    <label for="bonus">Bonus:</label>
+    <select id="bonus" name="bonus">
+        <option value="">Select bonus</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select>
+
+    <button type="submit">Add</button>
+
+</form>
+
+<p id="message"></p>
+
+<hr>
+
+<h2>Winning combination</h2>
+<p id="winning-numbers">Not generated yet</p>
+
+<button id="get-weekly-combination">Get weekly combination</button>
+
+<hr>
+
+<h2>Total payment:</h2>
+<p id="total-payment">0</p>
+
+<hr>
+
+<h2>Submitted combinations</h2>
+<div id="cards"></div>
+
+<script>
+    const formRef = document.querySelector('#lottery-form');
+    const cardsRef = document.querySelector('#cards');
+    const messageRef = document.querySelector('#message');
+    const winningNumbersRef = document.querySelector('#winning-numbers');
+    const totalPaymentRef = document.querySelector('#total-payment');
+    const weeklyCombinationRef = document.querySelector('#get-weekly-combination');
+
+    const combinations = [];
+
+    let winningNumbers = [];
+    let gameStarted = false;
+    let totalPayment = 0;
+
+
+    // Add a new lottery combination.
+    formRef.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(formRef);
+        const combination = Object.fromEntries(formData.entries());
+
+        // Check required fields.
+        if (
+            !combination.name.trim() ||
+            !combination.amount ||
+            !combination.code.trim() ||
+            !combination.combination.trim() ||
+            !combination.bonus
+        ) {
+            return messageRef.textContent = 'All fields are required!';
+        }
+
+        // Validate code: letters only, without numbers, ! and %.
+        if (/[0-9!%]/.test(combination.code)) {
+            return messageRef.textContent = 'Invalid code!';
+        }
+
+        // Check whether code is already used.
+        if (combinations.some(item => item.code === combination.code)) {
+            return messageRef.textContent = 'Code already exists!';
+        }
+
+        // Validate lottery numbers.
+        const numbers = combination.combination.split(',').map(Number);
+
+        if (
+            numbers.length !== 7 ||
+            numbers.some(number => !Number.isInteger(number) || number < 1 || number > 31) ||
+            new Set(numbers).size !== 7
+        ) {
+            return messageRef.textContent = 'Enter 7 unique numbers between 1 and 31!';
+        }
+
+        combination.amount = Number(combination.amount);
+        combination.numbers = numbers;
+        combination.element = null;
+
+        // Create card.
+        const card = document.createElement('div');
+        card.className = 'card';
+
+        card.innerHTML = `
+            <h3>${combination.name}</h3>
+            <p>Code: ${combination.code}</p>
+            <p>Payment: ${combination.amount}</p>
+            <p>Combination: ${numbers.join(', ')}</p>
+            <p>Bonus: ${combination.bonus}</p>
+        `;
+
+        combination.element = card;
+
+        combinations.push(combination);
+        cardsRef.appendChild(card);
+
+        messageRef.textContent = '';
+    });
+
+
+    // Generate weekly winning combination.
+    weeklyCombinationRef.addEventListener('click', () => {
+
+        if (combinations.length < 5) {
+            return messageRef.textContent = 'You need at least 5 combinations!';
+        }
+
+        if (gameStarted) {
+            return;
+        }
+
+        gameStarted = true;
+
+        weeklyCombinationRef.disabled = true;
+        formRef.hidden = true;
+
+        // Generate 7 unique random numbers between 1 and 31.
+        while (winningNumbers.length < 7) {
+            const number = Math.floor(Math.random() * 31) + 1;
+
+            if (!winningNumbers.includes(number)) {
+                winningNumbers.push(number);
+            }
+        }
+
+        winningNumbersRef.textContent = winningNumbers.join(', ');
+
+        // Check submitted combinations.
+        combinations.forEach(combination => {
+
+            const hits = combination.numbers.filter(number =>
+                winningNumbers.includes(number)
+            ).length;
+
+            combination.hits = hits;
+
+            // Calculate winnings.
+            combination.winnings =
+                combination.amount + hits * 30 +
+                (combination.bonus === 'yes' ? 500 : 0);
+
+            // Color cards according to hits.
+            if (hits <= 3) {
+                combination.element.style.backgroundColor = 'yellow';
+            } else if (hits <= 5) {
+                combination.element.style.backgroundColor = 'blue';
+            } else {
+                combination.element.style.backgroundColor = 'green';
+            }
+
+            // Display hits and winnings.
+            const info = document.createElement('p');
+
+            info.textContent = `Hits: ${hits} | Winnings: ${combination.winnings}`;
+
+            combination.element.appendChild(info);
+
+            // Create Get paid button.
+            const btnPaid = document.createElement('button');
+
+            btnPaid.textContent = 'Get paid';
+
+            btnPaid.addEventListener('click', () => {
+
+                totalPayment -= combination.winnings;
+
+                totalPaymentRef.textContent = totalPayment;
+
+                combinations.splice(combinations.indexOf(combination), 1);
+
+                combination.element.remove();
+            });
+
+            combination.element.appendChild(btnPaid);
+
+            totalPayment += combination.winnings;
+        });
+
+        totalPaymentRef.textContent = totalPayment;
+    });
+
+</script>
+
+</body>
+</html>
